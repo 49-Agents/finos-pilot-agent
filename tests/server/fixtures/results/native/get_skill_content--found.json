@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "get_skill_content",
+ "input_arguments": {
+  "slug": "read-rows"
+ },
+ "data": [
+  {
+   "status": "success",
+   "data": {
+    "skill": {
+     "slug": "read-rows",
+     "description": "How to read a row table",
+     "contentMarkdown": "# Read a row table\nName the largest value first, then the total. Test skill, not a product.\n",
+     "source": "model_selected"
+    }
+   }
+  }
+ ],
+ "extra_state": {
+  "job": "native-read",
+  "i": 3
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581771851,
+ "isHidden": true,
+ "uuid": "a148d64b-0727-4493-93e5-cfac04e90d8e"
+}

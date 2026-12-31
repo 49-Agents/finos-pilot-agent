@@ -1,0 +1,34 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "manage_navigation_bar",
+  "parameters": {
+   "operation": "add_tabs",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "tabs": [
+    {
+     "name": "zz early"
+    }
+   ]
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":false,\"command\":\"manage_navigation_bar\",\"request_id\":null,\"message\":\"No navigation bar found. Use 'create' to create one first.\",\"error\":{\"code\":\"command_failed\",\"message\":\"No navigation bar found. Use 'create' to create one first.\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "nav1",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581559270,
+ "isHidden": true,
+ "uuid": "55563ffe-3c2c-4cd3-8682-a5d949c0905a"
+}

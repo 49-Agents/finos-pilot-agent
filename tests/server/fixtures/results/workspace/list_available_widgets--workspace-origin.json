@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "list_available_widgets",
+  "parameters": {
+   "origin": "Workspace"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"list_available_widgets\",\"request_id\":null,\"message\":\"Available widgets listed.\",\"data\":{\"widgets\":[{\"origin\":\"Workspace\",\"backend_name\":\"Workspace\",\"backend_id\":null,\"widget_id\":\"iframe\",\"name\":\"Iframe\",\"description\":\"Embed an iframe\",\"category\":\"Others\",\"sub_category\":\"Utils\"},{\"origin\":\"Workspace\",\"backend_name\":\"Workspace\",\"backend_id\":null,\"widget_id\":\"mcp_app\",\"name\":\"MCP App\",\"description\":\"Shows the interactive app that an MCP server offers for one of its tools.\",\"category\":\"Others\",\"sub_category\":\"Utils\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "gwd",
+  "i": 7
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581741169,
+ "isHidden": true,
+ "uuid": "ce30dc07-6f6d-4680-ba0a-d20b952a35ae"
+}

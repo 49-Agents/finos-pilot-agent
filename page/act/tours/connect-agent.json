@@ -1,0 +1,50 @@
+{
+  "title": "Add {name}",
+  "pick_title": "Pick {name}",
+  "steps": [
+    {
+      "title": "Where agents live",
+      "note": "**AI** holds every agent of your workspace. {name} gets its place here too.",
+      "open": { "page": "ai" },
+      "target": "@sidebar.ai"
+    },
+    {
+      "title": "Add an agent",
+      "note": "Press **Add Agent**. A small form opens.",
+      "open": { "page": "ai" },
+      "target": "button:Add Agent",
+      "advance": "click",
+      "missing": "This account cannot add agents. In FINOS Workspace only Admin and Developer accounts can, each for itself.",
+      "after_skip": "Press **Add Agent** first."
+    },
+    {
+      "title": "Its address",
+      "note": "Copy the address of {name} and put it into **URL**.",
+      "note_without_address": "Put the address of {name} into **URL**. Your administrator knows it.",
+      "target": "field:URL",
+      "copy": "{address}"
+    },
+    {
+      "title": "Try it",
+      "note": "Press **Test**. “1 agent found” means that {name} has answered.",
+      "target": "button:Test",
+      "advance": "click",
+      "after_press": "**Test** found no agent yet. Check the address in **URL**, then press **Test** again.",
+      "after_skip": "Press **Test** first: **Add** works only after it."
+    },
+    {
+      "title": "Add it",
+      "note": "Press **Add**. {name} is then in your chat.",
+      "target": "button:Add",
+      "advance": "click",
+      "after_press": "That did not add it. Read the message in the form, then press **Add** again."
+    },
+    {
+      "title": "Ask {name}",
+      "note": "Pick **{name}** here. Then open a dashboard and ask: “What am I looking at?”",
+      "target": "@chat.agent_picker",
+      "missing": "The chat opens here as soon as {name} is added.",
+      "note_selected": "**{name}** is picked here now. Open a dashboard and ask: “What am I looking at?”"
+    }
+  ]
+}

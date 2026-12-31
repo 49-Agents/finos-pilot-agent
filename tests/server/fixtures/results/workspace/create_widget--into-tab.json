@@ -1,0 +1,33 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "create_widget",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "company_performance",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "ui_args": {
+    "innerTab": "zz pin"
+   }
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"create_widget\",\"request_id\":null,\"message\":\"Widget created.\",\"data\":{\"widget_uuid\":\"375afa5f-35e7-4ca9-a89a-9a1a44abb25b\",\"dashboard_id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"effective_params\":{\"company\":\"alder\"},\"grid_data\":{\"x\":0,\"y\":14,\"w\":20,\"h\":12},\"inner_tab\":\"zz-pin\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "nav3",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581619208,
+ "isHidden": true,
+ "uuid": "129a37b4-d377-46c3-9bfe-7e6b059a77d1"
+}

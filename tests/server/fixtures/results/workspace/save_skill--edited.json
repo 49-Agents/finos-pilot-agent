@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "save_skill",
+  "parameters": {
+   "slug": "zz-fixture-skill",
+   "description": "zz fixture skill, edited"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"save_skill\",\"request_id\":null,\"message\":\"Skill /zz-fixture-skill edited.\",\"data\":{\"skill\":{\"slug\":\"zz-fixture-skill\",\"description\":\"zz fixture skill, edited\",\"source\":\"user\"},\"change\":\"edited\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib1",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581656853,
+ "isHidden": true,
+ "uuid": "faa251cd-f01a-4fff-b619-6b8e0e803375"
+}

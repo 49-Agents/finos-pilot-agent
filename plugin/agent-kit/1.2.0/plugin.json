@@ -1,0 +1,312 @@
+{
+  "manifestVersion": 1,
+  "id": "agent-kit",
+  "version": "1.2.0",
+  "name": "Agent Kit",
+  "description": "Tables, charts and headline figures that an agent can fill in the chat, and skills that walk a user through Workspace.",
+  "publisher": {"name": "49 Agents"},
+  "host": {"api": 1, "afm": "0.11"},
+  "checksum": "sha256-YP1g_MyjLHWni7RMLPS3p1IAuRWWhzKPjPKwl9QDuBc",
+  "entry": {"module": "entry.js", "styles": ["fonts/montserrat.css", "entry.css"]},
+  "contributes": {
+    "widgets": [
+      {
+        "id": "table",
+        "name": "Kit table",
+        "description": "A sortable table with a fixed head, for rows of text, numbers, percents, money and dates.",
+        "category": "Tables",
+        "handles": [
+          {
+            "type": "kit-table",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "title": {"type": "string", "maxLength": 120},
+                "columns": {
+                  "type": "array",
+                  "maxItems": 24,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["key"],
+                    "properties": {
+                      "key": {"type": "string", "maxLength": 64, "description": "The name of the value in each row"},
+                      "label": {"type": "string", "maxLength": 80},
+                      "kind": {
+                        "enum": ["text", "number", "percent", "money", "date"],
+                        "description": "percent: 8.3 means 8.3%. date: YYYY-MM-DD"
+                      },
+                      "currency": {
+                        "type": "string",
+                        "maxLength": 3,
+                        "pattern": "^[A-Z]{3}$",
+                        "description": "ISO code such as USD, for money"
+                      },
+                      "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+                      "signed": {"type": "boolean", "description": "Show + on gains"},
+                      "tone": {"type": "boolean", "description": "Green for gains, red for losses"},
+                      "tones": {
+                        "type": "object",
+                        "additionalProperties": {"enum": ["good", "bad", "warn"]},
+                        "description": "For words that carry a verdict, such as {\"breach\": \"bad\", \"near\": \"warn\"}"
+                      },
+                      "keep": {"type": "boolean", "description": "Stays when a narrow card leaves out columns"}
+                    }
+                  }
+                },
+                "sort": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["key"],
+                  "properties": {"key": {"type": "string", "maxLength": 64}, "direction": {"enum": ["asc", "desc"]}}
+                },
+                "mark": {
+                  "type": "string",
+                  "maxLength": 64,
+                  "description": "The name of a true/false value in each row: rows where it is true stand out and are brought into view"
+                }
+              }
+            },
+            "response": {
+              "accepts": "json",
+              "description": "A JSON list of row objects, or {\"rows\": [...], \"columns\": [...], \"sort\": {...}}."
+            }
+          }
+        ],
+        "artifact": {
+          "description": "A sortable table of up to 500 rows. In a chat card use at most 5 columns, those that carry the answer right after the name: what does not fit is left out from the end, except columns with keep. Give kinds, so figures are formatted; percent 8.3 means 8.3%. For gains and losses set signed and tone.",
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rows"],
+            "properties": {
+              "title": {"type": "string", "maxLength": 120},
+              "columns": {
+                "type": "array",
+                "maxItems": 24,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["key"],
+                  "properties": {
+                    "key": {"type": "string", "maxLength": 64, "description": "The name of the value in each row"},
+                    "label": {"type": "string", "maxLength": 80},
+                    "kind": {
+                      "enum": ["text", "number", "percent", "money", "date"],
+                      "description": "percent: 8.3 means 8.3%. date: YYYY-MM-DD"
+                    },
+                    "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+                    "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+                    "signed": {"type": "boolean", "description": "Show + on gains"},
+                    "tone": {"type": "boolean", "description": "Green for gains, red for losses"},
+                    "tones": {
+                      "type": "object",
+                      "additionalProperties": {"enum": ["good", "bad", "warn"]},
+                      "description": "For words that carry a verdict, such as {\"breach\": \"bad\", \"near\": \"warn\"}"
+                    },
+                    "keep": {"type": "boolean", "description": "Stays when a narrow card leaves out columns"}
+                  }
+                }
+              },
+              "sort": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["key"],
+                "properties": {"key": {"type": "string", "maxLength": 64}, "direction": {"enum": ["asc", "desc"]}}
+              },
+              "mark": {
+                "type": "string",
+                "maxLength": 64,
+                "description": "The name of a true/false value in each row: rows where it is true stand out and are brought into view"
+              },
+              "rows": {
+                "type": "array",
+                "maxItems": 500,
+                "items": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"], "maxLength": 1000}},
+                "description": "One object per row, keyed by column key"
+              }
+            }
+          }
+        },
+        "permissions": ["core:data:read", "core:copilot:context"],
+        "grid": {"w": 20, "h": 12, "minW": 8, "minH": 4}
+      },
+      {
+        "id": "chart",
+        "name": "Kit chart",
+        "description": "A line, bar or area chart of up to six series, with values on hover and a table view.",
+        "category": "Charts",
+        "handles": [
+          {
+            "type": "kit-chart",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "title": {"type": "string", "maxLength": 120},
+                "type": {"enum": ["line", "bar", "area"]},
+                "x": {"type": "string", "maxLength": 64, "description": "The column of labels, along the bottom or beside lying bars; dates as YYYY-MM-DD"},
+                "series": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["column"],
+                    "properties": {
+                      "column": {"type": "string", "maxLength": 64, "description": "The column of numbers"},
+                      "name": {"type": "string", "maxLength": 80, "description": "Shown in the legend"}
+                    }
+                  },
+                  "description": "One per line or bar color, all in the same unit"
+                },
+                "horizontal": {"type": "boolean", "description": "Bars only: names in full down the left, bars to both sides of zero. Set it for names longer than a word or two. Left out, the bars lie down when a name would be cut"},
+                "x_label": {"type": "string", "maxLength": 80},
+                "y_label": {"type": "string", "maxLength": 80, "description": "The unit, such as USD million"},
+                "kind": {"enum": ["number", "percent", "money"], "description": "percent: 8.3 means 8.3%"},
+                "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+                "decimals": {"type": "integer", "minimum": 0, "maximum": 8}
+              }
+            },
+            "response": {
+              "accepts": "json",
+              "description": "A JSON list of row objects, or {\"rows\": [...], \"type\": \"line\", \"x\": \"date\", \"series\": [{\"column\": \"nav\"}]}."
+            }
+          }
+        ],
+        "artifact": {
+          "description": "A line, bar or area chart: up to 6 series over up to 1000 rows. x names the label column, series the number columns. One unit per chart. For bars with long names, such as sectors or companies, set horizontal: series such as long and short then stand on both sides of zero.",
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "x", "series", "rows"],
+            "properties": {
+              "title": {"type": "string", "maxLength": 120},
+              "type": {"enum": ["line", "bar", "area"]},
+              "x": {"type": "string", "maxLength": 64, "description": "The column of labels, along the bottom or beside lying bars; dates as YYYY-MM-DD"},
+              "series": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["column"],
+                  "properties": {
+                    "column": {"type": "string", "maxLength": 64, "description": "The column of numbers"},
+                    "name": {"type": "string", "maxLength": 80, "description": "Shown in the legend"}
+                  }
+                },
+                "description": "One per line or bar color, all in the same unit"
+              },
+              "horizontal": {"type": "boolean", "description": "Bars only: names in full down the left, bars to both sides of zero. Set it for names longer than a word or two. Left out, the bars lie down when a name would be cut"},
+              "x_label": {"type": "string", "maxLength": 80},
+              "y_label": {"type": "string", "maxLength": 80, "description": "The unit, such as USD million"},
+              "kind": {"enum": ["number", "percent", "money"], "description": "percent: 8.3 means 8.3%"},
+              "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+              "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+              "rows": {
+                "type": "array",
+                "maxItems": 1000,
+                "items": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"], "maxLength": 1000}},
+                "description": "One object per point, keyed by column name"
+              }
+            }
+          }
+        },
+        "permissions": ["core:data:read", "core:copilot:context"],
+        "grid": {"w": 20, "h": 14, "minW": 8, "minH": 6}
+      },
+      {
+        "id": "kpi",
+        "name": "Kit figures",
+        "description": "Up to eight headline figures, each with its change.",
+        "category": "Metrics",
+        "handles": [
+          {
+            "type": "kit-kpi",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "label": {"type": "string", "maxLength": 64, "description": "The column of labels; 'label' unless said"},
+                "value": {"type": "string", "maxLength": 64, "description": "The column of values; 'value' unless said"},
+                "change": {"type": "string", "maxLength": 64, "description": "The column of changes; 'change' unless said"},
+                "title": {"type": "string", "maxLength": 120},
+                "kind": {"enum": ["number", "percent", "money"]},
+                "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+                "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+                "change_kind": {"enum": ["number", "percent", "money"], "description": "The unit of change; percent unless said"},
+                "good": {"enum": ["up", "down"], "description": "Which direction of change is good news"}
+              }
+            },
+            "response": {"accepts": "json", "description": "A JSON list of figures, one row each with label, value and change; optional signed and tone apply to that figure value."}
+          }
+        ],
+        "artifact": {
+          "description": "Up to 8 headline figures with their change, such as NAV, day P&L or exposure; 4 fit a chat card. Use for a few key numbers, not for a series or a long list.",
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rows"],
+            "properties": {
+              "title": {"type": "string", "maxLength": 120},
+              "kind": {"enum": ["number", "percent", "money"]},
+              "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+              "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+              "change_kind": {"enum": ["number", "percent", "money"], "description": "The unit of change; percent unless said"},
+              "good": {"enum": ["up", "down"], "description": "Which direction of change is good news"},
+              "rows": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["label", "value"],
+                  "properties": {
+                    "label": {"type": "string", "maxLength": 60},
+                    "value": {"type": ["number", "string"], "maxLength": 40},
+                    "change": {"type": "number"},
+                    "change_kind": {"enum": ["number", "percent", "money"], "description": "The unit of change; percent unless said"},
+                    "kind": {"enum": ["number", "percent", "money"]},
+                    "currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$", "description": "ISO code such as USD, for money"},
+                    "decimals": {"type": "integer", "minimum": 0, "maximum": 8},
+                    "good": {"enum": ["up", "down"], "description": "Which direction of change is good news"},
+                    "signed": {"type": "boolean", "description": "Show a plus sign for a gain"},
+                    "tone": {"type": "boolean", "description": "Color gains green and losses red"},
+                    "note": {"type": "string", "maxLength": 80, "description": "A few words, such as the period"}
+                  }
+                },
+                "description": "One object per figure"
+              }
+            }
+          }
+        },
+        "permissions": ["core:data:read", "core:copilot:context"],
+        "grid": {"w": 20, "h": 10, "minW": 6, "minH": 3}
+      }
+    ],
+    "skills": [
+      {
+        "slug": "first-day-tour",
+        "description": "Show a new user around FINOS Workspace: apps, data connections, widgets, the agents and a dashboard. Use when someone is new, lost, or asks for a tour.",
+        "file": "skills/first-day-tour.md"
+      },
+      {
+        "slug": "connect-a-data-source",
+        "description": "Help the user connect a data backend (their prices, positions or risk service) and check that its widgets arrived. Use for 'how do I connect my data?'.",
+        "file": "skills/connect-a-data-source.md"
+      },
+      {
+        "slug": "earnings-week-check",
+        "description": "Which holdings report earnings in the coming week, how big each position is, whether any is over its limit, and the news on it. Use for 'who reports this week?'.",
+        "file": "skills/earnings-week-check.md"
+      },
+      {
+        "slug": "explain-this-dashboard",
+        "description": "Explain what the user is looking at: each widget on the open dashboard or tab, its figures and what stands out. Use for 'what am I looking at?'.",
+        "file": "skills/explain-this-dashboard.md"
+      }
+    ]
+  }
+}

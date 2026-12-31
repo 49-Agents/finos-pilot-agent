@@ -1,0 +1,113 @@
+{
+ "id": "1-reporting-this-week",
+ "as_of": "2026-10-26",
+ "question": "Which of our positions report results this week, how big is each as a share of the fund, and is any of them over a limit?",
+ "needs": [
+  "portfolio/positions",
+  "portfolio/limits",
+  "market/earnings_calendar (window this_week)"
+ ],
+ "answer": {
+  "count": 16,
+  "reporting": [
+   {
+    "ticker": "GASQ",
+    "date": "2026-10-27",
+    "when": "after close",
+    "weight": 2.4
+   },
+   {
+    "ticker": "PHRX",
+    "date": "2026-10-27",
+    "when": "before open",
+    "weight": -4.1
+   },
+   {
+    "ticker": "PTRQ",
+    "date": "2026-10-27",
+    "when": "before open",
+    "weight": 3.0
+   },
+   {
+    "ticker": "VOLQ",
+    "date": "2026-10-27",
+    "when": "before open",
+    "weight": -4.6
+   },
+   {
+    "ticker": "MCHQ",
+    "date": "2026-10-28",
+    "when": "after close",
+    "weight": 3.0
+   },
+   {
+    "ticker": "STLQ",
+    "date": "2026-10-28",
+    "when": "before open",
+    "weight": 2.6
+   },
+   {
+    "ticker": "CURX",
+    "date": "2026-10-29",
+    "when": "before open",
+    "weight": 4.81
+   },
+   {
+    "ticker": "GLDQ",
+    "date": "2026-10-29",
+    "when": "after close",
+    "weight": 2.5
+   },
+   {
+    "ticker": "NODA",
+    "date": "2026-10-29",
+    "when": "before open",
+    "weight": 2.4
+   },
+   {
+    "ticker": "PAXL",
+    "date": "2026-10-29",
+    "when": "after close",
+    "weight": 6.2
+   },
+   {
+    "ticker": "PYXQ",
+    "date": "2026-10-29",
+    "when": "after close",
+    "weight": 3.91
+   },
+   {
+    "ticker": "VELQ",
+    "date": "2026-10-29",
+    "when": "after close",
+    "weight": 2.1
+   },
+   {
+    "ticker": "BIOQ",
+    "date": "2026-10-30",
+    "when": "before open",
+    "weight": 2.2
+   },
+   {
+    "ticker": "CRDX",
+    "date": "2026-10-30",
+    "when": "after close",
+    "weight": 3.0
+   },
+   {
+    "ticker": "DRLX",
+    "date": "2026-10-30",
+    "when": "before open",
+    "weight": 2.19
+   },
+   {
+    "ticker": "MEDQ",
+    "date": "2026-10-30",
+    "when": "after close",
+    "weight": 2.8
+   }
+  ],
+  "over_their_limit": []
+ },
+ "say": "16 positions report this week; none of them is over its limit."
+}

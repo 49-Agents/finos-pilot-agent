@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "read_widget",
+  "parameters": {
+   "widget_uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+   "dashboard_id": "128e18a2-27c0-4070-a1c9-08d4ca2d5b0d"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"read_widget\",\"request_id\":null,\"message\":\"Widget loaded.\",\"data\":{\"dashboard_id\":\"128e18a2-27c0-4070-a1c9-08d4ca2d5b0d\",\"widget_uuid\":\"b6a066d6-e4f8-4365-9fca-8462c82f1b6b\",\"widget\":{\"origin\":\"zz-w1-data\",\"widget_id\":\"zz_rows\",\"name\":\"zz rows\",\"description\":\"Invented rows, drawn by the row-table plugin\",\"inner_tab\":\"zz-two\",\"data_args\":{},\"params\":[],\"data\":[{\"label\":\"Alder Capital\",\"value\":1200},{\"label\":\"Birchfield Holdings\",\"value\":800}]}}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "data-on",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798584837413,
+ "isHidden": true,
+ "uuid": "7d951669-fd0d-4cdb-90f2-9af107a4964d"
+}

@@ -1,0 +1,7 @@
+[
+  { "text": "I read the positions and the value of the fund.", "calls": [{ "name": "read_data", "args": { "sources": [
+    { "id": "{{widget:Overview/Fund value}}" }, { "id": "{{widget:Overview/Positions}}" } ] } }] },
+  { "text": "The value of the fund over this year:", "calls": [{ "name": "show", "args": { "as": "line", "title": "Fund value", "table": "t1", "x": "date", "y": ["nav"] } }] },
+  { "text": "And its positions:", "calls": [{ "name": "show", "args": { "as": "table", "title": "Positions", "table": "t2" } }] },
+  { "text": "Both come from the fund's own books [S1, S2]." }
+]

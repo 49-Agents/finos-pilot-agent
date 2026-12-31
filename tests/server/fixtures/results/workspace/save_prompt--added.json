@@ -1,0 +1,31 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "save_prompt",
+  "parameters": {
+   "prompt": "zz-fixture prompt: summarize the holdings",
+   "widgets": [
+    "html_table_widget"
+   ]
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"save_prompt\",\"request_id\":null,\"message\":\"Prompt added.\",\"data\":{\"prompt\":{\"id\":\"c5fe85b9-0658-4cd2-be1c-f38cb839fcdf\",\"prompt\":\"zz-fixture prompt: summarize the holdings\",\"widgets\":[\"html_table_widget\"],\"updated_at\":\"2026-12-29T22:01:13.097Z\"},\"change\":\"added\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib1",
+  "i": 9
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581673673,
+ "isHidden": true,
+ "uuid": "8481a94b-8cb7-4a83-aa5e-953578a893cd"
+}

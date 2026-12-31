@@ -1,0 +1,25 @@
+[
+ {
+  "items": [
+   {
+    "content": "[{\"company\":\"Alder Capital\",\"sector\":\"Asset management\",\"quantity\":1200,\"price\":\"48.20\",\"weight\":\"31%\"},{\"company\":\"Birchfield Holdings\",\"sector\":\"Insurance\",\"quantity\":800,\"price\":\"61.75\",\"weight\":\"26%\"},{\"company\":\"Cedarline Partners\",\"sector\":\"Advisory\",\"quantity\":1500,\"price\":\"22.10\",\"weight\":\"18%\"},{\"company\":\"Dunmore Securities\",\"sector\":\"Brokerage\",\"quantity\":950,\"price\":\"35.40\",\"weight\":\"17%\"},{\"company\":\"Elmstead Bank\",\"sector\":\"Banking\",\"quantity\":400,\"price\":\"33.05\",\"weight\":\"8%\"}]"
+   }
+  ]
+ },
+ {
+  "items": [
+   {
+    "content": "| Region | Revenue ($M) |\n|---|---|\n| East | 110 |\n| West | 90 |\n| North | 70 |",
+    "data_format": {
+     "data_type": "object",
+     "parse_as": "text"
+    }
+   }
+  ],
+  "extra_citations": []
+ },
+ {
+  "error_type": "gateway_error",
+  "content": "Fetching data for widget 'orders_missing' from origin 'Sales demo' hit '/nothing-here' and returned HTTP 404."
+ }
+]

@@ -1,0 +1,15 @@
+[
+  { "text": "I read the summary and the limits.", "calls": [{ "name": "read_data", "args": { "sources": [
+    { "id": "{{widget:Overview/Fund summary}}" }, { "id": "{{widget:Risk/Limits}}" } ] } }] },
+  { "chunk_ms": 110, "text": [
+    "The fund stands ", "close to its rules. ", "Two of its seven limits ", "are over their maximum ", "and two more are near it. ",
+    "The figures of the ", "fund itself are in the ", "summary [S1].\n\n",
+    "**Where it stands**\n\n", "| Limit | Applies to | ", "Current | Maximum |\n", "|---|---|---:|---:|\n",
+    "| Largest long position ", "| QORV | 8.60 | 8.00 |\n", "| Largest short position ", "| AERQ | 4.71 | 5.00 |\n",
+    "| Net exposure to one sector ", "| Information Technology ", "| 31.10 | 30.00 |\n", "| Net exposure | Whole fund ", "| 55.76 | 60.00 |\n\n",
+    "Each of these limits ", "is checked at the end ", "of a day [S2]. ", "A limit that is near ", "leaves little room: ",
+    "one good day of a large ", "position can carry it over. ", "The largest long position ", "is the first to look at, ",
+    "because it is over its limit ", "and still among the ", "best paid of the fund.\n\n",
+    "**What could be done**\n\n", "1. Sell a part of the ", "largest long position.\n", "2. Let the sector shrink ", "with it, since both are the same names.\n",
+    "3. Look again at the short ", "side after the next reports.\n\n", "Nothing of this has been ", "done; it is a list to talk about." ] }
+]

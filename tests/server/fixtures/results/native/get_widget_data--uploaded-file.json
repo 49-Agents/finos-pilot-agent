@@ -1,0 +1,23 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "the backend",
+    "id": "file-0f1e2d3c-4b5a-6978-8796-a5b4c3d2e100",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "error_type": "gateway_error",
+   "content": "The file service returned HTTP 404 when creating the attachment's download link."
+  }
+ ],
+ "extra_state": {
+  "job": "files-read",
+  "i": 0
+ }
+}

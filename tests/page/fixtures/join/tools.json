@@ -1,0 +1,13 @@
+[
+  { "text": "I look at the page first.", "calls": [{ "name": "screen_read", "args": { "detail": "summary" } }] },
+  { "calls": [{ "name": "screen_open", "args": { "page": "widgets" } }] },
+  { "calls": [{ "name": "screen_point", "args": { "target": "@sidebar.widgets", "note": "The library of widgets", "hold_ms": 1500 } }] },
+  { "calls": [{ "name": "screen_click", "args": { "target": "@sidebar.apps", "why": "to come to your apps" } }] },
+  { "calls": [{ "name": "screen_fill", "args": { "fields": [{ "target": "field:Search", "value": "Fund" }] } }] },
+  { "calls": [{ "name": "screen_dismiss", "args": {} }] },
+  { "calls": [{ "name": "screen_tour", "args": { "title": "Two stops", "steps": [
+    { "title": "Your apps", "note": "Dashboards that come with your data.", "target": "@sidebar.apps" },
+    { "title": "Your agents", "note": "Here you add an agent.", "target": "@sidebar.ai" } ] } }] },
+  { "calls": [{ "name": "screen_clear", "args": {} }] },
+  { "text": "I have used each of my eight screen tools once." }
+]

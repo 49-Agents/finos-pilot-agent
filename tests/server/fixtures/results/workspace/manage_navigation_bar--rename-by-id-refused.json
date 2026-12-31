@@ -1,0 +1,32 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "manage_navigation_bar",
+  "parameters": {
+   "operation": "rename_tabs",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "rename_map": {
+    "q3-review": "Q3 Final"
+   }
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":false,\"command\":\"manage_navigation_bar\",\"request_id\":null,\"message\":\"No tabs matched the rename_map old names: q3-review. Valid tab ids: overview, q3-review, zz-pin.\",\"error\":{\"code\":\"command_failed\",\"message\":\"No tabs matched the rename_map old names: q3-review. Valid tab ids: overview, q3-review, zz-pin.\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "nav1",
+  "i": 3
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581565392,
+ "isHidden": true,
+ "uuid": "dedb9064-e3b0-4d96-bcb8-4a43ae758685"
+}

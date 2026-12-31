@@ -1,0 +1,48 @@
+{
+ "role": "tool",
+ "function": "add_widget_to_dashboard",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "Reference backend",
+    "id": "param_number",
+    "input_args": {}
+   },
+   {
+    "origin": "Reference backend",
+    "id": "param_dependent_dropdown",
+    "input_args": {
+     "country": "borealis",
+     "inner_tab": "overview"
+    }
+   },
+   {
+    "origin": "Reference backend",
+    "id": "does_not_exist",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Widget with id 'param_number' created successfully with arguments {}"
+  },
+  {
+   "status": "success",
+   "message": "Widget with id 'param_dependent_dropdown' created successfully with arguments {\"country\":\"borealis\",\"inner_tab\":\"overview\"}"
+  },
+  {
+   "status": "error",
+   "message": "Error creating widget with id 'does_not_exist': Widget 'does_not_exist' not found in 'Reference backend'. Call list_available_widgets to get valid origin/widget_id pairs."
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581794332,
+ "isHidden": true,
+ "uuid": "be63cdec-7f45-4314-aa69-a7cd5b437b5a"
+}

@@ -1,0 +1,22 @@
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"role": "assistant", "content": ""}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"content": "Reading both "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"content": "widgets — one moment."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "", "name": "read_data"}, "id": "call_abc", "type": "function"}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "{\"widget\": \"hold"}}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 1, "function": {"arguments": "", "name": "query"}, "id": "call_def", "type": "function"}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "ings\", \"date\": \"2026-12-28\"}"}}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 1, "function": {"arguments": "{\"sql\": \"SELECT 1\"}"}}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "model": "fixture", "choices": [{"index": 0, "delta": {}, "finish_reason": "tool_calls"}]}
+
+data: {"id": "chatcmpl-fixture", "object": "chat.completion.chunk", "choices": [], "usage": {"prompt_tokens": 3512, "completion_tokens": 96, "total_tokens": 3608, "prompt_tokens_details": {"cached_tokens": 3100}}}
+
+data: [DONE]
+

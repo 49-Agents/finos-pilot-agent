@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "fund": "Harbor Lane Capital",
+ "kind": "made up",
+ "as_of": "2026-10-26",
+ "last_close": "2026-10-23",
+ "currency": "USD",
+ "benchmark": "MKTX",
+ "sources": [
+  {
+   "what": "Everything in this pack",
+   "name": "Invented by make_pack.py",
+   "url": "",
+   "fetched": ""
+  }
+ ],
+ "positions_note": "Harbor Lane Capital is a made-up fund. Its positions, trades, limits and analyst notes are invented."
+}

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "command": "get_widget_data",
+ "request_id": null,
+ "message": "Widget data fetched.",
+ "data": [
+  {
+   "error_type": "not_found",
+   "content": "Widget with id param_boolean not found"
+  }
+ ]
+}

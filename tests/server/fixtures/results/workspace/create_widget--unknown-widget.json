@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "create_widget",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "does_not_exist",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":false,\"command\":\"create_widget\",\"request_id\":null,\"message\":\"Widget 'does_not_exist' not found in 'Reference backend'. Call list_available_widgets to get valid origin/widget_id pairs.\",\"error\":{\"code\":\"command_failed\",\"message\":\"Widget 'does_not_exist' not found in 'Reference backend'. Call list_available_widgets to get valid origin/widget_id pairs.\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "create1",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581526369,
+ "isHidden": true,
+ "uuid": "92caf07a-b540-4ca4-913a-94ad6198d343"
+}

@@ -1,0 +1,10 @@
+{
+ "about": "Two step rows, text, a step row, text: two messages.",
+ "events": [
+  {"step":"Reading your positions"},
+  {"step":"Comparing with last week"},
+  {"say":"**Point 1.** The long end moved most, and your position in the ten-year note carried 1 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for.\n\n**Point 2.** The long end moved most, and your position in the ten-year note carried 2 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for.\n\n**Point 3.** The long end moved most, and your position in the ten-year note carried 3 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for."},
+  {"step":"Checking the hedge"},
+  {"say":"## What it means\n\n**Point 4.** The long end moved most, and your position in the ten-year note carried 4 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for.\n\n**Point 5.** The long end moved most, and your position in the ten-year note carried 5 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for.\n\n**Point 6.** The long end moved most, and your position in the ten-year note carried 6 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for.\n\n**Point 7.** The long end moved most, and your position in the ten-year note carried 7 basis points of it. Nothing else in the book came near that, and the hedge did what it was bought for."}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "update_widget_in_dashboard",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "2ed7c3e8-dad1-4d69-bf2c-ec2915733f0b",
+    "origin": "Workspace",
+    "id": "2ed7c3e8-dad1-4d69-bf2c-ec2915733f0b",
+    "input_args": {
+     "url": "https://example.com/"
+    }
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Widget with uuid '2ed7c3e8-dad1-4d69-bf2c-ec2915733f0b' updated successfully with arguments {\"url\":\"https://example.com/\"}"
+  }
+ ],
+ "extra_state": {
+  "job": "plain-b",
+  "i": 1
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798591907185,
+ "isHidden": true,
+ "uuid": "218a99d2-6f05-4361-a6c3-2aa84420fa83"
+}

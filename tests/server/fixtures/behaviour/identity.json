@@ -1,0 +1,39 @@
+{
+ "request_headers": [
+  "accept",
+  "accept-encoding",
+  "accept-language",
+  "content-length",
+  "content-type",
+  "host",
+  "x-trace-id",
+  "x-workspace-identity",
+  "x-workspace-user"
+ ],
+ "identity_token_shape": {
+  "present": true,
+  "alg": "ES256",
+  "has_kid": true,
+  "header_names": [
+   "alg",
+   "kid",
+   "typ"
+  ],
+  "claim_names": [
+   "aud",
+   "email",
+   "exp",
+   "iat",
+   "iss",
+   "jti",
+   "sub"
+  ],
+  "aud": "http://fa-w1:6060",
+  "iss": "http://localhost:8000",
+  "lifetime_seconds": 300
+ },
+ "x_trace_id_per_chat": [
+  "7b7c6f5e-a391-464f-9d13-ef2e53ab5fb0",
+  "54d7c5ec-4101-4c66-a95e-0aef77b033ec"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "role": "tool",
+ "function": "get_extra_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "Reference backend",
+    "id": "param_boolean",
+    "input_args": {
+     "active_only": true
+    }
+   }
+  ]
+ },
+ "data": [
+  {
+   "error_type": "not_found",
+   "content": "input_args names no param of this widget: active_only. Its params are: include_details."
+  }
+ ],
+ "extra_state": {
+  "job": "nav-extra",
+  "i": 2
+ }
+}

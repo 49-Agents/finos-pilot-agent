@@ -1,0 +1,41 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "Harbor Lane portfolio",
+    "id": "positions",
+    "input_args": {}
+   },
+   {
+    "origin": "Workspace",
+    "id": "ed1e88c7-c7ee-467d-be19-f0491f673d03",
+    "widget_uuid": "ed1e88c7-c7ee-467d-be19-f0491f673d03",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "error_type": "not_found",
+   "content": "Widget with id positions not found"
+  },
+  {
+   "items": [
+    {
+     "content": "zz a note a plain user's agent made: 1 + 1 = 2",
+     "data_format": {
+      "data_type": "object",
+      "parse_as": "text"
+     }
+    }
+   ],
+   "extra_citations": []
+  }
+ ],
+ "extra_state": {
+  "job": "plain-b",
+  "i": 0
+ }
+}

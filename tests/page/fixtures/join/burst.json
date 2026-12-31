@@ -1,0 +1,14 @@
+[
+  { "text": "I read the positions and the value of the fund.", "calls": [{ "name": "read_data", "args": { "sources": [
+    { "id": "{{widget:Overview/Fund value}}" }, { "id": "{{widget:Overview/Positions}}" } ] } }] },
+  { "calls": [{ "name": "show", "args": { "as": "line", "title": "Fund value", "table": "t1", "x": "date", "y": ["nav"] } }] },
+  { "calls": [{ "name": "show", "args": { "as": "table", "title": "Positions", "table": "t2" } }] },
+  { "wait_ms": 1500, "text": [
+    "Our five largest positions are Medaquin Health, PAXL, GASQ, Banquora and Aeroquist, all long [S2]. ",
+    "Over the past month two of them rose and the other three fell.\n\n",
+    "| Position | Side | What it did |\n|---|---|---|\n| Medaquin Health | long | rose |\n| PAXL | long | fell |\n| GASQ | long | fell |\n| Banquora | long | fell a little |\n| Aeroquist | long | rose |\n\n",
+    "- **Together:** they are the largest part of the fund [S2], and they lost money over the month.\n",
+    "- **Against the benchmark:** Medaquin Health, Aeroquist and Banquora did better, PAXL and GASQ did worse.\n",
+    "- **No trading effect:** none of the five was traded, so the result comes from their prices alone [S1].\n\n",
+    "\"Past month\" here means the last trading days up to the day the data ends." ] }
+]

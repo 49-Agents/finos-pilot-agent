@@ -1,0 +1,1208 @@
+{
+  "widgets": {
+    "primary": [],
+    "secondary": [
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "fund_summary",
+        "uuid": "9742e317-0ad5-5d47-9c1d-0f7553bcf152",
+        "name": "Fund summary",
+        "description": "Headline figures of the fund: value, profit and loss, gross and net exposure, limits.",
+        "widget_type": "kit-kpi",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "label",
+          "value",
+          "kind",
+          "currency",
+          "decimals",
+          "change",
+          "note"
+        ],
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "nav_history",
+        "uuid": "637c5703-5f71-5bad-9acb-a95849ebc9a7",
+        "name": "Fund value",
+        "description": "The fund's net asset value at each close.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "date",
+          "nav"
+        ],
+        "params": [
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "ytd",
+            "current_value": "ytd",
+            "options": [
+              "1m",
+              "3m",
+              "ytd"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "sector_chart",
+        "uuid": "46b07331-841b-58ee-9678-4934c1e8d4a6",
+        "name": "Exposure by sector: chart",
+        "description": "Long and short exposure of each sector, in percent of the fund.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "sector",
+          "long",
+          "short",
+          "net",
+          "gross",
+          "names"
+        ],
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "positions",
+        "uuid": "58605f6f-7413-5b4e-9650-d11c96425264",
+        "name": "Positions",
+        "description": "Every position with its weight in percent of the fund (short positions are negative) and its profit and loss.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "ticker",
+          "company",
+          "sector",
+          "industry",
+          "side",
+          "quantity",
+          "price",
+          "market_value",
+          "weight",
+          "average_price",
+          "day_pnl",
+          "month_pnl",
+          "ytd_pnl",
+          "unrealised_pnl",
+          "opened"
+        ],
+        "params": [
+          {
+            "name": "side",
+            "type": "text",
+            "description": "Long, short or both",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [
+              "all",
+              "long",
+              "short"
+            ],
+            "multi_select": false
+          },
+          {
+            "name": "sector",
+            "type": "text",
+            "description": "One sector or all",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [
+              "all",
+              "Communication Services",
+              "Consumer Discretionary",
+              "Consumer Staples",
+              "Energy",
+              "Financials",
+              "Health Care",
+              "Industrials",
+              "Information Technology",
+              "Materials",
+              "Real Estate",
+              "Utilities"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "about_data",
+        "uuid": "94979a33-c48e-5862-9ae3-8056c838d8aa",
+        "name": "About this data",
+        "description": "What is real and what is made up in this demo, and where the data comes from.",
+        "widget_type": "markdown",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "positions",
+        "uuid": "6fac2245-ba71-585b-b70f-13ae14092978",
+        "name": "Positions",
+        "description": "Every position with its weight in percent of the fund (short positions are negative) and its profit and loss.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "ticker",
+          "company",
+          "sector",
+          "industry",
+          "side",
+          "quantity",
+          "price",
+          "market_value",
+          "weight",
+          "average_price",
+          "day_pnl",
+          "month_pnl",
+          "ytd_pnl",
+          "unrealised_pnl",
+          "opened"
+        ],
+        "params": [
+          {
+            "name": "side",
+            "type": "text",
+            "description": "Long, short or both",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [
+              "all",
+              "long",
+              "short"
+            ],
+            "multi_select": false
+          },
+          {
+            "name": "sector",
+            "type": "text",
+            "description": "One sector or all",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [
+              "all",
+              "Communication Services",
+              "Consumer Discretionary",
+              "Consumer Staples",
+              "Energy",
+              "Financials",
+              "Health Care",
+              "Industrials",
+              "Information Technology",
+              "Materials",
+              "Real Estate",
+              "Utilities"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "daily_pnl",
+        "uuid": "8aeb20fd-1942-576c-a05e-95a8ee8f4242",
+        "name": "Daily profit and loss",
+        "description": "What the fund made or lost on each trading day.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "date",
+          "pnl"
+        ],
+        "params": [
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "1m",
+            "current_value": "1m",
+            "options": [
+              "1m",
+              "3m",
+              "ytd"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "trades",
+        "uuid": "76d2ebc5-c7b5-5c37-bf3f-453d2e750afa",
+        "name": "Trades",
+        "description": "The trades that built the current positions, newest first.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "id",
+          "date",
+          "ticker",
+          "action",
+          "quantity",
+          "price",
+          "value"
+        ],
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          },
+          {
+            "name": "period",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [
+              "all",
+              "30",
+              "90"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "limits",
+        "uuid": "0e25c2e2-080c-5515-9384-9918d3b3e494",
+        "name": "Limits",
+        "description": "The fund's risk limits, where it stands against each, and which are broken (status breach) or close (near).",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "limit",
+          "applies_to",
+          "current",
+          "maximum",
+          "minimum",
+          "unit",
+          "used",
+          "status"
+        ],
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "sector_chart",
+        "uuid": "6eb52d79-c4d2-5fd4-b865-5d2f2d2b30b1",
+        "name": "Exposure by sector: chart",
+        "description": "Long and short exposure of each sector, in percent of the fund.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "sector",
+          "long",
+          "short",
+          "net",
+          "gross",
+          "names"
+        ],
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "sector_exposure",
+        "uuid": "c8b73f46-d7df-5eda-ac3d-c8e693ab94b1",
+        "name": "Exposure by sector",
+        "description": "Long, short, net and gross exposure of each sector, in percent of the fund.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "sector",
+          "long",
+          "short",
+          "net",
+          "gross",
+          "names"
+        ],
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Workspace",
+        "widget_id": "147ccb9b-a6ac-5245-9aff-3fb3517dc44c",
+        "uuid": "147ccb9b-a6ac-5245-9aff-3fb3517dc44c",
+        "name": "Rate shock by sector",
+        "description": "What we assume each sector does when rates rise by one point",
+        "widget_type": "plugin",
+        "params": [],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z",
+          "fromArtifact": {
+            "artifactUuid": "4b551eea-e3f5-5976-bc99-838ed578277b",
+            "name": "Rate shock by sector"
+          }
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "holdings_calendar",
+        "uuid": "260b1faa-487b-55b2-8091-8a947e19ad77",
+        "name": "Holdings: reporting dates",
+        "description": "When the companies the fund holds report their results.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "date",
+          "day",
+          "ticker",
+          "company",
+          "when",
+          "status"
+        ],
+        "params": [
+          {
+            "name": "window",
+            "type": "text",
+            "description": "Which reporting dates to list",
+            "default_value": "next_30_days",
+            "current_value": "next_30_days",
+            "options": [
+              "this_week",
+              "next_week",
+              "next_30_days",
+              "last_30_days",
+              "all"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "holdings_news",
+        "uuid": "eaab00b7-685e-56e2-8a3b-dd86c600aa49",
+        "name": "Holdings: news",
+        "description": "Recent filings and announcements of the companies the fund holds.",
+        "widget_type": "newsfeed",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "columns": [
+          "title",
+          "date",
+          "author",
+          "excerpt",
+          "body"
+        ],
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "current_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {
+          "createdAt": "2026-10-23T20:15:00.000Z"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "origin": "Workspace",
+        "widget_id": "iframe",
+        "name": "Iframe",
+        "description": "Embed an iframe",
+        "category": "Others",
+        "sub_category": "Utils",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Workspace",
+        "widget_id": "mcp_app",
+        "name": "MCP App",
+        "description": "Shows the interactive app that an MCP server offers for one of its tools.",
+        "category": "Others",
+        "sub_category": "Utils",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "fund_summary",
+        "name": "Fund summary",
+        "description": "Headline figures of the fund: value, profit and loss, gross and net exposure, limits.",
+        "widget_type": "kit-kpi",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "positions",
+        "name": "Positions",
+        "description": "Every position with its weight in percent of the fund (short positions are negative) and its profit and loss.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "side",
+            "type": "text",
+            "description": "Long, short or both",
+            "default_value": "all",
+            "options": [
+              "all",
+              "long",
+              "short"
+            ],
+            "multi_select": false
+          },
+          {
+            "name": "sector",
+            "type": "text",
+            "description": "One sector or all",
+            "default_value": "all",
+            "options": [
+              "all",
+              "Communication Services",
+              "Consumer Discretionary",
+              "Consumer Staples",
+              "Energy",
+              "Financials",
+              "Health Care",
+              "Industrials",
+              "Information Technology",
+              "Materials",
+              "Real Estate",
+              "Utilities"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "sector_exposure",
+        "name": "Exposure by sector",
+        "description": "Long, short, net and gross exposure of each sector, in percent of the fund.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "sector_chart",
+        "name": "Exposure by sector: chart",
+        "description": "Long and short exposure of each sector, in percent of the fund.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "nav_history",
+        "name": "Fund value",
+        "description": "The fund's net asset value at each close.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "ytd",
+            "options": [
+              "1m",
+              "3m",
+              "ytd"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "daily_pnl",
+        "name": "Daily profit and loss",
+        "description": "What the fund made or lost on each trading day.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "1m",
+            "options": [
+              "1m",
+              "3m",
+              "ytd"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "trades",
+        "name": "Trades",
+        "description": "The trades that built the current positions, newest first.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          },
+          {
+            "name": "period",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "all",
+            "options": [
+              "all",
+              "30",
+              "90"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "limits",
+        "name": "Limits",
+        "description": "The fund's risk limits, where it stands against each, and which are broken (status breach) or close (near).",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "holdings_calendar",
+        "name": "Holdings: reporting dates",
+        "description": "When the companies the fund holds report their results.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "window",
+            "type": "text",
+            "description": "Which reporting dates to list",
+            "default_value": "next_30_days",
+            "options": [
+              "this_week",
+              "next_week",
+              "next_30_days",
+              "last_30_days",
+              "all"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "holdings_news",
+        "name": "Holdings: news",
+        "description": "Recent filings and announcements of the companies the fund holds.",
+        "widget_type": "newsfeed",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Portfolio",
+        "widget_id": "about_data",
+        "name": "About this data",
+        "description": "What is real and what is made up in this demo, and where the data comes from.",
+        "widget_type": "markdown",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Portfolio",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "quotes",
+        "name": "Quotes",
+        "description": "Last price and recent changes of every name followed and of the benchmark. Changes are in percent.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "price_history",
+        "name": "Price history",
+        "description": "Daily closing price of one company.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "The company, or the benchmark",
+            "default_value": "MERQ",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          },
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "6m",
+            "options": [
+              "1m",
+              "3m",
+              "6m",
+              "1y"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "relative_performance",
+        "name": "Against the benchmark",
+        "description": "One company's price and the benchmark, both set to 100 at the start of the range.",
+        "widget_type": "kit-chart",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "The company, or the benchmark",
+            "default_value": "MERQ",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          },
+          {
+            "name": "range",
+            "type": "text",
+            "description": "How far back",
+            "default_value": "6m",
+            "options": [
+              "1m",
+              "3m",
+              "6m",
+              "1y"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "earnings_calendar",
+        "name": "Earnings calendar",
+        "description": "When companies report their results, and whether before the open or after the close.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [
+          {
+            "name": "window",
+            "type": "text",
+            "description": "Which reporting dates to list",
+            "default_value": "next_30_days",
+            "options": [
+              "this_week",
+              "next_week",
+              "next_30_days",
+              "last_30_days",
+              "all"
+            ],
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "news",
+        "name": "Company news",
+        "description": "Recent filings and announcements, newest first.",
+        "widget_type": "newsfeed",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Market",
+        "widget_id": "fx_rates",
+        "name": "Exchange rates",
+        "description": "Units of each currency for one US dollar, now and a month ago.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Market",
+        "params": [],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Research",
+        "widget_id": "risk_figures",
+        "name": "Risk by name",
+        "description": "Volatility, beta, value at risk, drawdown, returns and liquidity of each name held. Percent figures. The list always holds every name; the chosen company is marked.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Research",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "The company the desk is about: marked here, read below",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Research",
+        "widget_id": "filings",
+        "name": "Filings",
+        "description": "The results releases on file, newest first. The list always holds every release; the chosen company's is marked.",
+        "widget_type": "kit-table",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Research",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "The company whose release is marked",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Research",
+        "widget_id": "filing_text",
+        "name": "Filing text",
+        "description": "The text of the chosen company's latest results release; without a company, the newest of all.",
+        "widget_type": "markdown",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Research",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "The company; all shows the newest release",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Research",
+        "widget_id": "analyst_notes",
+        "name": "Analyst notes",
+        "description": "Our analysts' thesis and what to watch for each name (invented).",
+        "widget_type": "markdown",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Research",
+        "params": [
+          {
+            "name": "ticker",
+            "type": "endpoint",
+            "description": "One company or all",
+            "default_value": "all",
+            "options": [],
+            "get_options": true,
+            "multi_select": false
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "origin": "Harbor Lane Research",
+        "widget_id": "risk_report",
+        "name": "Weekly risk note",
+        "description": "The week's risk note as a PDF: the fund, its limits and the most volatile names.",
+        "widget_type": "pdf",
+        "source": "Harbor Lane Capital (made-up fund). Market data: Invented by make_pack.py.",
+        "category": "Harbor Lane Research",
+        "params": [],
+        "metadata": {}
+      }
+    ]
+  },
+  "context": [],
+  "urls": [],
+  "workspace_state": {
+    "action_history": [],
+    "current_dashboard_uuid": "59b99e2e-c1e3-5af1-8681-f0b79445ce49",
+    "current_dashboard_info": {
+      "id": "59b99e2e-c1e3-5af1-8681-f0b79445ce49",
+      "name": "Fund overview",
+      "current_tab_id": "overview",
+      "current_tab_name": "Overview",
+      "tabs": [
+        {
+          "tab_id": "overview",
+          "tab_name": "Overview",
+          "widgets": [
+            {
+              "widget_uuid": "9742e317-0ad5-5d47-9c1d-0f7553bcf152",
+              "name": "Fund summary"
+            },
+            {
+              "widget_uuid": "637c5703-5f71-5bad-9acb-a95849ebc9a7",
+              "name": "Fund value"
+            },
+            {
+              "widget_uuid": "46b07331-841b-58ee-9678-4934c1e8d4a6",
+              "name": "Exposure by sector: chart"
+            },
+            {
+              "widget_uuid": "58605f6f-7413-5b4e-9650-d11c96425264",
+              "name": "Positions"
+            },
+            {
+              "widget_uuid": "94979a33-c48e-5862-9ae3-8056c838d8aa",
+              "name": "About this data"
+            }
+          ],
+          "layout": [
+            {
+              "widget_uuid": "9742e317-0ad5-5d47-9c1d-0f7553bcf152",
+              "x": 0,
+              "y": 0,
+              "w": 40,
+              "h": 8,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "637c5703-5f71-5bad-9acb-a95849ebc9a7",
+              "x": 0,
+              "y": 8,
+              "w": 22,
+              "h": 14,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "46b07331-841b-58ee-9678-4934c1e8d4a6",
+              "x": 22,
+              "y": 8,
+              "w": 18,
+              "h": 14,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "58605f6f-7413-5b4e-9650-d11c96425264",
+              "x": 0,
+              "y": 22,
+              "w": 40,
+              "h": 16,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "94979a33-c48e-5862-9ae3-8056c838d8aa",
+              "x": 0,
+              "y": 38,
+              "w": 40,
+              "h": 7,
+              "min_w": 8,
+              "min_h": 4
+            }
+          ]
+        },
+        {
+          "tab_id": "positions",
+          "tab_name": "Positions",
+          "widgets": [
+            {
+              "widget_uuid": "6fac2245-ba71-585b-b70f-13ae14092978",
+              "name": "Positions"
+            },
+            {
+              "widget_uuid": "8aeb20fd-1942-576c-a05e-95a8ee8f4242",
+              "name": "Daily profit and loss"
+            },
+            {
+              "widget_uuid": "76d2ebc5-c7b5-5c37-bf3f-453d2e750afa",
+              "name": "Trades"
+            }
+          ],
+          "layout": [
+            {
+              "widget_uuid": "6fac2245-ba71-585b-b70f-13ae14092978",
+              "x": 0,
+              "y": 0,
+              "w": 40,
+              "h": 20,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "8aeb20fd-1942-576c-a05e-95a8ee8f4242",
+              "x": 0,
+              "y": 20,
+              "w": 20,
+              "h": 14,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "76d2ebc5-c7b5-5c37-bf3f-453d2e750afa",
+              "x": 20,
+              "y": 20,
+              "w": 20,
+              "h": 14,
+              "min_w": 8,
+              "min_h": 4
+            }
+          ]
+        },
+        {
+          "tab_id": "risk",
+          "tab_name": "Risk",
+          "widgets": [
+            {
+              "widget_uuid": "0e25c2e2-080c-5515-9384-9918d3b3e494",
+              "name": "Limits"
+            },
+            {
+              "widget_uuid": "6eb52d79-c4d2-5fd4-b865-5d2f2d2b30b1",
+              "name": "Exposure by sector: chart"
+            },
+            {
+              "widget_uuid": "c8b73f46-d7df-5eda-ac3d-c8e693ab94b1",
+              "name": "Exposure by sector"
+            },
+            {
+              "widget_uuid": "147ccb9b-a6ac-5245-9aff-3fb3517dc44c",
+              "name": "Rate shock by sector"
+            }
+          ],
+          "layout": [
+            {
+              "widget_uuid": "0e25c2e2-080c-5515-9384-9918d3b3e494",
+              "x": 0,
+              "y": 0,
+              "w": 40,
+              "h": 9,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "6eb52d79-c4d2-5fd4-b865-5d2f2d2b30b1",
+              "x": 0,
+              "y": 9,
+              "w": 20,
+              "h": 13,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "c8b73f46-d7df-5eda-ac3d-c8e693ab94b1",
+              "x": 20,
+              "y": 9,
+              "w": 20,
+              "h": 13,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "147ccb9b-a6ac-5245-9aff-3fb3517dc44c",
+              "x": 0,
+              "y": 25,
+              "w": 20,
+              "h": 14,
+              "min_w": 8,
+              "min_h": 4
+            }
+          ]
+        },
+        {
+          "tab_id": "calendar",
+          "tab_name": "Calendar and news",
+          "widgets": [
+            {
+              "widget_uuid": "260b1faa-487b-55b2-8091-8a947e19ad77",
+              "name": "Holdings: reporting dates"
+            },
+            {
+              "widget_uuid": "eaab00b7-685e-56e2-8a3b-dd86c600aa49",
+              "name": "Holdings: news"
+            }
+          ],
+          "layout": [
+            {
+              "widget_uuid": "260b1faa-487b-55b2-8091-8a947e19ad77",
+              "x": 0,
+              "y": 0,
+              "w": 21,
+              "h": 22,
+              "min_w": 8,
+              "min_h": 4
+            },
+            {
+              "widget_uuid": "eaab00b7-685e-56e2-8a3b-dd86c600aa49",
+              "x": 21,
+              "y": 0,
+              "w": 19,
+              "h": 22,
+              "min_w": 8,
+              "min_h": 4
+            }
+          ]
+        }
+      ],
+      "groups": []
+    },
+    "current_page_context": "dashboard"
+  },
+  "workspace_options": {
+    "widget-global-search": true,
+    "mcp-tools": true,
+    "lead-on-screen": true,
+    "act-for-me": true,
+    "show-steps": true
+  },
+  "timezone": "America/New_York",
+  "tools": [],
+  "skills_catalog": [
+    {
+      "slug": "first-day-tour",
+      "description": "Show a new user around FINOS Workspace: apps, data connections, widgets, the agents and a dashboard. Use when someone is new, lost, or asks for a tour.",
+      "updatedAt": "2026-10-23T20:15:00.000Z"
+    },
+    {
+      "slug": "connect-a-data-source",
+      "description": "Help the user connect a data backend (their prices, positions or risk service) and check that its widgets arrived. Use for 'how do I connect my data?'.",
+      "updatedAt": "2026-10-23T20:15:00.000Z"
+    },
+    {
+      "slug": "earnings-week-check",
+      "description": "Which holdings report earnings in the coming week, how big each position is, whether any is over its limit, and the news on it. Use for 'who reports this week?'.",
+      "updatedAt": "2026-10-23T20:15:00.000Z"
+    },
+    {
+      "slug": "explain-this-dashboard",
+      "description": "Explain what the user is looking at: each widget on the open dashboard or tab, its figures and what stands out. Use for 'what am I looking at?'.",
+      "updatedAt": "2026-10-23T20:15:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+49 Pilot
+Copyright 2026 49 Agents
+
+This product includes pypdf (https://github.com/py-pdf/pypdf), carried unchanged under
+server/vendor/ and licensed under BSD-3-Clause. Its license text stands next to it.

@@ -1,0 +1,26 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "zz-no-server",
+  "tool_name": "zz_server_tool",
+  "parameters": {}
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\n  \"error_type\": \"unexpected_error\",\n  \"content\": \"Error executing MCP tool \\\"zz_server_tool\\\": Server not found: zz-no-server\\n\\nServer not found: zz-no-server\"\n}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "agent-fetch",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798582143878,
+ "isHidden": true,
+ "uuid": "ea5878b1-a881-4caa-8102-4acbbe9253a0"
+}

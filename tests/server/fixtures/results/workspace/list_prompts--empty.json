@@ -1,0 +1,26 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "list_prompts",
+  "parameters": {}
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"list_prompts\",\"request_id\":null,\"message\":\"0 prompts.\",\"data\":{\"prompts\":[]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib2",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581695925,
+ "isHidden": true,
+ "uuid": "2b44822a-c808-40e0-a088-a730323870e9"
+}

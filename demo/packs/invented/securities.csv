@@ -1,0 +1,36 @@
+ticker,name,sector,industry,currency
+AERQ,Aeroquist,Industrials,Aerospace,USD
+BIOQ,Biquora,Health Care,Pharmaceuticals,USD
+BNKQ,Banquora,Financials,Banks,USD
+BRDX,Bardex Studios,Communication Services,Entertainment,USD
+BRWQ,Brewquist,Consumer Discretionary,Restaurants,USD
+CRDX,Cardoquin,Financials,Payments,USD
+CURX,Curavex,Health Care,Pharmaceuticals,USD
+DRLX,Drillaxis,Energy,Oil and gas,USD
+FZZQ,Fizzaro Drinks,Consumer Staples,Beverages,USD
+GASQ,Gasoquay,Materials,Industrial gases,USD
+GLDQ,Galdoway Partners,Financials,Investment banks,USD
+GRDQ,Gridaquin Power,Utilities,Electric utilities,USD
+GRMX,Grimoux Foundry,Information Technology,Semiconductors,USD
+HEXR,Hexarine Logic,Information Technology,Semiconductors,USD
+HOMX,Homexa Brands,Consumer Staples,Household products,USD
+KESX,Kestrix Footwear,Consumer Discretionary,Clothing,USD
+LOGQ,Logaquin Property,Real Estate,Warehouses,USD
+LUMQ,Lumaquill Devices,Information Technology,Semiconductors,USD
+MCHQ,Machaquin Works,Industrials,Machinery,USD
+MEDQ,Medaquin Health,Health Care,Health insurance,USD
+MERQ,Meriqo Social,Communication Services,Internet services,USD
+NODA,Nodaline,Information Technology,Semiconductors,USD
+ORLQ,Orliqa Marketplaces,Consumer Discretionary,Online retail,USD
+PAXL,Paxilon Computing,Information Technology,Computers,USD
+PHRX,Pharaxis Labs,Health Care,Pharmaceuticals,USD
+PRCQ,Parcelquin,Industrials,Freight and parcels,USD
+PTRQ,Petraquay Energy,Energy,Oil and gas,USD
+PYXQ,Payxen Networks,Financials,Payments,USD
+QORV,Quorvant Systems,Information Technology,Software,USD
+SAVQ,Savoquent,Communication Services,Internet services,USD
+STLQ,Stellaquay Media,Communication Services,Entertainment,USD
+TRVX,Trivex Micro,Information Technology,Semiconductors,USD
+VELQ,Velaquin Software,Information Technology,Software,USD
+VOLQ,Voltaquin Motors,Consumer Discretionary,Automobiles,USD
+WHLQ,Wholequay,Consumer Staples,Retail,USD

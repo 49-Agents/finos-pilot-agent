@@ -1,0 +1,179 @@
+{
+ "sent_events": [
+  [
+   "copilotStatusUpdate",
+   {
+    "eventType": "INFO",
+    "message": "zz step one",
+    "group": "reasoning",
+    "details": [
+     {
+      "Tool": "read_data",
+      "Widgets": "3",
+      "Time": "0.8 s"
+     }
+    ]
+   }
+  ],
+  [
+   "copilotStatusUpdate",
+   {
+    "eventType": "INFO",
+    "message": "zz step two",
+    "group": "reasoning",
+    "details": [
+     {
+      "Query": "SELECT sum(quantity) FROM t1",
+      "Result": "4850"
+     }
+    ]
+   }
+  ],
+  [
+   "copilotMessageChunk",
+   {
+    "delta": "Total quantity is 4,850."
+   }
+  ],
+  [
+   "copilotCitationCollection",
+   {
+    "citations": [
+     {
+      "id": "zz-cite-holdings",
+      "source_info": {
+       "type": "widget",
+       "name": "HTML table widget",
+       "origin": "Reference backend",
+       "widget_id": "html_table_widget",
+       "uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+       "metadata": {
+        "input_args": {},
+        "widget_uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+        "sid": "S1",
+        "tab_id": "zz-pin",
+        "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7"
+       },
+       "citable": true
+      },
+      "details": [
+       {
+        "Source type": "widget",
+        "Origin": "Reference backend",
+        "Data source": "HTML table widget",
+        "Rows": 5
+       }
+      ],
+      "signature": ""
+     }
+    ]
+   }
+  ],
+  [
+   "copilotMessageChunk",
+   {
+    "delta": "\n\nHere is a chart."
+   }
+  ],
+  [
+   "copilotMessageArtifact",
+   {
+    "type": "html",
+    "uuid": "zz-art-svg",
+    "name": "zz chart",
+    "description": "zz inline SVG",
+    "content": "<div style=\"font:14px sans-serif\"><svg viewBox=\"0 0 200 80\" width=\"100%\" height=\"80\" role=\"img\" aria-label=\"zz bars\"><rect x=\"0\" y=\"10\" width=\"120\" height=\"24\" fill=\"#0ea5e9\"/><rect x=\"0\" y=\"44\" width=\"70\" height=\"24\" fill=\"#f59e0b\"/><text x=\"126\" y=\"27\" font-size=\"12\" fill=\"currentColor\">1200</text><text x=\"76\" y=\"61\" font-size=\"12\" fill=\"currentColor\">800</text></svg></div>"
+   }
+  ],
+  [
+   "copilotMessageArtifact",
+   {
+    "type": "plugin",
+    "uuid": "zz-art-plugin",
+    "name": "zz rows",
+    "description": "zz plugin component",
+    "plugin": {
+     "id": "row-table",
+     "widget": "table"
+    },
+    "data": {
+     "rows": [
+      {
+       "label": "Alder",
+       "value": "1200"
+      },
+      {
+       "label": "Birchfield",
+       "value": "800"
+      }
+     ]
+    }
+   }
+  ],
+  [
+   "copilotStatusUpdate",
+   {
+    "eventType": "WARNING",
+    "message": "zz warning: data may be old",
+    "details": [
+     {
+      "Fetched": "2026-12-29"
+     }
+    ]
+   }
+  ],
+  [
+   "copilotMessageChunk",
+   {
+    "delta": "\n\nAfter the warning."
+   }
+  ],
+  [
+   "copilotPromptSuggestions",
+   {
+    "suggestions": [
+     "zz follow up one",
+     "zz follow up two"
+    ]
+   }
+  ]
+ ],
+ "stored_messages": [
+  {
+   "role": "human",
+   "content": "!show show1"
+  },
+  {
+   "role": "ai",
+   "content": "Total quantity is 4,850.<|start_citation_id|>zz-cite-holdings<|end_citation_id|>\n\nHere is a chart.<|start_artifact_id|>zz chart<|end_artifact_id|><|start_artifact_id|>zz rows<|end_artifact_id|>",
+   "agent_id": "zz_w1_recorder"
+  },
+  {
+   "role": "ai",
+   "content": "\n\nAfter the warning.",
+   "agent_id": "zz_w1_recorder"
+  },
+  {
+   "role": "human",
+   "content": "!noop after show"
+  }
+ ],
+ "stored_context": [
+  {
+   "uuid": "zz-art-svg",
+   "name": "zz chart",
+   "description": "zz inline SVG",
+   "data": {
+    "items": [
+     {
+      "content": "\"<div style=\\\"font:14px sans-serif\\\"><svg viewBox=\\\"0 0 200 80\\\" width=\\\"100%\\\" height=\\\"80\\\" role=\\\"img\\\" aria-label=\\\"zz bars\\\"><rect x=\\\"0\\\" y=\\\"10\\\" width=\\\"120\\\" height=\\\"24\\\" fill=\\\"#0ea5e9\\\"/><rect x=\\\"0\\\" y=\\\"44\\\" width=\\\"70\\\" height=\\\"24\\\" fill=\\\"#f59e0b\\\"/><text x=\\\"126\\\" y=\\\"27\\\" font-size=\\\"12\\\" fill=\\\"currentColor\\\">1200</text><text x=\\\"76\\\" y=\\\"61\\\" font-size=\\\"12\\\" fill=\\\"currentColor\\\">800</text></svg></div>\"",
+      "data_format": {
+       "data_type": "object",
+       "parse_as": "html"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

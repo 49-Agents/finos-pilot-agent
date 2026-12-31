@@ -1,0 +1,2550 @@
+{
+ "cut": {},
+ "path": "/v1/query",
+ "asgi": {
+  "version": "3.0",
+  "spec_version": "2.3"
+ },
+ "http_version": "1.1",
+ "received": 1798581438.809801,
+ "headers": {
+  "host": "fa-w1:6060",
+  "x-workspace-user": "<email>",
+  "x-workspace-identity": "<token>",
+  "accept-encoding": "identity",
+  "accept": "*/*",
+  "accept-language": "en-US,en;q=0.9",
+  "content-type": "application/json",
+  "x-trace-id": "7b7c6f5e-a391-464f-9d13-ef2e53ab5fb0",
+  "content-length": "57886"
+ },
+ "body": {
+  "widgets": {
+   "primary": [],
+   "secondary": [
+    {
+     "origin": "Reference backend",
+     "widget_id": "html_widget",
+     "uuid": "df046e51-b76d-4573-8f15-c130c22625b6",
+     "name": "HTML widget",
+     "description": "A portfolio summary that the backend renders as HTML, in the app's theme, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "html_table_widget",
+     "uuid": "b680734b-0b5a-48ef-acfe-7165ce00caa5",
+     "name": "HTML table widget",
+     "description": "The holdings of a sample portfolio as an HTML table, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "markdown_widget",
+     "uuid": "ba079512-0238-469e-8c2b-d9a06f4e23f3",
+     "name": "Markdown widget",
+     "description": "Formatted text that the backend returns as Markdown",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "newsfeed_widget",
+     "uuid": "fef65d11-6f9b-408c-80c1-f60b82c06668",
+     "name": "News feed widget",
+     "description": "Invented articles about invented companies, filtered by category",
+     "widget_type": "newsfeed",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [
+      {
+       "name": "category",
+       "type": "text",
+       "description": "Show the articles of one category",
+       "default_value": "all",
+       "current_value": "all",
+       "options": [
+        "all",
+        "business",
+        "tech"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "pdf_widget",
+     "uuid": "7ff1b727-eb2d-471b-81d7-1d5a36940834",
+     "name": "PDF widget",
+     "description": "A sample report that the backend returns as a PDF file",
+     "widget_type": "pdf",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "iframe_widget",
+     "uuid": "b1e65623-cd29-47a2-a5ff-15a3f0fdbfc9",
+     "name": "Iframe widget",
+     "description": "A page that the backend serves and the widget opens in a frame",
+     "widget_type": "iframe",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_text",
+     "uuid": "acbad47c-d63b-4f63-9f2f-4512f1be463b",
+     "name": "Text parameter",
+     "description": "A text box whose value the backend echoes",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "name",
+       "type": "text",
+       "description": "A name to greet",
+       "default_value": "Analyst",
+       "current_value": "Analyst",
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_number",
+     "uuid": "cf32c366-c658-4989-bc2b-5837d76edc0f",
+     "name": "Number parameter",
+     "description": "A number that sets how many holdings the widget lists",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "count",
+       "type": "number",
+       "description": "How many holdings to list",
+       "default_value": 3,
+       "current_value": 3,
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_date",
+     "uuid": "31864fe3-7ace-4ef7-be33-2f636c002e4c",
+     "name": "Date parameter",
+     "description": "A date picker whose default is one month before today",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "as_of",
+       "type": "date",
+       "description": "The date of the report",
+       "default_value": "2026-11-29",
+       "current_value": "2026-11-29",
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dropdown",
+     "uuid": "c3c581ec-617e-45ea-bcc3-dbe81493e99b",
+     "name": "Dropdown parameter",
+     "description": "A fixed list of choices",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "region",
+       "type": "text",
+       "description": "The region to summarize",
+       "default_value": "europe",
+       "current_value": "europe",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_endpoint_dropdown",
+     "uuid": "c30fcbe2-b606-4f85-889c-29bacd6b2a59",
+     "name": "Dropdown from an endpoint",
+     "description": "A dropdown whose choices the backend serves",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company to describe",
+       "default_value": "alder",
+       "current_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dependent_dropdown",
+     "uuid": "6b50749f-5ac7-47b9-8777-e50a81ef4914",
+     "name": "Dependent dropdowns",
+     "description": "A city dropdown whose choices depend on the chosen country",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "country",
+       "type": "text",
+       "description": "The country",
+       "default_value": "avalon",
+       "current_value": "avalon",
+       "options": [
+        "avalon",
+        "borealis"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "city",
+       "type": "endpoint",
+       "description": "A city of the chosen country",
+       "default_value": "harborview",
+       "current_value": "harborview",
+       "options": [],
+       "get_options": true,
+       "options_params": [
+        {
+         "name": "country",
+         "type": "text",
+         "description": "The country",
+         "inherit_value_from": "country"
+        }
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "company_profile",
+     "uuid": "f1449fea-f739-442b-a644-444c1c010e4c",
+     "name": "Company profile",
+     "description": "The profile of the chosen company",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Linked widgets",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company",
+       "default_value": "alder",
+       "current_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "company_performance",
+     "uuid": "efe22bdb-eef4-4429-9ad9-388d037bec99",
+     "name": "Company performance",
+     "description": "Three years of revenue and growth of the chosen company, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Linked widgets",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company",
+       "default_value": "alder",
+       "current_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    }
+   ],
+   "extra": [
+    {
+     "origin": "Workspace",
+     "widget_id": "iframe",
+     "name": "Iframe",
+     "description": "Embed an iframe",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "mcp_app",
+     "name": "MCP App",
+     "description": "Shows the interactive app that an MCP server offers for one of its tools.",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "markdown_widget",
+     "name": "Markdown widget",
+     "description": "Formatted text that the backend returns as Markdown",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "markdown_widget_with_image",
+     "name": "Markdown widget with an image",
+     "description": "Markdown that embeds an SVG chart as a data URL",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "markdown_widget_with_error",
+     "name": "Markdown widget with an error",
+     "description": "A widget whose endpoint fails on purpose, to show how an error looks",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "html_widget",
+     "name": "HTML widget",
+     "description": "A portfolio summary that the backend renders as HTML, in the app's theme, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "html_table_widget",
+     "name": "HTML table widget",
+     "description": "The holdings of a sample portfolio as an HTML table, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "newsfeed_widget",
+     "name": "News feed widget",
+     "description": "Invented articles about invented companies, filtered by category",
+     "widget_type": "newsfeed",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [
+      {
+       "name": "category",
+       "type": "text",
+       "description": "Show the articles of one category",
+       "default_value": "all",
+       "options": [
+        "all",
+        "business",
+        "tech"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "pdf_widget",
+     "name": "PDF widget",
+     "description": "A sample report that the backend returns as a PDF file",
+     "widget_type": "pdf",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "pdf_widget_base64",
+     "name": "PDF widget from base64",
+     "description": "The same report, returned as JSON with the file in base64",
+     "widget_type": "pdf",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "pdf_widget_url",
+     "name": "PDF widget from a URL",
+     "description": "The same report, returned as JSON with the address of the file",
+     "widget_type": "pdf",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "iframe_widget",
+     "name": "Iframe widget",
+     "description": "A page that the backend serves and the widget opens in a frame",
+     "widget_type": "iframe",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_text",
+     "name": "Text parameter",
+     "description": "A text box whose value the backend echoes",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "name",
+       "type": "text",
+       "description": "A name to greet",
+       "default_value": "Analyst",
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_number",
+     "name": "Number parameter",
+     "description": "A number that sets how many holdings the widget lists",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "count",
+       "type": "number",
+       "description": "How many holdings to list",
+       "default_value": 3,
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_boolean",
+     "name": "Boolean parameter",
+     "description": "A toggle that shows or hides the details of each company",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "include_details",
+       "type": "boolean",
+       "description": "Show the sector and headquarters",
+       "default_value": false,
+       "options": [
+        "true",
+        "false"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_date",
+     "name": "Date parameter",
+     "description": "A date picker whose default is one month before today",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "as_of",
+       "type": "date",
+       "description": "The date of the report",
+       "default_value": "2026-11-29",
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dropdown",
+     "name": "Dropdown parameter",
+     "description": "A fixed list of choices",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "region",
+       "type": "text",
+       "description": "The region to summarize",
+       "default_value": "europe",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_multi_select",
+     "name": "Multi-select parameter",
+     "description": "A dropdown in which several regions can be chosen",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "regions",
+       "type": "text",
+       "description": "The regions to summarize",
+       "default_value": "americas,europe",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": true
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_multiple_text",
+     "name": "Multiple text values",
+     "description": "A text box that takes several values",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "tags",
+       "type": "text",
+       "description": "Tags to list",
+       "default_value": "rates,credit",
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_endpoint_dropdown",
+     "name": "Dropdown from an endpoint",
+     "description": "A dropdown whose choices the backend serves",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company to describe",
+       "default_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dependent_dropdown",
+     "name": "Dependent dropdowns",
+     "description": "A city dropdown whose choices depend on the chosen country",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "country",
+       "type": "text",
+       "description": "The country",
+       "default_value": "avalon",
+       "options": [
+        "avalon",
+        "borealis"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "city",
+       "type": "endpoint",
+       "description": "A city of the chosen country",
+       "default_value": "harborview",
+       "options": [],
+       "get_options": true,
+       "options_params": [
+        {
+         "name": "country",
+         "type": "text",
+         "description": "The country",
+         "inherit_value_from": "country"
+        }
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_rows",
+     "name": "Parameters in rows",
+     "description": "Parameters placed on two rows of the parameter bar",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "region",
+       "type": "text",
+       "description": "The region",
+       "default_value": "americas",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "count",
+       "type": "number",
+       "description": "How many holdings",
+       "default_value": 2,
+       "options": [],
+       "multi_select": false
+      },
+      {
+       "name": "note",
+       "type": "text",
+       "description": "A note shown under the summary",
+       "default_value": null,
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_header",
+     "name": "Header parameter",
+     "description": "A parameter that travels as a request header instead of in the query",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "X-Desk",
+       "type": "text",
+       "description": "The desk, sent in the X-Desk header",
+       "default_value": "credit",
+       "options": [
+        "credit",
+        "rates"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_body",
+     "name": "Body parameters",
+     "description": "Parameters sent as a JSON body with POST",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "region",
+       "type": "text",
+       "description": "The region",
+       "default_value": "apac",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "limit",
+       "type": "number",
+       "description": "How many holdings",
+       "default_value": 2,
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_path",
+     "name": "Path parameter",
+     "description": "A parameter that fills a placeholder in the endpoint's path",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "region",
+       "type": "text",
+       "description": "The region in the path",
+       "default_value": "americas",
+       "options": [
+        "americas",
+        "europe",
+        "apac"
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "setting_stale_time",
+     "name": "Stale time",
+     "description": "Reuses a response for one minute before it fetches again",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget settings",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "setting_refetch_interval",
+     "name": "Refetch interval",
+     "description": "Fetches again every 15 seconds",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget settings",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "setting_cron_refetch",
+     "name": "Refetch on a schedule",
+     "description": "Fetches again every five minutes, on a cron schedule",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget settings",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "setting_data_update_display",
+     "name": "Data update display",
+     "description": "Tells the user that the data changes at 9:00 on weekdays",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget settings",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "setting_run_button",
+     "name": "Run button",
+     "description": "Fetches only when the user selects Run",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget settings",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "company_profile",
+     "name": "Company profile",
+     "description": "The profile of the chosen company",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Linked widgets",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company",
+       "default_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "company_performance",
+     "name": "Company performance",
+     "description": "Three years of revenue and growth of the chosen company, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Linked widgets",
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company",
+       "default_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "client_entries",
+     "name": "Client entry form",
+     "description": "A form that adds client records, and the records added so far",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Forms",
+     "params": [],
+     "metadata": {}
+    }
+   ]
+  },
+  "messages": [
+   {
+    "role": "human",
+    "content": "!noop"
+   }
+  ],
+  "context": [],
+  "urls": [],
+  "workspace_state": {
+   "action_history": [],
+   "current_dashboard_uuid": null,
+   "current_dashboard_info": null,
+   "current_page_context": "other"
+  },
+  "workspace_options": {
+   "widget-global-search": true,
+   "mcp-tools": true,
+   "lead-on-screen": true,
+   "show-steps": false
+  },
+  "timezone": "America/New_York",
+  "tools": [
+   {
+    "server_id": "agent-tools",
+    "name": "Agent Tools_fetch_webpage",
+    "tool_name": "fetch_webpage",
+    "description": "Fetch a web page or a supported image URL. Returns an overview with the title, outline, contents and opening text, plus a page_id when the page is kept for this chat.",
+    "url": "http://agent-mcp:8787/mcp",
+    "input_schema": {
+     "type": "object",
+     "properties": {
+      "url": {
+       "type": "string",
+       "format": "uri",
+       "description": "The URL to fetch"
+      },
+      "x-agent-url-sig": {
+       "description": "A signature of the address, which the agent gives only to an address that was in what the model was shown. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-conversation-id": {
+       "description": "The chat, filed under the user and the chat id. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-scope-sig": {
+       "description": "An HMAC of the chat key, made with the agent's AGENT_SCOPE_SECRET. A tool checks it, so that a call cannot use another user's chat. The agent sets it.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "url"
+     ],
+     "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+   },
+   {
+    "server_id": "agent-tools",
+    "name": "Agent Tools_inspect_webpage",
+    "tool_name": "inspect_webpage",
+    "description": "Read selected parts of a page held in this chat, by its page_id. Available views include its text from an offset, exact phrase matches, passages on a topic, fetched images, inline figures, elements by CSS selector, links, tables, embedded JSON, or its HTML source. Every view returns a bounded amount; use offset and limit to go on.",
+    "url": "http://agent-mcp:8787/mcp",
+    "input_schema": {
+     "type": "object",
+     "properties": {
+      "page_id": {
+       "type": "string",
+       "description": "The page_id from the overview of a page held in this chat."
+      },
+      "view": {
+       "type": "string",
+       "enum": [
+        "text",
+        "find",
+        "search",
+        "visual",
+        "select",
+        "links",
+        "tables",
+        "data",
+        "raw"
+       ],
+       "description": "text: the page's readable text from an offset. find: exact occurrences of a phrase. search: passages relevant to a topic or question, with text offsets. visual: inspect a fetched image or the inline figures and captions of an HTML page. select: the elements that a CSS selector names. links: the page's links. tables: its HTML tables (loaded as tables you can query with SQL). data: JSON that the page embeds (JSON-LD, framework data), as a list, or one part by path. raw: the page's HTML source, from an offset or around a phrase."
+      },
+      "selector": {
+       "description": "A CSS selector. For select, the elements to show; for text, find, search, links and tables, the part of the page to read.",
+       "type": "string"
+      },
+      "query": {
+       "description": "search: a topic or question. visual: an optional question about the image or figures. find and raw: a literal phrase. links: only the links whose text or address contains it.",
+       "type": "string"
+      },
+      "path": {
+       "description": "data: a path into one source, such as 0.props.items.2. Leave it out to list the sources.",
+       "type": "string"
+      },
+      "offset": {
+       "description": "Where to start: a character for text and raw, an item (match, element, link, table) for the other views.",
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 9007199254740991
+      },
+      "limit": {
+       "description": "How much: characters for text, raw and data (default 6000, at most 12000), items for the other views.",
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 9007199254740991
+      },
+      "x-agent-conversation-id": {
+       "description": "The chat, filed under the user and the chat id. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-scope-sig": {
+       "description": "An HMAC of the chat key, made with the agent's AGENT_SCOPE_SECRET. A tool checks it, so that a call cannot use another user's chat. The agent sets it.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "page_id",
+      "view"
+     ],
+     "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+   },
+   {
+    "server_id": "agent-tools",
+    "name": "Agent Tools_list_documents",
+    "tool_name": "list_documents",
+    "description": "List documents currently uploaded in this conversation. Returns each document's id, name, format, and its chunk count when already indexed. Use this when the user asks which files are attached. Listing needs only their metadata.",
+    "url": "http://agent-mcp:8787/mcp",
+    "input_schema": {
+     "type": "object",
+     "properties": {
+      "x-agent-conversation-id": {
+       "description": "The chat, filed under the user and the chat id. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-scope-sig": {
+       "description": "An HMAC of the chat key, made with the agent's AGENT_SCOPE_SECRET. A tool checks it, so that a call cannot use another user's chat. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-documents": {
+       "description": "Attachments known to the agent in this turn.",
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "description": "The id of the document."
+         },
+         "name": {
+          "type": "string",
+          "description": "The file name."
+         },
+         "format": {
+          "type": "string",
+          "description": "The file extension or format."
+         }
+        },
+        "required": [
+         "id",
+         "name",
+         "format"
+        ]
+       }
+      }
+     },
+     "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_workspace_snapshot",
+    "tool_name": "get_workspace_snapshot",
+    "description": "Request a fresh FINOS Workspace snapshot from the connected browser. Call this first when you need current dashboard state, dashboard identifiers across the workspace, or skill identifiers. The snapshot is intentionally compact: use list_available_widgets, get_widget_schema, and manage_dashboard for deeper follow-up inspection. dashboard_composition exposes deterministic tabs, layout coordinates, and groups for the current dashboard. If snapshot.skills lists a skill relevant to the request, call get_skill_content with its slug before composing.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {},
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_widget_data",
+    "tool_name": "get_widget_data",
+    "description": "Fetch current data for one FINOS Workspace data source. Only use this after selecting an exact widget identity and explicit data_args.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "origin": {
+       "description": "Widget origin. Pass origin exactly as returned by list_available_widgets.",
+       "type": "string"
+      },
+      "widget_id": {
+       "description": "Widget type identifier from list_available_widgets or the workspace snapshot.",
+       "type": "string"
+      },
+      "data_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object of explicit parameter values for this data source. A widget that sets raw answers with the rows it shows, not with its HTML or chart."
+      },
+      "widget_uuid": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Canonical widget instance UUID (preferred identifier). Get it from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition.",
+       "default": null
+      }
+     },
+     "required": [
+      "origin",
+      "widget_id"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_list_available_widgets",
+    "tool_name": "list_available_widgets",
+    "description": "List widgets available to the current FINOS Workspace session. Returns deterministic widget identities for later get_widget_schema and create_widget calls. Each returned widget includes origin; pass origin to other widget tools exactly as returned by list_available_widgets. A blank origin means the catalog is invalid. Only the deterministic plain-create subset is returned: widgets that still require runtime-only bootstrap are intentionally excluded; use add_generative_widget for notes. Without filters the entire catalog is returned, which can be hundreds of widgets — prefer a filter when you know the source. Large unfiltered results return a compact index plus a result_ref resource with the full catalog.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "origin": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Filter: friendly catalog label matched exactly (e.g. 'Options Activity Monitor'). Use origin when working from a snapshot."
+      },
+      "backend_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Filter: backend UUID returned by manage_backends. Use backend_id when you have a UUID from manage_backends. Both filters can be passed together for a stricter match."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_widget_schema",
+    "tool_name": "get_widget_schema",
+    "description": "Fetch the exact schema for one available widget. data_args_schema and ui_args_schema are closed JSON Schemas for the data_args and ui_args of create_widget and update_widget: a ui_args key or value they do not accept refuses the call, and a data_args value they do not accept is ignored with a warning. method is the widget's HTTP method, and each param's in says where its value goes in the widget's request: path, query, header or body. mcp_tool, when present, names the MCP tool of the widget's own backend that queries what the widget shows, and how its params fill the tool's arguments. The response includes grid_data when layout defaults or min/max constraints are defined for that widget. If a param returns requires_options_lookup=true, call get_params_options before using that param in create_widget or update_widget.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "origin": {
+       "description": "Widget origin. Pass origin exactly as returned by list_available_widgets.",
+       "type": "string"
+      },
+      "widget_id": {
+       "description": "Widget type identifier from list_available_widgets or the workspace snapshot.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "origin",
+      "widget_id"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_params_options",
+    "tool_name": "get_params_options",
+    "description": "Fetch the valid values for one widget parameter (one parameter option query per call). Only call this after get_widget_schema shows the exact param has requires_options_lookup=true, and do not invent values for that param.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "origin": {
+       "description": "Widget origin. Pass origin exactly as returned by list_available_widgets.",
+       "type": "string"
+      },
+      "widget_id": {
+       "description": "Widget type identifier from list_available_widgets or the workspace snapshot.",
+       "type": "string"
+      },
+      "param_name": {
+       "description": "Exact paramName from the widget schema.",
+       "type": "string"
+      },
+      "data_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object with the values required by the schema's options_lookup_params when present."
+      }
+     },
+     "required": [
+      "origin",
+      "widget_id",
+      "param_name"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_read_widget",
+    "tool_name": "read_widget",
+    "description": "Read one widget from the active dashboard. Identify the widget by widget_uuid (preferred) or widget_id.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "widget_uuid": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Canonical widget instance UUID (preferred identifier). Get it from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition.",
+       "default": null
+      },
+      "widget_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Widget type identifier; fallback only when exactly one matching widget instance exists on the target dashboard. Never use a widget title as an identifier.",
+       "default": null
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result.",
+       "default": null
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_create_widget",
+    "tool_name": "create_widget",
+    "description": "Create one widget on a target dashboard. Use list_available_widgets and get_widget_schema first. Use add_generative_widget for text notes and HTML widgets. Pass dry_run=true to validate and preview effective_params without changing the workspace.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "origin": {
+       "description": "Widget origin. Pass origin exactly as returned by list_available_widgets.",
+       "type": "string"
+      },
+      "widget_id": {
+       "description": "Widget type identifier from list_available_widgets or the workspace snapshot.",
+       "type": "string"
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result.",
+       "default": null
+      },
+      "data_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object of data parameter values, as data_args_schema from get_widget_schema defines them."
+      },
+      "ui_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object of UI config values, as ui_args_schema from get_widget_schema defines them."
+      },
+      "dry_run": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Validate and preview without changing the workspace: returns valid, effective_params, and warnings for this exact payload. A dry run that finds problems still returns ok=true; the verdict is in the data."
+      }
+     },
+     "required": [
+      "origin",
+      "widget_id"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_update_widget",
+    "tool_name": "update_widget",
+    "description": "Update one existing widget on a target dashboard. Identify the widget by widget_uuid (preferred) or widget_id. Use read_widget first to inspect current params, and verify effective_params in the response matches your intent; a plugin widget's settings come back as effective_ui_args.config. Send only the requested plugin settings in ui_args.config. Omitted settings keep their saved overrides. Reset an override only when the user explicitly asks. Config changes only: for placement (x, y, w, h, tab_id) use update_widget_layout. Pass dry_run=true to validate and preview effective_params without changing the workspace.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "widget_uuid": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Canonical widget instance UUID (preferred identifier). Get it from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition.",
+       "default": null
+      },
+      "widget_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Widget type identifier; fallback only when exactly one matching widget instance exists on the target dashboard. Never use a widget title as an identifier.",
+       "default": null
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result.",
+       "default": null
+      },
+      "data_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object of data parameter values, as data_args_schema from get_widget_schema defines them."
+      },
+      "ui_args": {
+       "anyOf": [
+        {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object of UI config values, as ui_args_schema from get_widget_schema defines them."
+      },
+      "dry_run": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Validate and preview without changing the workspace: returns valid, effective_params, and warnings for this exact payload. A dry run that finds problems still returns ok=true; the verdict is in the data."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_update_widget_layout",
+    "tool_name": "update_widget_layout",
+    "description": "Move or resize one widget in dashboard layout space. Identify the widget by widget_uuid (preferred) or widget_id. The layout grid is 40 columns wide: full width is w=40, half width is w=20, one quarter is w=10. If a navigation_bar is present, first content usually starts at y=2.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "x": {
+       "description": "The column of the widget's left edge on the dashboard grid.",
+       "type": "number"
+      },
+      "y": {
+       "description": "The row of the widget's top edge on the dashboard grid.",
+       "type": "number"
+      },
+      "w": {
+       "description": "The widget's width in grid columns.",
+       "type": "number"
+      },
+      "h": {
+       "description": "The widget's height in grid rows.",
+       "type": "number"
+      },
+      "widget_uuid": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Canonical widget instance UUID (preferred identifier). Get it from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition.",
+       "default": null
+      },
+      "widget_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Widget type identifier; fallback only when exactly one matching widget instance exists on the target dashboard. Never use a widget title as an identifier.",
+       "default": null
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result.",
+       "default": null
+      },
+      "tab_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Inner tab id from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition; pass it when moving a widget across tabs."
+      },
+      "min_w": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      },
+      "min_h": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      },
+      "max_w": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      },
+      "max_h": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      }
+     },
+     "required": [
+      "x",
+      "y",
+      "w",
+      "h"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_delete_widget",
+    "tool_name": "delete_widget",
+    "description": "Delete one widget from a target dashboard. Identify the widget by widget_uuid (preferred) or widget_id.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "widget_uuid": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Canonical widget instance UUID (preferred identifier). Get it from manage_dashboard operation='read' or get_workspace_snapshot.dashboard_composition.",
+       "default": null
+      },
+      "widget_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Widget type identifier; fallback only when exactly one matching widget instance exists on the target dashboard. Never use a widget title as an identifier.",
+       "default": null
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result.",
+       "default": null
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_manage_dashboard",
+    "tool_name": "manage_dashboard",
+    "description": "Create, read, or update one FINOS Workspace dashboard. Dashboard deletion is not available through this MCP surface. For create, pass name and optional dashboard_id and activate. For read, pass optional dashboard_id; omitted dashboard_id targets the current dashboard. For update, pass name; omitted dashboard_id resolves to the current dashboard the same way read does.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "create",
+        "read",
+        "update"
+       ],
+       "type": "string",
+       "description": "What to do with the dashboard."
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result."
+      },
+      "name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Dashboard display name. Required for create and update."
+      },
+      "activate": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "For create: route the browser to the new dashboard (default true)."
+      }
+     },
+     "required": [
+      "operation"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_manage_navigation_bar",
+    "tool_name": "manage_navigation_bar",
+    "description": "Create or mutate navigation tabs on an existing dashboard's navigation_bar widget. If the dashboard does not already have a navigation_bar widget, call operation='create' first; it creates or initializes navigation tabs on that dashboard and does not create a dashboard. After add_tabs, navigate_workspace to the generated slug tab_id, e.g. Q3 Review -> q3-review, before creating content for that tab.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "create",
+        "add_tabs",
+        "remove_tabs",
+        "rename_tabs"
+       ],
+       "type": "string",
+       "description": "What to do with the navigation tabs."
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result."
+      },
+      "tabs": {
+       "anyOf": [
+        {
+         "items": {
+          "additionalProperties": false,
+          "properties": {
+           "name": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "name"
+          ],
+          "type": "object"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Array of {\"name\": ...} objects, for example [{\"name\":\"Q3 Review\"}]; name is the only key (tab_id and tab_name are rejected) and tab_id is generated as the slug of name. Not a string array such as [\"Q3 Review\"]. Required for create, add_tabs, and remove_tabs."
+      },
+      "rename_map": {
+       "anyOf": [
+        {
+         "additionalProperties": {
+          "type": "string"
+         },
+         "type": "object"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Object mapping existing tab_id to new display name, for example {\"old-tab-id\":\"New Name\"}. Required for rename_tabs. Renaming changes the display label only; the tab_id keeps its original slug."
+      }
+     },
+     "required": [
+      "operation"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_navigate_workspace",
+    "tool_name": "navigate_workspace",
+    "description": "Navigate the FINOS Workspace browser to an existing dashboard or inner tab. For operation='dashboard', pass dashboard_id and optional tab_id. For operation='tab', pass tab_id and optional dashboard_id; omitted dashboard_id targets the current dashboard route.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "dashboard",
+        "tab"
+       ],
+       "type": "string",
+       "description": "Whether to move to a dashboard or to an inner tab."
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result."
+      },
+      "tab_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Inner tab slug id, e.g. q3-review. Required for operation='tab'."
+      }
+     },
+     "required": [
+      "operation"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_add_generative_widget",
+    "tool_name": "add_generative_widget",
+    "description": "Create a markdown note or HTML widget from inline content. The response includes widget_uuid; use that UUID for layout changes. To place the widget on a new tab, first call manage_navigation_bar operation='add_tabs', then navigate_workspace to the generated slug tab_id, then call this tool without inner_tab.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "widget_type": {
+       "enum": [
+        "note",
+        "html"
+       ],
+       "type": "string",
+       "description": "Use widget_type='note' for a text note, placed as a markdown widget."
+      },
+      "dashboard_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Dashboard UUID. Omit to target the current dashboard route. Never send placeholder strings such as active_dashboard, current_dashboard, null, or undefined; reuse session_context.current_dashboard_uuid from your previous tool result."
+      },
+      "data": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Content payload: the raw text or HTML content string."
+      },
+      "name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Display name for the new widget."
+      },
+      "description": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Short description for the new widget."
+      },
+      "inner_tab": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Places the new widget on an existing navigation tab only; it does not create a tab."
+      }
+     },
+     "required": [
+      "widget_type"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_manage_backends",
+    "tool_name": "manage_backends",
+    "description": "Manage FINOS Workspace data backends (the connections that power widgets). For list, returns each backend with id, name, url, status, and widget/app/agent counts. For add, requires name and url. For update, requires backend_id and at least one of name, url, endpoint_headers. For refresh, requires backend_id; re-fetches widgets and templates from the backend URL. For remove, requires backend_id. To author or debug a custom backend's widgets.json or apps.json, read the workspace://app-builder/index resource; it links the specs, minimal working examples, and validation/common-errors.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "list",
+        "add",
+        "update",
+        "refresh",
+        "remove"
+       ],
+       "type": "string",
+       "description": "What to do with the backends."
+      },
+      "backend_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Backend UUID from manage_backends operation='list'. Required for update, refresh, and remove."
+      },
+      "name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Backend display name."
+      },
+      "url": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Backend base URL."
+      },
+      "endpoint_headers": {
+       "anyOf": [
+        {
+         "items": {
+          "additionalProperties": false,
+          "properties": {
+           "key": {
+            "description": "The name of the header or of the query parameter.",
+            "type": "string"
+           },
+           "value": {
+            "description": "The value that the backend's endpoints receive.",
+            "type": "string"
+           },
+           "location": {
+            "enum": [
+             "headers",
+             "query"
+            ],
+            "type": "string",
+            "default": "headers",
+            "description": "Whether it goes in the headers or in the query."
+           }
+          },
+          "required": [
+           "key",
+           "value"
+          ],
+          "type": "object"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Array of {\"key\", \"value\", \"location\"} objects where location is \"headers\" (default) or \"query\"."
+      },
+      "validate_widgets": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "For add: defaults to true and surfaces a warning if widgets fail to load."
+      }
+     },
+     "required": [
+      "operation"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_manage_apps",
+    "tool_name": "manage_apps",
+    "description": "List, read, or instantiate FINOS Workspace apps (dashboard templates). There is no app update or delete through this MCP surface. Apps bundle tabs, widget layouts, parameter groups, and suggested prompts. Instantiating one is the programmatic equivalent of clicking an app in the gallery. For list, apps come from the user's own backends (type='backend'), apps shared through their organization (type='shared'), and saved apps they created or that were shared with them (type='saved'). Each app includes name, template_id, description, type, backend_id, backend_name, is_shared, and created_by. For read, requires app_name (or template_id); resolves across all app sources and returns the full app definition including tabs with layouts (or widgets for saved apps), parameter groups, suggested prompts, and the MCP servers that a backend app declares (mcp_servers, with name and url). For instantiate, requires app_name (or template_id); creates a fresh dashboard from the app template and returns its dashboard_id. Pass that dashboard_id to subsequent dashboard-targeting tools. Apps are defined by the apps.json a backend serves; to author one, read the workspace://app-builder/index resource.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "list",
+        "read",
+        "instantiate"
+       ],
+       "type": "string",
+       "description": "What to do with the apps."
+      },
+      "backend_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "For list: omit to return every app the user can see; pass backend_id only to filter to one backend (own or shared). Use manage_backends operation='list' to discover backend_id values."
+      },
+      "app_name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "App name for read and instantiate; either app_name or template_id is required."
+      },
+      "template_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "App template id; alternative to app_name."
+      },
+      "dashboard_name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "For instantiate: optional name for the created dashboard."
+      },
+      "activate": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "For instantiate: defaults to true and routes the browser to the new dashboard."
+      }
+     },
+     "required": [
+      "operation"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_skill_content",
+    "tool_name": "get_skill_content",
+    "description": "Load one skill body from the FINOS Workspace skill library. Works for user, plugin and agent skills. Get the slug from list_skills or snapshot.skills.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "slug": {
+       "description": "Exact skill slug from list_skills or the latest workspace snapshot (snapshot.skills).",
+       "type": "string"
+      },
+      "reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      }
+     },
+     "required": [
+      "slug"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_list_mcp_servers",
+    "tool_name": "list_mcp_servers",
+    "description": "List the MCP servers of the FINOS Workspace user: their own servers, the servers that their data backends declare, the servers that an administrator shared with them and the default servers of the deployment. Each server has id, name, url (query values hidden), enabled, connected, status, tool_count, header_names and origin ('user', 'backend', 'shared' or 'default'). Header values are never returned. Call it before save_mcp_server or remove_mcp_servers to get the server_id.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "query": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Optional text to filter by. Omit it to list every entry."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_save_mcp_server",
+    "tool_name": "save_mcp_server",
+    "description": "Add a user MCP server, or change one, in the FINOS Workspace AI Library. Needs an Admin or Developer account. To add a server, send name and url and no server_id. To change one, send its server_id from list_mcp_servers and the fields to change. headers is write-only: a header that the list leaves out stays as it is, and a header with value null is deleted. Names are unique. Servers that a data backend declares cannot be changed. A shared or default server can only be switched on or off with enabled. Returns the server, what changed ('added', 'edited' or 'unchanged') and its connection status.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "server_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Id of the user server to change, from list_mcp_servers. Omit it to add a server."
+      },
+      "name": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Server display name. Required to add a server."
+      },
+      "url": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "MCP server URL. Required to add a server."
+      },
+      "headers": {
+       "anyOf": [
+        {
+         "items": {
+          "additionalProperties": false,
+          "properties": {
+           "key": {
+            "description": "The name of the header that the MCP server receives.",
+            "type": "string"
+           },
+           "value": {
+            "anyOf": [
+             {
+              "type": "string"
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "default": null,
+            "description": "The value of the header. Null deletes the header. A value is never returned."
+           }
+          },
+          "required": [
+           "key"
+          ],
+          "type": "object"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Array of {\"key\", \"value\"} objects. A null value deletes the header; headers left out stay as they are."
+      },
+      "enabled": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Whether the Copilot uses the server's tools. New servers are enabled by default."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_remove_mcp_servers",
+    "tool_name": "remove_mcp_servers",
+    "description": "Remove user MCP servers from the FINOS Workspace AI Library. Needs an Admin or Developer account. Accepts 1 to 20 server ids from list_mcp_servers. Servers that a data backend declares, shared servers and default servers are refused. Returns the removed servers and the refused ids with a reason.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "server_ids": {
+       "description": "Ids of the user servers to remove, from list_mcp_servers.",
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "server_ids"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_list_skills",
+    "tool_name": "list_skills",
+    "description": "List the skills that the FINOS Workspace user can load: their own skills, plugin skills and the agent's skills. Each skill has slug, description, updated_at, source ('user', 'plugin' or 'agent') and, for plugin skills, plugin_name. Load a skill body with get_skill_content. Only user skills can be saved or deleted.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "query": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Optional text to filter by. Omit it to list every entry."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_save_skill",
+    "tool_name": "save_skill",
+    "description": "Add a user skill, or change one, in the FINOS Workspace AI Library. Needs an Admin or Developer account. A new slug adds a skill and needs content; an existing user slug from list_skills changes it. description holds at most 500 characters and content at most 20000. Fields left out stay as they are. Plugin and agent skills cannot be changed.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "slug": {
+       "description": "Skill slug: lowercase letters, digits and hyphens. Reuse a slug to change that skill.",
+       "type": "string"
+      },
+      "description": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "When the skill applies, shown in skill lists."
+      },
+      "content": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Skill body in markdown."
+      }
+     },
+     "required": [
+      "slug"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_delete_skills",
+    "tool_name": "delete_skills",
+    "description": "Delete user skills from the FINOS Workspace AI Library. Needs an Admin or Developer account. Accepts 1 to 20 slugs from list_skills. Plugin and agent skills are refused. Returns the removed slugs and the refused slugs with a reason.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "slugs": {
+       "description": "Slugs of the user skills to delete, from list_skills.",
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "slugs"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_list_prompts",
+    "tool_name": "list_prompts",
+    "description": "List the saved prompts of the FINOS Workspace user. Each prompt has id, prompt, widgets and updated_at. Call it before save_prompt or delete_prompts to get the prompt_id.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "query": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Optional text to filter by. Omit it to list every entry."
+      }
+     },
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_save_prompt",
+    "tool_name": "save_prompt",
+    "description": "Save a prompt in the FINOS Workspace prompt library, or change a saved one. Needs an Admin or Developer account. Omit prompt_id to add a prompt; pass a prompt_id from list_prompts to change that prompt.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "prompt": {
+       "description": "Prompt text.",
+       "type": "string"
+      },
+      "prompt_id": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Id of the saved prompt to change, from list_prompts. Omit it to add a prompt."
+      },
+      "widgets": {
+       "anyOf": [
+        {
+         "items": {
+          "type": "string"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Widget ids the prompt applies to, from list_available_widgets."
+      }
+     },
+     "required": [
+      "prompt"
+     ],
+     "type": "object"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_delete_prompts",
+    "tool_name": "delete_prompts",
+    "description": "Delete saved prompts from the FINOS Workspace prompt library. Needs an Admin or Developer account. Accepts 1 to 50 prompt ids from list_prompts. Returns the removed ids and the refused ids with a reason.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {
+      "prompt_ids": {
+       "description": "Ids of the saved prompts to delete, from list_prompts.",
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "prompt_ids"
+     ],
+     "type": "object"
+    }
+   }
+  ],
+  "skills_catalog": [
+   {
+    "slug": "read-rows",
+    "description": "How to read a row table",
+    "updatedAt": "2026-12-29T20:44:58Z"
+   }
+  ],
+  "plugin_artifacts": [
+   {
+    "plugin": "row-table",
+    "widget": "table",
+    "name": "Row table",
+    "description": "A short table of labels and values",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "maxItems": 50,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "label",
+         "value"
+        ],
+        "properties": {
+         "label": {
+          "type": "string",
+          "maxLength": 60
+         },
+         "value": {
+          "type": "number"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

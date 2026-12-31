@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "create_widget",
+  "parameters": {
+   "dashboard_id": "f777de3e-80c7-4cc2-9ead-f05f5d06c004",
+   "origin": "Workspace",
+   "widget_id": "iframe"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"create_widget\",\"request_id\":null,\"message\":\"Widget created.\",\"data\":{\"widget_uuid\":\"b3ebc8bf-b533-4a21-aa3f-20e29b64f92e\",\"dashboard_id\":\"f777de3e-80c7-4cc2-9ead-f05f5d06c004\",\"effective_params\":{},\"grid_data\":{\"x\":0,\"y\":34,\"w\":40,\"h\":10},\"inner_tab\":null}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "plain-c",
+  "i": 4
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798592055758,
+ "isHidden": true,
+ "uuid": "a5f812b7-98f1-4340-a00e-d9e6f64dd93b"
+}

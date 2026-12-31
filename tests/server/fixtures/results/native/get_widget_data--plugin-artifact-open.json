@@ -1,0 +1,27 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+    "origin": "Workspace",
+    "id": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"rows\":[{\"label\":\"Alder Capital\",\"value\":1200},{\"label\":\"Birchfield Holdings\",\"value\":800}]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "plug-on",
+  "i": 0
+ }
+}

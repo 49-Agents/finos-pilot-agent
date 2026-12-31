@@ -1,0 +1,97 @@
+{
+ "id": "3-reporters-last-month",
+ "as_of": "2026-10-26",
+ "question": "What have the names that report this week made or lost us over the last month, and what do their one-day value-at-risk figures add up to?",
+ "needs": [
+  "market/earnings_calendar (window this_week)",
+  "portfolio/positions",
+  "research/risk_figures"
+ ],
+ "answer": {
+  "names": [
+   {
+    "ticker": "BIOQ",
+    "month_pnl": -717562,
+    "var95_value": 219327
+   },
+   {
+    "ticker": "CRDX",
+    "month_pnl": 513946,
+    "var95_value": 264562
+   },
+   {
+    "ticker": "CURX",
+    "month_pnl": -2039422,
+    "var95_value": 522479
+   },
+   {
+    "ticker": "DRLX",
+    "month_pnl": 577808,
+    "var95_value": 177794
+   },
+   {
+    "ticker": "GASQ",
+    "month_pnl": -1267506,
+    "var95_value": 259862
+   },
+   {
+    "ticker": "GLDQ",
+    "month_pnl": 424116,
+    "var95_value": 202931
+   },
+   {
+    "ticker": "MCHQ",
+    "month_pnl": 199456,
+    "var95_value": 278259
+   },
+   {
+    "ticker": "MEDQ",
+    "month_pnl": 785400,
+    "var95_value": 229408
+   },
+   {
+    "ticker": "NODA",
+    "month_pnl": 92004,
+    "var95_value": 270209
+   },
+   {
+    "ticker": "PAXL",
+    "month_pnl": 832986,
+    "var95_value": 496836
+   },
+   {
+    "ticker": "PHRX",
+    "month_pnl": -182030,
+    "var95_value": 281618
+   },
+   {
+    "ticker": "PTRQ",
+    "month_pnl": 237566,
+    "var95_value": 120438
+   },
+   {
+    "ticker": "PYXQ",
+    "month_pnl": 148320,
+    "var95_value": 489897
+   },
+   {
+    "ticker": "STLQ",
+    "month_pnl": -689290,
+    "var95_value": 255174
+   },
+   {
+    "ticker": "VELQ",
+    "month_pnl": 204594,
+    "var95_value": 140421
+   },
+   {
+    "ticker": "VOLQ",
+    "month_pnl": 1469688,
+    "var95_value": 502959
+   }
+  ],
+  "month_pnl_total": 590074,
+  "var95_value_total": 4712174
+ },
+ "say": "Over the last 21 trading days they made 590,074 USD; their one-day VaR figures add up to 4,712,174 USD (a sum, without netting between names)."
+}

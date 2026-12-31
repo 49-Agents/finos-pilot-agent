@@ -1,0 +1,56 @@
+{
+ "agents_page": {
+  "tabs": [
+   "AI Agents",
+   "MCP Servers",
+   "Skills",
+   "Prompts"
+  ],
+  "agents": [
+   "Agent"
+  ],
+  "add_agent_buttons": 0
+ },
+ "api": [
+  {
+   "request": "GET /app/custom-copilot",
+   "status": 200,
+   "answer": []
+  },
+  {
+   "request": "POST /app/custom-copilot/discover",
+   "status": 403,
+   "answer": {
+    "detail": "Your account type cannot add connections",
+    "status": 403
+   }
+  },
+  {
+   "request": "PUT /app/custom-copilot",
+   "status": 403,
+   "answer": {
+    "detail": "Your account type cannot add connections",
+    "status": 403
+   }
+  },
+  {
+   "request": "POST /app/custom-copilot/00000000-0000-4000-8000-000000000009/relay",
+   "status": 404,
+   "answer": {
+    "detail": "this agent is not available to you",
+    "status": 404
+   }
+  }
+ ],
+ "asked_of_the_default_agent": [
+  "GET /agents.json",
+  "POST /v1/query",
+  "POST /v1/generate/chat/title",
+  "POST /v1/generate/widget_info"
+ ],
+ "headers_to_the_default_agent": [
+  "authorization",
+  "content-type",
+  "x-trace-id"
+ ]
+}

@@ -1,0 +1,1540 @@
+{
+  "about": "Two adapted answers with invented prices, retaining the recorded event order and timing. Within: cards in text. Apart: cards in separate messages.",
+  "within": {
+    "events": [
+      {
+        "event": "copilotMessageArtifact",
+        "data": {
+          "uuid": "a1a1a1a1-0000-4000-8000-000000000001",
+          "name": "Price-rebased-to-100-on-24-Sep-2026",
+          "description": "Price, rebased to 100 on 24 Sep 2026",
+          "type": "plugin",
+          "plugin": {
+            "id": "agent-kit",
+            "widget": "chart"
+          },
+          "data": {
+            "title": "Price, rebased to 100 on 24 Sep 2026",
+            "type": "line",
+            "x": "date",
+            "series": [
+              {
+                "column": "bioq",
+                "name": "Biquora"
+              },
+              {
+                "column": "bnkq",
+                "name": "Banquora"
+              },
+              {
+                "column": "crdx",
+                "name": "Cardoquin"
+              },
+              {
+                "column": "curx",
+                "name": "Curavex"
+              },
+              {
+                "column": "drlx",
+                "name": "Drillaxis"
+              }
+            ],
+            "kind": "number",
+            "rows": [
+              {
+                "date": "2026-09-24",
+                "bioq": 100.0,
+                "bnkq": 100.0,
+                "crdx": 100.0,
+                "curx": 100.0,
+                "drlx": 100.0
+              },
+              {
+                "date": "2026-09-25",
+                "bioq": 98.603531,
+                "bnkq": 101.151848,
+                "crdx": 98.04677,
+                "curx": 99.794602,
+                "drlx": 100.31185
+              },
+              {
+                "date": "2026-09-28",
+                "bioq": 98.651685,
+                "bnkq": 98.81051,
+                "crdx": 97.177672,
+                "curx": 100.606566,
+                "drlx": 101.533264
+              },
+              {
+                "date": "2026-09-29",
+                "bioq": 98.459069,
+                "bnkq": 100.3576,
+                "crdx": 99.776006,
+                "curx": 97.910716,
+                "drlx": 105.781225
+              },
+              {
+                "date": "2026-09-30",
+                "bioq": 100.545746,
+                "bnkq": 99.631107,
+                "crdx": 101.675477,
+                "curx": 96.296415,
+                "drlx": 105.841196
+              },
+              {
+                "date": "2026-10-01",
+                "bioq": 107.784912,
+                "bnkq": 97.786645,
+                "crdx": 101.809874,
+                "curx": 94.155782,
+                "drlx": 106.636814
+              },
+              {
+                "date": "2026-10-02",
+                "bioq": 105.329053,
+                "bnkq": 98.780396,
+                "crdx": 100.582385,
+                "curx": 91.700632,
+                "drlx": 106.239005
+              },
+              {
+                "date": "2026-10-05",
+                "bioq": 103.081862,
+                "bnkq": 99.002484,
+                "crdx": 99.677448,
+                "curx": 91.729516,
+                "drlx": 105.747241
+              },
+              {
+                "date": "2026-10-06",
+                "bioq": 102.199037,
+                "bnkq": 101.148084,
+                "crdx": 100.152316,
+                "curx": 89.70121,
+                "drlx": 106.656805
+              },
+              {
+                "date": "2026-10-07",
+                "bioq": 97.993579,
+                "bnkq": 105.164496,
+                "crdx": 97.392707,
+                "curx": 90.570943,
+                "drlx": 107.756277
+              },
+              {
+                "date": "2026-10-08",
+                "bioq": 95.714286,
+                "bnkq": 113.344124,
+                "crdx": 96.675925,
+                "curx": 90.118425,
+                "drlx": 107.394451
+              },
+              {
+                "date": "2026-10-09",
+                "bioq": 94.414125,
+                "bnkq": 113.449522,
+                "crdx": 96.568408,
+                "curx": 85.885298,
+                "drlx": 110.243083
+              },
+              {
+                "date": "2026-10-12",
+                "bioq": 92.921348,
+                "bnkq": 113.615147,
+                "crdx": 95.439477,
+                "curx": 86.125999,
+                "drlx": 111.852311
+              },
+              {
+                "date": "2026-10-13",
+                "bioq": 90.321027,
+                "bnkq": 113.020402,
+                "crdx": 94.256787,
+                "curx": 88.869989,
+                "drlx": 112.456021
+              },
+              {
+                "date": "2026-10-14",
+                "bioq": 90.786517,
+                "bnkq": 108.556049,
+                "crdx": 94.973569,
+                "curx": 88.709522,
+                "drlx": 111.72837
+              },
+              {
+                "date": "2026-10-15",
+                "bioq": 92.423756,
+                "bnkq": 112.316495,
+                "crdx": 99.265299,
+                "curx": 90.314195,
+                "drlx": 112.332081
+              },
+              {
+                "date": "2026-10-16",
+                "bioq": 91.492777,
+                "bnkq": 118.542498,
+                "crdx": 100.331512,
+                "curx": 89.181296,
+                "drlx": 114.588997
+              },
+              {
+                "date": "2026-10-19",
+                "bioq": 89.662921,
+                "bnkq": 115.512309,
+                "crdx": 97.356868,
+                "curx": 84.957797,
+                "drlx": 116.322165
+              },
+              {
+                "date": "2026-10-20",
+                "bioq": 88.47512,
+                "bnkq": 114.751939,
+                "crdx": 98.629155,
+                "curx": 82.769023,
+                "drlx": 114.968815
+              },
+              {
+                "date": "2026-10-21",
+                "bioq": 87.849117,
+                "bnkq": 112.745615,
+                "crdx": 99.516172,
+                "curx": 79.434513,
+                "drlx": 112.002239
+              },
+              {
+                "date": "2026-10-22",
+                "bioq": 87.897271,
+                "bnkq": 115.809682,
+                "crdx": 101.433563,
+                "curx": 79.672005,
+                "drlx": 110.191108
+              },
+              {
+                "date": "2026-10-23",
+                "bioq": 88.459069,
+                "bnkq": 115.19988,
+                "crdx": 107.355972,
+                "curx": 85.487339,
+                "drlx": 111.786343
+              }
+            ]
+          },
+          "metadata": {
+            "sources": [
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S9"
+            ]
+          }
+        }
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000002",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000003",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000004",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000005",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000006",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "wait": 900
+      },
+      {
+        "say": "\n\nThe price chart is ready. I'm redoing the table, which failed on its column names."
+      },
+      {
+        "event": "copilotMessageArtifact",
+        "data": {
+          "uuid": "a1a1a1a1-0000-4000-8000-000000000007",
+          "name": "Five-largest-positions-month-to-23-Oct-2026-USD",
+          "description": "Five largest positions, month to 23 Oct 2026 (USD)",
+          "type": "plugin",
+          "plugin": {
+            "id": "agent-kit",
+            "widget": "table"
+          },
+          "data": {
+            "title": "Five largest positions, month to 23 Oct 2026 (USD)",
+            "columns": [
+              {
+                "key": "ticker",
+                "label": "Ticker",
+                "kind": "text"
+              },
+              {
+                "key": "market_value",
+                "label": "Market value",
+                "kind": "money",
+                "currency": "USD"
+              },
+              {
+                "key": "weight",
+                "label": "Weight",
+                "kind": "percent"
+              },
+              {
+                "key": "price_1m",
+                "label": "Price 1m",
+                "kind": "percent"
+              },
+              {
+                "key": "month_pnl",
+                "label": "Month pnl",
+                "kind": "money",
+                "currency": "USD"
+              }
+            ],
+            "rows": [
+              {
+                "ticker": "BIOQ",
+                "market_value": 5000000,
+                "weight": 5,
+                "price_1m": -11.54,
+                "month_pnl": -652332
+              },
+              {
+                "ticker": "BNKQ",
+                "market_value": 4000000,
+                "weight": 4,
+                "price_1m": 15.2,
+                "month_pnl": 527774
+              },
+              {
+                "ticker": "CRDX",
+                "market_value": 3000000,
+                "weight": 3,
+                "price_1m": 7.36,
+                "month_pnl": 205558
+              },
+              {
+                "ticker": "CURX",
+                "market_value": 2000000,
+                "weight": 2,
+                "price_1m": -14.51,
+                "month_pnl": -339528
+              },
+              {
+                "ticker": "DRLX",
+                "market_value": 1000000,
+                "weight": 1,
+                "price_1m": 11.79,
+                "month_pnl": 105436
+              }
+            ]
+          },
+          "metadata": {
+            "sources": [
+              "S1",
+              "S10"
+            ]
+          }
+        }
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "wait": 900
+      },
+      {
+        "say": "\n\nThe five positions are Biquora, Banquora, Cardoquin, Curavex and Drillaxis. Their prices are in the chart and their amounts are in the table."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n\n**The data is two months old:** prices stop at the close of 23 October 2026, so \"past month\" here means 24 September to 23 October, not the month to today."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000011",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000012",
+                "widget_id": "about_data",
+                "name": "About this data",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000002",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n\n- **Biquora:** the table shows its value and change over the month."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Banquora:** its month change is listed beside its value."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Cardoquin:** its price path is shown in the chart."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Curavex:** its month change and profit or loss are in the table."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Drillaxis:** its price is included with the other four."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n\nTogether the positions are worth $15 million and account for 15% of this example fund."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000009",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " The table uses invented position amounts."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000013",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000014",
+                "widget_id": "trades",
+                "name": "Trades",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " Price changes are not adjusted for dividends."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000011",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000012",
+                "widget_id": "about_data",
+                "name": "About this data",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " These companies and their prices are invented for the sample."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000011",
+              "source_info": {
+                "type": "widget",
+                "uuid": "d1d1d1d1-0000-4000-8000-000000000012",
+                "widget_id": "about_data",
+                "name": "About this data",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "event": "copilotPromptSuggestions",
+        "data": {
+          "suggestions": [
+            "Which positions changed the most?",
+            "When do the companies report earnings?",
+            "Are any positions close to a limit?"
+          ]
+        }
+      }
+    ]
+  },
+  "apart": {
+    "events": [
+      {
+        "event": "copilotMessageArtifact",
+        "data": {
+          "uuid": "a1a1a1a1-0000-4000-8000-000000000015",
+          "name": "Closing-prices-of-the-five-largest-positions-24-Sep-to-23-Oc",
+          "description": "Closing prices of the five largest positions, 24 Sep to 23 Oct 2026 (USD)",
+          "type": "plugin",
+          "plugin": {
+            "id": "agent-kit",
+            "widget": "chart"
+          },
+          "data": {
+            "title": "Closing prices of the five largest positions, 24 Sep to 23 Oct 2026 (USD)",
+            "type": "line",
+            "x": "date",
+            "series": [
+              {
+                "column": "bioq",
+                "name": "Biquora"
+              },
+              {
+                "column": "bnkq",
+                "name": "Banquora"
+              },
+              {
+                "column": "crdx",
+                "name": "Cardoquin"
+              },
+              {
+                "column": "curx",
+                "name": "Curavex"
+              },
+              {
+                "column": "drlx",
+                "name": "Drillaxis"
+              }
+            ],
+            "kind": "money",
+            "rows": [
+              {
+                "date": "2026-09-24",
+                "bioq": 62.3,
+                "bnkq": 265.66,
+                "crdx": 111.61,
+                "curx": 311.59,
+                "drlx": 500.24
+              },
+              {
+                "date": "2026-09-25",
+                "bioq": 61.43,
+                "bnkq": 268.72,
+                "crdx": 109.43,
+                "curx": 310.95,
+                "drlx": 501.8
+              },
+              {
+                "date": "2026-09-28",
+                "bioq": 61.46,
+                "bnkq": 262.5,
+                "crdx": 108.46,
+                "curx": 313.48,
+                "drlx": 507.91
+              },
+              {
+                "date": "2026-09-29",
+                "bioq": 61.34,
+                "bnkq": 266.61,
+                "crdx": 111.36,
+                "curx": 305.08,
+                "drlx": 529.16
+              },
+              {
+                "date": "2026-09-30",
+                "bioq": 62.64,
+                "bnkq": 264.68,
+                "crdx": 113.48,
+                "curx": 300.05,
+                "drlx": 529.46
+              },
+              {
+                "date": "2026-10-01",
+                "bioq": 67.15,
+                "bnkq": 259.78,
+                "crdx": 113.63,
+                "curx": 293.38,
+                "drlx": 533.44
+              },
+              {
+                "date": "2026-10-02",
+                "bioq": 65.62,
+                "bnkq": 262.42,
+                "crdx": 112.26,
+                "curx": 285.73,
+                "drlx": 531.45
+              },
+              {
+                "date": "2026-10-05",
+                "bioq": 64.22,
+                "bnkq": 263.01,
+                "crdx": 111.25,
+                "curx": 285.82,
+                "drlx": 528.99
+              },
+              {
+                "date": "2026-10-06",
+                "bioq": 63.67,
+                "bnkq": 268.71,
+                "crdx": 111.78,
+                "curx": 279.5,
+                "drlx": 533.54
+              },
+              {
+                "date": "2026-10-07",
+                "bioq": 61.05,
+                "bnkq": 279.38,
+                "crdx": 108.7,
+                "curx": 282.21,
+                "drlx": 539.04
+              },
+              {
+                "date": "2026-10-08",
+                "bioq": 59.63,
+                "bnkq": 301.11,
+                "crdx": 107.9,
+                "curx": 280.8,
+                "drlx": 537.23
+              },
+              {
+                "date": "2026-10-09",
+                "bioq": 58.82,
+                "bnkq": 301.39,
+                "crdx": 107.78,
+                "curx": 267.61,
+                "drlx": 551.48
+              },
+              {
+                "date": "2026-10-12",
+                "bioq": 57.89,
+                "bnkq": 301.83,
+                "crdx": 106.52,
+                "curx": 268.36,
+                "drlx": 559.53
+              },
+              {
+                "date": "2026-10-13",
+                "bioq": 56.27,
+                "bnkq": 300.25,
+                "crdx": 105.2,
+                "curx": 276.91,
+                "drlx": 562.55
+              },
+              {
+                "date": "2026-10-14",
+                "bioq": 56.56,
+                "bnkq": 288.39,
+                "crdx": 106.0,
+                "curx": 276.41,
+                "drlx": 558.91
+              },
+              {
+                "date": "2026-10-15",
+                "bioq": 57.58,
+                "bnkq": 298.38,
+                "crdx": 110.79,
+                "curx": 281.41,
+                "drlx": 561.93
+              },
+              {
+                "date": "2026-10-16",
+                "bioq": 57.0,
+                "bnkq": 314.92,
+                "crdx": 111.98,
+                "curx": 277.88,
+                "drlx": 573.22
+              },
+              {
+                "date": "2026-10-19",
+                "bioq": 55.86,
+                "bnkq": 306.87,
+                "crdx": 108.66,
+                "curx": 264.72,
+                "drlx": 581.89
+              },
+              {
+                "date": "2026-10-20",
+                "bioq": 55.12,
+                "bnkq": 304.85,
+                "crdx": 110.08,
+                "curx": 257.9,
+                "drlx": 575.12
+              },
+              {
+                "date": "2026-10-21",
+                "bioq": 54.73,
+                "bnkq": 299.52,
+                "crdx": 111.07,
+                "curx": 247.51,
+                "drlx": 560.28
+              },
+              {
+                "date": "2026-10-22",
+                "bioq": 54.76,
+                "bnkq": 307.66,
+                "crdx": 113.21,
+                "curx": 248.25,
+                "drlx": 551.22
+              },
+              {
+                "date": "2026-10-23",
+                "bioq": 55.11,
+                "bnkq": 306.04,
+                "crdx": 119.82,
+                "curx": 266.37,
+                "drlx": 559.2
+              }
+            ],
+            "currency": "USD"
+          },
+          "metadata": {
+            "sources": [
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7"
+            ]
+          }
+        }
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000002",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000003",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000004",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000005",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000006",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "event": "copilotStatusUpdate",
+        "data": {
+          "eventType": "INFO",
+          "message": "",
+          "hidden": true
+        }
+      },
+      {
+        "wait": 900
+      },
+      {
+        "event": "copilotMessageArtifact",
+        "data": {
+          "uuid": "a1a1a1a1-0000-4000-8000-000000000016",
+          "name": "Five-largest-positions-and-their-past-month",
+          "description": "Five largest positions and their past month",
+          "type": "plugin",
+          "plugin": {
+            "id": "agent-kit",
+            "widget": "table"
+          },
+          "data": {
+            "title": "Five largest positions and their past month",
+            "columns": [
+              {
+                "key": "company",
+                "label": "Company",
+                "kind": "text"
+              },
+              {
+                "key": "market_value",
+                "label": "Market value",
+                "kind": "money",
+                "currency": "USD"
+              },
+              {
+                "key": "weight",
+                "label": "Weight",
+                "kind": "percent"
+              },
+              {
+                "key": "price_1_month",
+                "label": "Price, 1 month",
+                "kind": "percent"
+              },
+              {
+                "key": "p_and_l_1_month",
+                "label": "P&L, 1 month",
+                "kind": "money",
+                "currency": "USD"
+              }
+            ],
+            "rows": [
+              {
+                "company": "Biquora",
+                "market_value": 5000000,
+                "weight": 5,
+                "price_1_month": -11.54,
+                "p_and_l_1_month": -652332
+              },
+              {
+                "company": "Banquora",
+                "market_value": 4000000,
+                "weight": 4,
+                "price_1_month": 15.2,
+                "p_and_l_1_month": 527774
+              },
+              {
+                "company": "Cardoquin",
+                "market_value": 3000000,
+                "weight": 3,
+                "price_1_month": 7.36,
+                "p_and_l_1_month": 205558
+              },
+              {
+                "company": "Curavex",
+                "market_value": 2000000,
+                "weight": 2,
+                "price_1_month": -14.51,
+                "p_and_l_1_month": -339528
+              },
+              {
+                "company": "Drillaxis",
+                "market_value": 1000000,
+                "weight": 1,
+                "price_1_month": 11.79,
+                "p_and_l_1_month": 105436
+              }
+            ]
+          },
+          "metadata": {
+            "sources": [
+              "S1",
+              "S2"
+            ]
+          }
+        }
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "event": "copilotStatusUpdate",
+        "data": {
+          "eventType": "INFO",
+          "message": "",
+          "hidden": true
+        }
+      },
+      {
+        "wait": 900
+      },
+      {
+        "say": " The five positions are Biquora, Banquora, Cardoquin, Curavex and Drillaxis."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " The chart and table above show all five."
+      },
+      {
+        "wait": 120
+      },
+      {
+        "say": "\n\n- **Combined:** the positions are worth $15 million, or 15% of this example fund."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000017",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "fund_summary",
+                "name": "Fund summary",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Changes:** the table shows each position’s percentage change over the month."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " The chart shows the path across the period."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000003",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000004",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Price paths:** the chart shows how each price moved over the period."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000002",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Values:** the table ranks the positions by their example market values."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000010",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "quotes",
+                "name": "Quotes",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            },
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000005",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n- **Profit and loss:** the final column shows the month’s result for each position."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000006",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "price_history",
+                "name": "Price history",
+                "origin": "Harbor Lane market",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": "\n\nThe companies, prices and position amounts are invented for this sample."
+      },
+      {
+        "event": "copilotCitationCollection",
+        "data": {
+          "citations": [
+            {
+              "id": "c1c1c1c1-0000-4000-8000-000000000008",
+              "source_info": {
+                "type": "widget",
+                "widget_id": "positions",
+                "name": "Positions",
+                "origin": "Harbor Lane portfolio",
+                "metadata": {
+                  "input_args": {}
+                }
+              },
+              "details": []
+            }
+          ]
+        }
+      },
+      {
+        "say": " The chart shows dollar prices, so compare the percentages in the table rather than the steepness of the lines."
+      },
+      {
+        "event": "copilotStatusUpdate",
+        "data": {
+          "eventType": "INFO",
+          "message": "",
+          "hidden": true
+        }
+      },
+      {
+        "event": "copilotPromptSuggestions",
+        "data": {
+          "suggestions": [
+            "Which positions changed the most?",
+            "When do the companies report earnings?",
+            "Are any positions close to a limit?"
+          ]
+        }
+      }
+    ]
+  }
+}

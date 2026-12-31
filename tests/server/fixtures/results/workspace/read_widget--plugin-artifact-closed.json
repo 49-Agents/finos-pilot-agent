@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "read_widget",
+  "parameters": {
+   "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+   "dashboard_id": "128e18a2-27c0-4070-a1c9-08d4ca2d5b0d"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"read_widget\",\"request_id\":null,\"message\":\"Widget loaded.\",\"data\":{\"dashboard_id\":\"128e18a2-27c0-4070-a1c9-08d4ca2d5b0d\",\"widget_uuid\":\"5a123715-636b-42cb-b3b6-34cc2c86984d\",\"widget\":{\"origin\":\"Workspace\",\"widget_id\":\"plugin:row-table:table\",\"name\":\"zz-rows\",\"description\":\"zz plugin widget\",\"inner_tab\":\"\",\"data_args\":{},\"params\":[],\"created_at\":\"2026-12-29T22:42:03.093Z\",\"from_artifact\":{\"artifact_uuid\":\"zz-plug-rows\",\"name\":\"zz-rows\"},\"data\":{\"rows\":[{\"label\":\"Alder Capital\",\"value\":1200},{\"label\":\"Birchfield Holdings\",\"value\":800}]}}}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "plug-off",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798584240060,
+ "isHidden": true,
+ "uuid": "ca561fc5-6982-4961-b499-ad9dd5a83574"
+}

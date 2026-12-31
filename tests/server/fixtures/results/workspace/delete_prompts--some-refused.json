@@ -1,0 +1,31 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "delete_prompts",
+  "parameters": {
+   "prompt_ids": [
+    "c5fe85b9-0658-4cd2-be1c-f38cb839fcdf",
+    "00000000-0000-0000-0000-000000000000"
+   ]
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"delete_prompts\",\"request_id\":null,\"message\":\"Deleted 1 prompt.\",\"data\":{\"removed\":[\"c5fe85b9-0658-4cd2-be1c-f38cb839fcdf\"],\"refused\":[{\"id\":\"00000000-0000-0000-0000-000000000000\",\"reason\":\"No prompt has this id.\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib2",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581690371,
+ "isHidden": true,
+ "uuid": "d3768608-c276-48e5-b859-6e7bca8f8f77"
+}

@@ -1,0 +1,38 @@
+{
+ "role": "tool",
+ "function": "manage_navigation_bar",
+ "input_arguments": {
+  "operation": "rename_tabs",
+  "rename_map": {
+   "zz native": "zz native two"
+  }
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Renamed tabs: \"zz native\" → \"zz native two\".",
+   "tabs": [
+    {
+     "id": "overview",
+     "name": "Overview"
+    },
+    {
+     "id": "zz-pin",
+     "name": "zz pin"
+    },
+    {
+     "id": "zz-native",
+     "name": "zz native two"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 4
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581815287,
+ "isHidden": true,
+ "uuid": "5e31e8e2-3f06-453f-bca8-872a86fb3255"
+}

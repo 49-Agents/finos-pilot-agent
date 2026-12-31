@@ -1,0 +1,114 @@
+# Adds the agent 49 Pilot to FINOS Workspace without changing any of its files. Use it beside
+# Workspace's compose files, from Workspace's folder (install/README.md has every step):
+#
+#   export OA_DIR=/path/to/this/repository
+#   docker compose --env-file "$OA_DIR/install/agent.env" \
+#     -f docker-compose.yml -f docker-compose.hub.yml -f "$OA_DIR/install/agent.compose.yml" up -d
+#
+# It adds `our-page` (nginx in front of Workspace's web container: the same app plus one script tag) and
+# `our-agent` (the agent's server). `our-demo` (sample data) starts only with `--profile demo`.
+# The services it adds are all named our-…: compose merges services of the same name, and Workspace
+# already has one called `agent`.
+#
+# OA_DIR must be set: compose reads relative paths from the folder of the first compose file.
+
+services:
+  # Workspace's web app as before; only the app's port moves from it to `our-page`.
+  web:
+    ports: !override
+      - "${SANDBOX_LISTEN:-3001}:8081"
+
+  our-page:
+    image: nginx:1.29-alpine
+    restart: unless-stopped
+    # nginx writes these settings into config.json, a quoted text in its configuration, so two of them are
+    # made ready first. "invite" is 0 or 1: 0 and false are off, anything else is on. A name may hold any
+    # letter: its quotes, backslashes and dollar signs are written as JSON can write every letter (\u0027
+    # and so on), so that neither nginx nor JSON takes them for anything else. Control characters go.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - >-
+        if printenv OA_INVITE | grep -qxiE '0|false'; then export OA_INVITE=0; else export OA_INVITE=1; fi;
+        export OA_AGENT_NAME="$$(printenv OA_AGENT_NAME | tr -d '\000-\037'
+        | sed -e 's/\\/\\u005c/g' -e 's/"/\\u0022/g' -e "s/'/\\\\u0027/g" -e 's/[$$]/\\u0024/g')";
+        exec /docker-entrypoint.sh nginx -g 'daemon off;'
+    environment:
+      OA_AGENT_NAME: ${OA_AGENT_NAME:-49 Pilot}
+      OA_AGENT_BASE: ${OA_AGENT_BASE:-http://our-agent:6070}
+      OA_INVITE: ${OA_INVITE:-1}
+      OA_WEB_UPSTREAM: ${OA_WEB_UPSTREAM:-web:8080}
+      NGINX_ENVSUBST_FILTER: "^OA_"
+    ports:
+      - "${PAGE_LISTEN:-3000}:8080"
+    volumes:
+      - ${OA_DIR:?Set OA_DIR to the folder of the agent's repository}/install/proxy/nginx.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ${OA_DIR}/page:/www:ro
+    depends_on: [web]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/our-agent/config.json"]
+      interval: 30s
+      start_period: 10s
+    security_opt: ["no-new-privileges:true"]
+    networks: [workspace]
+
+  our-agent:
+    # The same image as Workspace's API. Built from source it is named workspace-api:local: set OA_IMAGE.
+    image: ${OA_IMAGE:-finos/workspace-backend:${WORKSPACE_VERSION:-latest}}
+    platform: ${PLATFORM:-linux/amd64}
+    restart: unless-stopped
+    entrypoint: ["python", "-m", "uvicorn"]
+    command: ["server.app:app", "--host", "0.0.0.0", "--port", "6070"]
+    working_dir: /app
+    # The model and its key. The file stays out of git; env.example lists what may stand in it.
+    env_file:
+      - path: ${OA_ENV_FILE:-${OA_DIR}/install/agent.env}
+        required: false
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      # Where Workspace publishes the keys that sign who is asking.
+      WORKSPACE_API_URL: ${WORKSPACE_API_URL:-http://api:8000}
+      # The address the agent is added with in the app (AI > Add Agent).
+      AGENT_ORIGIN: ${OA_AGENT_BASE:-http://our-agent:6070}
+      # The agent's name, the same one our-page is given.
+      AGENT_NAME: ${OA_AGENT_NAME:-49 Pilot}
+      SCREEN_TOOLS_FILE: /app/page/tools.json
+    volumes:
+      - ${OA_DIR}/server:/app/server:ro
+      - ${OA_DIR}/page:/app/page:ro
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:6070/v1/health', timeout=4)"]
+      interval: 30s
+      start_period: 10s
+    networks: [workspace]
+
+  # Sample data: a small made-up fund with three data connections (demo/README.md).
+  our-demo:
+    profiles: [demo]
+    image: ${OA_IMAGE:-finos/workspace-backend:${WORKSPACE_VERSION:-latest}}
+    platform: ${PLATFORM:-linux/amd64}
+    restart: unless-stopped
+    entrypoint: ["python", "-m", "uvicorn"]
+    command: ["--app-dir", "/demo", "app:app", "--host", "0.0.0.0", "--port", "5050"]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      DEMO_PACK: ${DEMO_PACK:-/demo/packs/invented}
+      DEMO_ROLL: ${DEMO_ROLL:-0}
+      WIDGET_TYPES: ${WIDGET_TYPES:-kit}
+    volumes:
+      - ${OA_DIR}/demo:/demo:ro
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5050/', timeout=4)"]
+      interval: 30s
+      start_period: 10s
+    networks: [workspace]

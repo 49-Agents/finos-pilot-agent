@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_widget_schema",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "param_dependent_dropdown"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_widget_schema\",\"request_id\":null,\"message\":\"Widget schema loaded.\",\"data\":{\"widget\":{\"origin\":\"Reference backend\",\"backend_name\":\"Reference backend\",\"backend_id\":\"3c4727a2-d49a-41ef-a70c-f9fd766a595d\",\"widget_id\":\"param_dependent_dropdown\",\"name\":\"Dependent dropdowns\",\"description\":\"A city dropdown whose choices depend on the chosen country\",\"category\":\"Reference backend\",\"sub_category\":\"Parameters\",\"widget_type\":\"markdown\",\"method\":\"GET\",\"params\":[{\"param_name\":\"country\",\"label\":\"Country\",\"value\":\"avalon\",\"description\":\"The country\",\"multiple\":false,\"row\":0,\"type\":\"text\",\"show\":true,\"hidden\":false,\"options\":[{\"label\":\"Avalon\",\"value\":\"avalon\"},{\"label\":\"Borealis\",\"value\":\"borealis\"}],\"multi_select\":false,\"requires_options_lookup\":true,\"in\":\"query\"},{\"param_name\":\"city\",\"label\":\"City\",\"value\":\"harborview\",\"description\":\"A city of the chosen country\",\"multiple\":false,\"row\":0,\"type\":\"endpoint\",\"show\":true,\"hidden\":false,\"options\":[],\"multi_select\":false,\"options_endpoint\":\"http://reference-backend:5050/city_options\",\"options_params\":{\"country\":\"$country\"},\"group_by_id\":\"city_options\",\"requires_options_lookup\":true,\"options_lookup_endpoint\":\"http://reference-backend:5050/city_options\",\"in\":\"query\"}],\"data_args_schema\":{\"type\":\"object\",\"additionalProperties\":false,\"description\":\"One property for each parameter of the widget, named by its paramName. A form parameter has none\",\"properties\":{\"country\":{\"enum\":[\"avalon\",\"borealis\"],\"description\":\"The country\"},\"city\":{\"type\":[\"string\",\"number\",\"boolean\"],\"description\":\"A city of the chosen country\"}}},\"ui_args_schema\":{\"type\":\"object\",\"additionalProperties\":false,\"description\":\"The keys that a widget accepts in ui_args, which depend on the component that renders it\",\"properties\":{\"name\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":200,\"description\":\"The title the widget shows\"},\"description\":{\"type\":\"string\",\"maxLength\":4000,\"description\":\"What the widget shows\"},\"source\":{\"type\":[\"string\",\"array\"],\"items\":{\"type\":\"string\"},\"description\":\"Where the data comes from: a label, or a list of labels\"},\"innerTab\":{\"type\":\"string\",\"description\":\"create_widget only: the navigation bar tab, by id or name\"},\"gridData\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"},\"h\":{\"type\":\"number\"},\"minW\":{\"type\":\"number\"},\"minH\":{\"type\":\"number\"},\"maxW\":{\"type\":\"number\"},\"maxH\":{\"type\":\"number\"}},\"description\":\"create_widget only: the position and size; update_widget_layout moves it\"},\"text\":{\"type\":\"string\",\"description\":\"The text a note shows; a widget with an endpoint shows the endpoint's\"}}},\"grid_data\":{\"w\":20,\"h\":8},\"metadata\":{}}}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "schema1",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581491045,
+ "isHidden": true,
+ "uuid": "f6b871d1-efea-47a1-b490-fd27c045e779"
+}

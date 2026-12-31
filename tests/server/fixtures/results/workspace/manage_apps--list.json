@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "manage_apps",
+  "parameters": {
+   "operation": "list"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"manage_apps\",\"request_id\":null,\"message\":\"Apps listed.\",\"data\":{\"apps\":[{\"name\":\"Reference backend tour\",\"template_id\":\"custom-3c4727a2-d49a-41ef-a70c-f9fd766a595d-reference-backend-tour\",\"description\":\"Every widget type, parameter and setting of the reference backend, with invented data\",\"tab_count\":3,\"group_count\":1,\"prompt_count\":2,\"allow_customization\":true,\"type\":\"backend\",\"backend_id\":\"3c4727a2-d49a-41ef-a70c-f9fd766a595d\",\"backend_name\":\"Reference backend\",\"is_shared\":false,\"created_by\":null}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib2",
+  "i": 6
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581708430,
+ "isHidden": true,
+ "uuid": "c48e4dc4-e85f-4028-8072-6053a24dfa92"
+}

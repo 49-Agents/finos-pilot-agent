@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "agent-tools",
+  "tool_name": "Agent Tools_fetch_webpage",
+  "parameters": {
+   "url": "https://example.com/"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "[\n  \"That address was not given in this conversation, so it was not fetched. Fetch only an address the user wrote, or one that a search, a page or a widget listed, exactly as it was written there; to find one, use web_search.\"\n]"
+    }
+   ],
+   "extra_citations": []
+  }
+ ],
+ "extra_state": {
+  "job": "agent-fetch",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798582145488,
+ "isHidden": true,
+ "uuid": "ca4e0e3f-cc79-40ec-a2de-14e5b4afec10"
+}

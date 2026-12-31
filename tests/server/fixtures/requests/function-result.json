@@ -1,0 +1,613 @@
+{
+ "cut": {
+  "messages": "the last 3 of 256",
+  "tools": "2 of 29",
+  "widgets.extra": "the first 3 of 33"
+ },
+ "path": "/v1/query",
+ "asgi": {
+  "version": "3.0",
+  "spec_version": "2.3"
+ },
+ "http_version": "1.1",
+ "received": 1798582749.294468,
+ "headers": {
+  "host": "fa-w1:6060",
+  "x-workspace-user": "<email>",
+  "x-workspace-identity": "<token>",
+  "accept-encoding": "identity",
+  "accept": "*/*",
+  "accept-language": "en-US,en;q=0.9",
+  "content-type": "application/json",
+  "x-trace-id": "7b7c6f5e-a391-464f-9d13-ef2e53ab5fb0",
+  "content-length": "227152"
+ },
+ "body": {
+  "widgets": {
+   "primary": [
+    {
+     "origin": "the backend",
+     "widget_id": "file-0f1e2d3c-4b5a-6978-8796-a5b4c3d2e100",
+     "name": "zz-holdings.csv",
+     "description": "zz-holdings.csv",
+     "params": [],
+     "metadata": {
+      "extension": "csv"
+     }
+    },
+    {
+     "origin": "the backend",
+     "widget_id": "file-0f1e2d3c-4b5a-6978-8796-a5b4c3d2e101",
+     "name": "zz-notes.txt",
+     "description": "zz-notes.txt",
+     "params": [],
+     "metadata": {
+      "extension": "txt"
+     }
+    }
+   ],
+   "secondary": [
+    {
+     "origin": "Reference backend",
+     "widget_id": "html_table_widget",
+     "uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+     "name": "HTML table widget",
+     "description": "The holdings of a sample portfolio as an HTML table, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "columns": [
+      "company",
+      "sector",
+      "quantity",
+      "price",
+      "weight"
+     ],
+     "params": [],
+     "metadata": {
+      "createdAt": "2026-12-29T21:58:39.550Z",
+      "lastUpdated": 1798582626877
+     }
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dependent_dropdown",
+     "uuid": "9f56aa7e-3d95-4b67-b26e-9db524d1927f",
+     "name": "zz-dependent renamed",
+     "description": "A city dropdown whose choices depend on the chosen country",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "country",
+       "type": "text",
+       "description": "The country",
+       "default_value": "avalon",
+       "current_value": "borealis",
+       "options": [
+        "avalon",
+        "borealis"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "city",
+       "type": "endpoint",
+       "description": "A city of the chosen country",
+       "default_value": "harborview",
+       "current_value": "eastbrook",
+       "options": [],
+       "get_options": true,
+       "options_params": [
+        {
+         "name": "country",
+         "type": "text",
+         "description": "The country",
+         "inherit_value_from": "country"
+        }
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "a16ee280-e38a-442c-97bf-dfe8d9ffcfb8",
+     "uuid": "a16ee280-e38a-442c-97bf-dfe8d9ffcfb8",
+     "name": "zz-html",
+     "description": "",
+     "widget_type": "custom",
+     "params": [],
+     "metadata": {
+      "createdAt": "2026-12-29T21:59:57.593Z"
+     }
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "company_performance",
+     "uuid": "375afa5f-35e7-4ca9-a89a-9a1a44abb25b",
+     "name": "Company performance",
+     "description": "Three years of revenue and growth of the chosen company, with its rows for the Agent",
+     "widget_type": "html",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Linked widgets",
+     "columns": [
+      "year",
+      "revenue",
+      "growth"
+     ],
+     "params": [
+      {
+       "name": "company",
+       "type": "endpoint",
+       "description": "The company",
+       "default_value": "alder",
+       "current_value": "alder",
+       "options": [],
+       "get_options": true,
+       "multi_select": false
+      }
+     ],
+     "metadata": {
+      "lastUpdated": 1798582626873
+     }
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_number",
+     "uuid": "233b8997-9d1a-4912-a106-e5d864eea636",
+     "name": "Number parameter",
+     "description": "A number that sets how many holdings the widget lists",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "count",
+       "type": "number",
+       "description": "How many holdings to list",
+       "default_value": 3,
+       "current_value": 3,
+       "options": [],
+       "multi_select": false
+      }
+     ],
+     "metadata": {
+      "lastUpdated": 1798582633818
+     }
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "param_dependent_dropdown",
+     "uuid": "2b97d38d-62aa-43d2-b4bd-886ffa19e71f",
+     "name": "Dependent dropdowns",
+     "description": "A city dropdown whose choices depend on the chosen country",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Parameters",
+     "params": [
+      {
+       "name": "country",
+       "type": "text",
+       "description": "The country",
+       "default_value": "avalon",
+       "current_value": "borealis",
+       "options": [
+        "avalon",
+        "borealis"
+       ],
+       "multi_select": false
+      },
+      {
+       "name": "city",
+       "type": "endpoint",
+       "description": "A city of the chosen country",
+       "default_value": "harborview",
+       "current_value": "harborview",
+       "options": [],
+       "get_options": true,
+       "options_params": [
+        {
+         "name": "country",
+         "type": "text",
+         "description": "The country",
+         "inherit_value_from": "country"
+        }
+       ],
+       "multi_select": false
+      }
+     ],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "25d70e64-721d-4c2b-ab76-4e1f55c40ba6",
+     "uuid": "25d70e64-721d-4c2b-ab76-4e1f55c40ba6",
+     "name": "zz-native-note",
+     "description": "zz",
+     "widget_type": "custom",
+     "params": [],
+     "metadata": {
+      "lastUpdated": 1798582689911
+     }
+    }
+   ],
+   "extra": [
+    {
+     "origin": "Workspace",
+     "widget_id": "iframe",
+     "name": "Iframe",
+     "description": "Embed an iframe",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "mcp_app",
+     "name": "MCP App",
+     "description": "Shows the interactive app that an MCP server offers for one of its tools.",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Reference backend",
+     "widget_id": "markdown_widget",
+     "name": "Markdown widget",
+     "description": "Formatted text that the backend returns as Markdown",
+     "widget_type": "markdown",
+     "source": "Invented sample data",
+     "category": "Reference backend",
+     "sub_category": "Widget types",
+     "params": [],
+     "metadata": {}
+    }
+   ]
+  },
+  "messages": [
+   {
+    "role": "human",
+    "content": "!job toolthen"
+   },
+   {
+    "role": "ai",
+    "content": "{\"function\":\"get_skill_content\",\"input_arguments\":{\"slug\":\"read-rows\"}}",
+    "copilotId": "zz_w1_recorder",
+    "timestamp": 1798582748893,
+    "isHidden": true,
+    "uuid": "2c37a98f-7a58-4343-bbe4-e32f1dcd761d"
+   },
+   {
+    "role": "tool",
+    "function": "get_skill_content",
+    "input_arguments": {
+     "slug": "read-rows"
+    },
+    "data": [
+     {
+      "status": "success",
+      "data": {
+       "skill": {
+        "slug": "read-rows",
+        "description": "How to read a row table",
+        "contentMarkdown": "# Read a row table\nName the largest value first, then the total. Test skill, not a product.\n",
+        "source": "model_selected"
+       }
+      }
+     }
+    ],
+    "extra_state": {
+     "job": "toolthen",
+     "i": 0
+    },
+    "copilotId": "zz_w1_recorder",
+    "timestamp": 1798582748895,
+    "isHidden": true,
+    "uuid": "ebe35409-c97d-4757-9698-67c3baaf9acf"
+   }
+  ],
+  "context": [
+   {
+    "uuid": "815e0116-0414-457d-b9b3-55af2a8814a2",
+    "name": "zz-note",
+    "description": "A fixture note",
+    "metadata": {
+     "source": "generative_widget"
+    },
+    "data": {
+     "items": [
+      {
+       "content": "\"# zz note\\n\\nTotal quantity **4850** [from holdings].\"",
+       "data_format": {
+        "data_type": "object",
+        "parse_as": "text"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "uuid": "a16ee280-e38a-442c-97bf-dfe8d9ffcfb8",
+    "name": "zz-html",
+    "description": "",
+    "metadata": {
+     "source": "generative_widget"
+    },
+    "data": {
+     "items": [
+      {
+       "content": "\"<div style=\\\"font:14px sans-serif\\\"><svg width=\\\"120\\\" height=\\\"40\\\"><rect width=\\\"60\\\" height=\\\"40\\\" fill=\\\"#08c\\\"/></svg> zz html</div>\"",
+       "data_format": {
+        "data_type": "object",
+        "parse_as": "html"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "uuid": "25d70e64-721d-4c2b-ab76-4e1f55c40ba6",
+    "name": "zz-native-note",
+    "description": "zz",
+    "metadata": {
+     "source": "generative_widget"
+    },
+    "data": {
+     "items": [
+      {
+       "content": "\"# zz native note\"",
+       "data_format": {
+        "data_type": "object",
+        "parse_as": "text"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "uuid": "zz-art-svg",
+    "name": "zz chart",
+    "description": "zz inline SVG",
+    "data": {
+     "items": [
+      {
+       "content": "\"<div style=\\\"font:14px sans-serif\\\"><svg viewBox=\\\"0 0 200 80\\\" width=\\\"100%\\\" height=\\\"80\\\" role=\\\"img\\\" aria-label=\\\"zz bars\\\"><rect x=\\\"0\\\" y=\\\"10\\\" width=\\\"120\\\" height=\\\"24\\\" fill=\\\"#0ea5e9\\\"/><rect x=\\\"0\\\" y=\\\"44\\\" width=\\\"70\\\" height=\\\"24\\\" fill=\\\"#f59e0b\\\"/><text x=\\\"126\\\" y=\\\"27\\\" font-size=\\\"12\\\" fill=\\\"currentColor\\\">1200</text><text x=\\\"76\\\" y=\\\"61\\\" font-size=\\\"12\\\" fill=\\\"currentColor\\\">800</text></svg></div>\"",
+       "data_format": {
+        "data_type": "object",
+        "parse_as": "html"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "workspace_state": {
+   "action_history": [],
+   "current_dashboard_uuid": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "current_dashboard_info": {
+    "id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+    "name": "zz-fixtures",
+    "current_tab_id": "zz-pin",
+    "current_tab_name": "zz pin",
+    "tabs": [
+     {
+      "tab_id": "overview",
+      "tab_name": "Overview",
+      "widgets": [
+       {
+        "widget_uuid": "9f56aa7e-3d95-4b67-b26e-9db524d1927f",
+        "name": "zz-dependent renamed"
+       },
+       {
+        "widget_uuid": "a16ee280-e38a-442c-97bf-dfe8d9ffcfb8",
+        "name": "zz-html"
+       },
+       {
+        "widget_uuid": "2b97d38d-62aa-43d2-b4bd-886ffa19e71f",
+        "name": "Dependent dropdowns"
+       }
+      ],
+      "layout": [
+       {
+        "widget_uuid": "9f56aa7e-3d95-4b67-b26e-9db524d1927f",
+        "x": 0,
+        "y": 14,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       },
+       {
+        "widget_uuid": "a16ee280-e38a-442c-97bf-dfe8d9ffcfb8",
+        "x": 0,
+        "y": 26,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       },
+       {
+        "widget_uuid": "2b97d38d-62aa-43d2-b4bd-886ffa19e71f",
+        "x": 0,
+        "y": 38,
+        "w": 20,
+        "h": 8,
+        "min_w": 8,
+        "min_h": 4
+       }
+      ]
+     },
+     {
+      "tab_id": "zz-pin",
+      "tab_name": "zz pin",
+      "widgets": [
+       {
+        "widget_uuid": "375afa5f-35e7-4ca9-a89a-9a1a44abb25b",
+        "name": "Company performance"
+       },
+       {
+        "widget_uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+        "name": "HTML table widget"
+       },
+       {
+        "widget_uuid": "233b8997-9d1a-4912-a106-e5d864eea636",
+        "name": "Number parameter"
+       },
+       {
+        "widget_uuid": "25d70e64-721d-4c2b-ab76-4e1f55c40ba6",
+        "name": "zz-native-note"
+       }
+      ],
+      "layout": [
+       {
+        "widget_uuid": "375afa5f-35e7-4ca9-a89a-9a1a44abb25b",
+        "x": 0,
+        "y": 2,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       },
+       {
+        "widget_uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+        "x": 0,
+        "y": 14,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       },
+       {
+        "widget_uuid": "233b8997-9d1a-4912-a106-e5d864eea636",
+        "x": 0,
+        "y": 26,
+        "w": 40,
+        "h": 10,
+        "min_w": 8,
+        "min_h": 4
+       },
+       {
+        "widget_uuid": "25d70e64-721d-4c2b-ab76-4e1f55c40ba6",
+        "x": 0,
+        "y": 36,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       }
+      ]
+     }
+    ],
+    "groups": []
+   },
+   "current_page_context": "dashboard"
+  },
+  "workspace_options": {
+   "widget-global-search": true,
+   "lead-on-screen": true,
+   "show-steps": false
+  },
+  "tools": [
+   {
+    "server_id": "agent-tools",
+    "name": "Agent Tools_fetch_webpage",
+    "tool_name": "fetch_webpage",
+    "description": "Fetch a web page or a supported image URL. Returns an overview with the title, outline, contents and opening text, plus a page_id when the page is kept for this chat.",
+    "url": "http://agent-mcp:8787/mcp",
+    "input_schema": {
+     "type": "object",
+     "properties": {
+      "url": {
+       "type": "string",
+       "format": "uri",
+       "description": "The URL to fetch"
+      },
+      "x-agent-url-sig": {
+       "description": "A signature of the address, which the agent gives only to an address that was in what the model was shown. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-conversation-id": {
+       "description": "The chat, filed under the user and the chat id. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-scope-sig": {
+       "description": "An HMAC of the chat key, made with the agent's AGENT_SCOPE_SECRET. A tool checks it, so that a call cannot use another user's chat. The agent sets it.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "url"
+     ],
+     "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_workspace_snapshot",
+    "tool_name": "get_workspace_snapshot",
+    "description": "Request a fresh FINOS Workspace snapshot from the connected browser. Call this first when you need current dashboard state, dashboard identifiers across the workspace, or skill identifiers. The snapshot is intentionally compact: use list_available_widgets, get_widget_schema, and manage_dashboard for deeper follow-up inspection. dashboard_composition exposes deterministic tabs, layout coordinates, and groups for the current dashboard. If snapshot.skills lists a skill relevant to the request, call get_skill_content with its slug before composing.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {},
+     "type": "object"
+    }
+   }
+  ],
+  "skills_catalog": [
+   {
+    "slug": "read-rows",
+    "description": "How to read a row table",
+    "updatedAt": "2026-12-29T20:44:58Z"
+   }
+  ],
+  "plugin_artifacts": [
+   {
+    "plugin": "row-table",
+    "widget": "table",
+    "name": "Row table",
+    "description": "A short table of labels and values",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "maxItems": 50,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "label",
+         "value"
+        ],
+        "properties": {
+         "label": {
+          "type": "string",
+          "maxLength": 60
+         },
+         "value": {
+          "type": "number"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

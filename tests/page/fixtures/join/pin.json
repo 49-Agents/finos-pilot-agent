@@ -1,0 +1,7 @@
+[
+  { "text": "I read the limits.", "calls": [{ "name": "read_data", "args": { "sources": [{ "id": "{{widget:Risk/Limits}}" }] } }] },
+  { "calls": [{ "name": "more_tools", "args": { "group": "build" } }] },
+  { "calls": [{ "name": "pin", "args": { "title": "{{title}}", "note": "**What to watch**\n\nThe limits of the fund stand beside this note.",
+    "tab": "Risk" } }] },
+  { "text": "The note is on the Risk tab now." }
+]

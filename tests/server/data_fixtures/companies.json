@@ -1,0 +1,102 @@
+[
+ {
+  "id": "alder",
+  "name": "Alder Capital",
+  "sector": "Asset management",
+  "founded": "1998",
+  "headquarters": "Harborview",
+  "summary": "Alder Capital manages pension and endowment portfolios.",
+  "performance": [
+   {
+    "year": "2022",
+    "revenue": "372.4",
+    "growth": "4.2%"
+   },
+   {
+    "year": "2023",
+    "revenue": "388.3",
+    "growth": "4.3%"
+   },
+   {
+    "year": "2024",
+    "revenue": "412.0",
+    "growth": "6.1%"
+   }
+  ]
+ },
+ {
+  "id": "birchfield",
+  "name": "Birchfield Holdings",
+  "sector": "Insurance",
+  "founded": "1987",
+  "headquarters": "Northgate",
+  "summary": "Birchfield Holdings underwrites commercial property insurance.",
+  "performance": [
+   {
+    "year": "2022",
+    "revenue": "270.1",
+    "growth": "2.0%"
+   },
+   {
+    "year": "2023",
+    "revenue": "279.0",
+    "growth": "3.3%"
+   },
+   {
+    "year": "2024",
+    "revenue": "288.5",
+    "growth": "3.4%"
+   }
+  ]
+ },
+ {
+  "id": "cedarline",
+  "name": "Cedarline Partners",
+  "sector": "Advisory",
+  "founded": "2009",
+  "headquarters": "Riverside",
+  "summary": "Cedarline Partners advises mid-sized firms on mergers.",
+  "performance": [
+   {
+    "year": "2022",
+    "revenue": "163.0",
+    "growth": "11.5%"
+   },
+   {
+    "year": "2023",
+    "revenue": "179.6",
+    "growth": "10.2%"
+   },
+   {
+    "year": "2024",
+    "revenue": "197.2",
+    "growth": "9.8%"
+   }
+  ]
+ },
+ {
+  "id": "dunmore",
+  "name": "Dunmore Securities",
+  "sector": "Brokerage",
+  "founded": "2003",
+  "headquarters": "Eastbrook",
+  "summary": "Dunmore Securities runs a retail brokerage platform.",
+  "performance": [
+   {
+    "year": "2022",
+    "revenue": "161.8",
+    "growth": "1.1%"
+   },
+   {
+    "year": "2023",
+    "revenue": "156.8",
+    "growth": "-3.1%"
+   },
+   {
+    "year": "2024",
+    "revenue": "154.9",
+    "growth": "-1.2%"
+   }
+  ]
+ }
+]

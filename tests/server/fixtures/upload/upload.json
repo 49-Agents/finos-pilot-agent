@@ -1,0 +1,45 @@
+{
+ "headers": {
+  "host": "fa-w1:6060",
+  "x-workspace-user": "<email>",
+  "x-workspace-identity": "<token>",
+  "accept-encoding": "identity",
+  "accept": "*/*",
+  "accept-language": "en-US,en;q=0.9",
+  "content-type": "multipart/form-data; boundary=----WebKitFormBoundarylKjzEtooZnBIASpp",
+  "x-trace-id": "7b7c6f5e-a391-464f-9d13-ef2e53ab5fb0",
+  "content-length": "441"
+ },
+ "files": [
+  {
+   "field": "files",
+   "filename": "zz-holdings.csv",
+   "content_type": "text/csv",
+   "size": 78,
+   "first_bytes": "company,quantity,price\nAlder Capital,1200,48.20\nBirchfield Holdings,800,61.75\n"
+  },
+  {
+   "field": "files",
+   "filename": "zz-notes.txt",
+   "content_type": "text/plain",
+   "size": 32,
+   "first_bytes": "zz fixture note: invented text.\n"
+  }
+ ],
+ "answer": [
+  {
+   "stored_file_uuid": "0f1e2d3c-4b5a-6978-8796-a5b4c3d2e100",
+   "original_file_name": "zz-holdings.csv",
+   "extension": "csv",
+   "url": "/v1/files/0",
+   "failed": false
+  },
+  {
+   "stored_file_uuid": "0f1e2d3c-4b5a-6978-8796-a5b4c3d2e101",
+   "original_file_name": "zz-notes.txt",
+   "extension": "txt",
+   "url": "/v1/files/1",
+   "failed": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# For check 14 with the real setting: gives the web container the made-up firm's sheet and names it.
+# docs of theirs: docs/features/white-label/create-a-theme.md. Used as the last -f of a compose command.
+services:
+  web:
+    environment:
+      WL_STYLESHEET: /oa-join-firm.css
+    volumes:
+      - ${OA_FIRM_CSS:?the absolute path of firm.css}:/usr/share/nginx/html/oa-join-firm.css:ro

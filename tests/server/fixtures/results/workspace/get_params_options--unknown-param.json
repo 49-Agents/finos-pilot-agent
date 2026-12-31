@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_params_options",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "param_dependent_dropdown",
+   "param_name": "nope"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_params_options\",\"request_id\":null,\"message\":\"Parameter options fetched.\",\"data\":[{\"error_type\":\"unexpected_error\",\"content\":\"Param nope not found\"}]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "opts",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581507063,
+ "isHidden": true,
+ "uuid": "54c1384a-636c-4f06-b619-8995c6aeb0b4"
+}

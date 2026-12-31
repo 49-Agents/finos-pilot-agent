@@ -1,0 +1,18 @@
+{
+  "dark": {
+    "mode": "dark", "locale": "en-US", "decimals": 2,
+    "tokens": {
+      "background": "#0b2432", "foreground": "#e7f2f8", "card": "#123244", "card-foreground": "#e7f2f8",
+      "border": "#355867", "brand-main": "#0086bf", "brand-lighter": "#00b5e2",
+      "alert-success": "#59cf6d", "alert-error": "#ef5555", "font-family": "Montserrat, system-ui"
+    }
+  },
+  "light": {
+    "mode": "light", "locale": "en-US", "decimals": 2,
+    "tokens": {
+      "background": "#ffffff", "foreground": "#1a3248", "card": "#f4f9fc", "card-foreground": "#1a3248",
+      "border": "#b7cdd8", "brand-main": "#0086bf", "brand-lighter": "#00b5e2",
+      "alert-success": "#15803d", "alert-error": "#b91c1c", "font-family": "Montserrat, system-ui"
+    }
+  }
+}

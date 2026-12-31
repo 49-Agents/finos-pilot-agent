@@ -1,0 +1,73 @@
+# Stands in front of the untouched FINOS Workspace web container. It serves the agent's page script
+# under /our-agent/, adds the one tag that loads it, and passes everything else through unchanged.
+# The nginx image fills in the ${OA_…} variables when it starts.
+
+# Docker's name server, asked again now and then: the web container may be recreated at any time.
+resolver 127.0.0.11 valid=10s ipv6=off;
+
+map $http_upgrade $oa_connection {
+    default upgrade;
+    ''      '';
+}
+# A page the browser holds from before the agent was installed has no script tag, and "not modified"
+# would keep it: pages are always fetched in full, other files keep their caching.
+map $http_accept $oa_if_none_match {
+    default      $http_if_none_match;
+    ~*text/html  '';
+}
+map $http_accept $oa_if_modified_since {
+    default      $http_if_modified_since;
+    ~*text/html  '';
+}
+# A proxy container made before OA_INVITE leaves ${OA_INVITE} below as it stands. nginx then reads this
+# variable of the same name, and starts all the same.
+map $host $oa_invite {
+    default 1;
+}
+
+server {
+    listen 8080;
+    server_tokens off;
+    absolute_redirect off;
+    client_max_body_size 0;
+    gzip on;
+    gzip_proxied any;
+    gzip_vary on;
+    gzip_types text/css text/javascript application/javascript application/json image/svg+xml;
+
+    location = /our-agent/config.json {
+        default_type application/json;
+        add_header Cache-Control "no-cache";
+        add_header X-Content-Type-Options nosniff;
+        return 200 '{"name": "${OA_AGENT_NAME}", "agent_base": "${OA_AGENT_BASE}", "invite": ${OA_INVITE}}';
+    }
+
+    location /our-agent/ {
+        alias /www/;
+        include /etc/nginx/mime.types;
+        types { application/javascript mjs; }
+        charset utf-8;
+        charset_types application/javascript text/css application/json image/svg+xml;
+        add_header Cache-Control "no-cache";
+        add_header X-Content-Type-Options nosniff;
+    }
+
+    location / {
+        set $oa_web http://${OA_WEB_UPSTREAM};
+        proxy_pass $oa_web;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $oa_connection;
+        # The tag can only be added to an uncompressed page; this server compresses on the way out.
+        proxy_set_header Accept-Encoding "";
+        proxy_set_header If-None-Match $oa_if_none_match;
+        proxy_set_header If-Modified-Since $oa_if_modified_since;
+        proxy_buffering off;
+        proxy_read_timeout 1h;
+        sub_filter_once on;
+        sub_filter '<script src="/config.js"' '<script src="/our-agent/boot.js"></script><script src="/config.js"';
+    }
+}

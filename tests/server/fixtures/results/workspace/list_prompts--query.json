@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "list_prompts",
+  "parameters": {
+   "query": "zz-"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"list_prompts\",\"request_id\":null,\"message\":\"1 prompt.\",\"data\":{\"prompts\":[{\"id\":\"c5fe85b9-0658-4cd2-be1c-f38cb839fcdf\",\"prompt\":\"zz-fixture prompt: summarize the holdings\",\"widgets\":[\"html_table_widget\"],\"updated_at\":\"2026-12-29T22:01:13.097Z\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib1",
+  "i": 10
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581674779,
+ "isHidden": true,
+ "uuid": "dd2c29c7-9ed5-4006-adca-76d9cd7c4ad0"
+}

@@ -1,0 +1,21 @@
+{
+ "role": "tool",
+ "function": "get_skill_content",
+ "input_arguments": {
+  "slug": "zz-nope"
+ },
+ "data": [
+  {
+   "status": "error",
+   "message": "Skill with slug \"/zz-nope\" not found in user's skill library."
+  }
+ ],
+ "extra_state": {
+  "job": "native-read",
+  "i": 4
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581772508,
+ "isHidden": true,
+ "uuid": "27dd617e-9d5a-4fb0-86de-1bd11bdfd05d"
+}

@@ -1,0 +1,47 @@
+/* The answer while it is written. Their own classes give it its look; here is only what is ours. */
+
+[data-oa-answer] { overflow-anchor: none; }
+
+/* Ours say that the answer is still written. They stand where the first of their buttons will be. */
+[data-oa-answer] .inline-block button { cursor: default; pointer-events: none; }
+[data-oa-answer] .inline-block circle { animation: oa-live-dot 1.2s ease-in-out infinite; }
+[data-oa-answer] .inline-block circle:nth-child(2) { animation-delay: .15s; }
+[data-oa-answer] .inline-block circle:nth-child(3) { animation-delay: .3s; }
+
+@keyframes oa-live-dot {
+  0%, 80%, 100% { opacity: .25; }
+  40% { opacity: 1; }
+}
+
+/* A fence or an item can reach the parser before any of its words. */
+[data-oa-answer] :is(pre:has(> code:empty), li:empty, blockquote:empty) { visibility: hidden; }
+
+/* Other whole blocks come softly; table rows show their words with their backgrounds. */
+[data-oa-answer] :is(.py-2, a[data-state], pre) { animation: oa-live-in .16s cubic-bezier(.2, .8, .2, 1); }
+
+[data-oa-answer] tr[data-oa-folded] { visibility: collapse; animation: none; }
+
+@keyframes oa-live-in { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-oa-answer] *, [data-oa-answer] .inline-block circle { animation: none; }
+}
+
+[data-oa-cut] {
+  --oa-danger: var(--alert-error, #b91c1c);
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: -12px 8px 8px;
+  color: var(--text-heading, CanvasText);
+  overflow-anchor: none;
+}
+[data-oa-cut]::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--oa-danger);
+  align-self: center;
+}

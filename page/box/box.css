@@ -1,0 +1,134 @@
+/* Lifts their chat panel off the page as a floating card. In their document, loaded before the first
+   paint; nothing of their tree is touched by script. What decides the look:
+     data-panel-size on the panel      theirs: "0.0" closed, "100.0" full screen
+     data-oa-docked on <html>         the user wants their side panel and the grid fits beside it
+     data-oa-aside on <html>           out of the way while the agent points at something large
+     data-oa-sheet on <html>           narrow window: the sheet may show (index.js decides at the start)
+     data-oa-turn on <html>            for the moment of a change between box, side panel and full screen
+     data-oa-pill on <html>            our pill is there, so their own way to open the chat can go
+     --oa-x -y -w -h                   where it rests: from boot.js on <html>, then from paint.js on the panel
+     --oa-origin                       the pill's place, which the box grows from
+   The same numbers as in core/motion.js: open 220 ms, close 160 ms. What opens is visible at once, so
+   that it can take the focus; what closes stays visible until it has faded. Full screen stays wholly theirs. */
+
+@media (width > 900px) {
+  html:not([data-oa-docked]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    position: fixed;
+    z-index: 38;
+    top: 0;
+    left: 0;
+    width: var(--oa-w, 420px);
+    height: var(--oa-h, min(800px, 100vh - 200px));
+    max-width: calc(100vw - 16px);
+    max-height: calc(100vh - 16px);
+    border: 1px solid var(--general-border-primary, rgb(127 127 127 / .4));
+    border-radius: min(28px, calc(var(--radius, .5rem) * 1.75));
+    overflow: hidden !important;
+    box-shadow: 0 1px 2px rgb(7 24 32 / .12), 0 16px 48px rgb(7 24 32 / .26);
+    /* The window may have become smaller since the place was kept. */
+    translate:
+      max(8px, min(var(--oa-x, calc(100vw - 444px)), calc(100vw - 100% - 8px)))
+      max(8px, min(var(--oa-y, 112px), calc(100vh - 100% - 8px)));
+    transform-origin: var(--oa-origin, 100% 0);
+    transition:
+      opacity 220ms cubic-bezier(.2, .8, .2, 1),
+      scale 220ms cubic-bezier(.2, .8, .2, 1);
+  }
+  html.dark:not([data-oa-docked]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    box-shadow: 0 1px 2px rgb(0 0 0 / .4), 0 18px 56px rgb(0 0 0 / .55);
+  }
+  html:not([data-oa-docked]) [data-panel-id="right-panel"][data-panel-size="0.0"],
+  html[data-oa-aside]:not([data-oa-docked]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    visibility: hidden;
+    opacity: 0;
+    scale: .92;
+    pointer-events: none;
+    transition:
+      opacity 160ms cubic-bezier(.4, 0, 1, 1),
+      scale 160ms cubic-bezier(.4, 0, 1, 1),
+      visibility 160ms;
+  }
+
+  /* The header is what the box is dragged by. */
+  html:not([data-oa-docked]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) #ws-copilot-header {
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+  }
+  /* Room for our one button, which lies over the header and beside theirs. */
+  html[data-oa-can-dock] [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) #ws-copilot-header-buttons {
+    margin-left: 22px;
+  }
+}
+
+/* A narrow window: a sheet at the right edge, whatever the user has chosen for a wide one. */
+@media (768px <= width <= 900px) {
+  [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    position: fixed;
+    z-index: 38;
+    top: 0;
+    right: 0;
+    width: min(420px, 100vw - 64px);
+    height: 100vh;
+    border-left: 1px solid var(--general-border-primary, rgb(127 127 127 / .4));
+    --oa-corner: min(28px, calc(var(--radius, .5rem) * 1.75));
+    border-radius: var(--oa-corner) 0 0 var(--oa-corner);
+    overflow: hidden !important;
+    box-shadow: 0 0 56px rgb(0 0 0 / .4);
+    transition: translate 220ms cubic-bezier(.2, .8, .2, 1);
+  }
+  [data-panel-id="right-panel"][data-panel-size="0.0"],
+  html[data-oa-aside] [data-panel-id="right-panel"]:not([data-panel-size="100.0"]),
+  html:not([data-oa-sheet]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    translate: calc(100% + 60px) 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: translate 160ms cubic-bezier(.4, 0, 1, 1), visibility 160ms;
+  }
+}
+
+/* Their bar between page and panel, and their button to open a closed panel. The bar listens to presses
+   anywhere near its place, so it goes out of the window; without a place it would sit at 0, 0. */
+@media (width > 900px) {
+  html:not([data-oa-docked]) #center-right-group > [data-panel-resize-handle-id],
+  #center-right-group[data-oa-chat-closed] > [data-panel-resize-handle-id] {
+    position: fixed;
+    left: -200px;
+    visibility: hidden;
+  }
+  html:not([data-oa-docked]) #center-right-group > :not([data-panel], [data-panel-resize-handle-id]),
+  #center-right-group[data-oa-chat-closed] > :not([data-panel], [data-panel-resize-handle-id]) {
+    display: none;
+  }
+}
+@media (768px <= width <= 900px) {
+  #center-right-group > [data-panel-resize-handle-id] {
+    position: fixed;
+    left: -200px;
+    visibility: hidden;
+  }
+  #center-right-group > :not([data-panel], [data-panel-resize-handle-id]) { display: none; }
+}
+/* When our pill has not come after 8 seconds, their button is the way in: it comes back. */
+@media (width >= 768px) {
+  html:not([data-oa-pill]) #center-right-group > [data-panel-resize-handle-id] {
+    animation: oa-back 1ms 8s forwards;
+  }
+}
+@keyframes oa-back { to { position: relative; left: 0; visibility: visible; } }
+
+/* From box to side panel or full screen and back: the new view settles in instead of jumping. */
+html[data-oa-turn] [data-panel-id="right-panel"] {
+  animation: oa-turn 220ms cubic-bezier(.2, .8, .2, 1);
+}
+@keyframes oa-turn { from { opacity: 0; scale: .98; } }
+
+@media (prefers-reduced-motion: reduce) and (width >= 768px) {
+  html [data-panel-id="right-panel"]:not([data-panel-size="100.0"]),
+  html[data-oa-aside] [data-panel-id="right-panel"]:not([data-panel-size="100.0"]),
+  html:not([data-oa-sheet]) [data-panel-id="right-panel"]:not([data-panel-size="100.0"]) {
+    scale: none;
+    transition: opacity 100ms cubic-bezier(.2,.8,.2,1) !important;
+  }
+  html[data-oa-turn] [data-panel-id="right-panel"] { animation: none; }
+}

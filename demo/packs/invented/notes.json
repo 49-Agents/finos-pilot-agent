@@ -1,0 +1,282 @@
+[
+ {
+  "ticker": "AERQ",
+  "date": "2026-10-15",
+  "conviction": "Medium",
+  "position": "short",
+  "thesis": "We are short Aeroquist on our view of its pricing.",
+  "watch": "Capital spending and demand in the next report."
+ },
+ {
+  "ticker": "BIOQ",
+  "date": "2026-10-23",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Biquora on our view of its margins.",
+  "watch": "Demand and capital spending in the next report."
+ },
+ {
+  "ticker": "BNKQ",
+  "date": "2026-10-12",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Banquora on our view of its margins.",
+  "watch": "Margins and order book in the next report."
+ },
+ {
+  "ticker": "BRDX",
+  "date": "2026-10-19",
+  "conviction": "High",
+  "position": "short",
+  "thesis": "We are short Bardex Studios on our view of its margins.",
+  "watch": "Pricing and capital spending in the next report."
+ },
+ {
+  "ticker": "BRWQ",
+  "date": "2026-10-12",
+  "conviction": "High",
+  "position": "short",
+  "thesis": "We are short Brewquist on our view of its pricing.",
+  "watch": "Capital spending and costs in the next report."
+ },
+ {
+  "ticker": "CRDX",
+  "date": "2026-10-21",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Cardoquin on our view of its demand.",
+  "watch": "Margins and demand in the next report."
+ },
+ {
+  "ticker": "CURX",
+  "date": "2026-10-16",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Curavex on our view of its order book.",
+  "watch": "Capital spending and costs in the next report."
+ },
+ {
+  "ticker": "DRLX",
+  "date": "2026-10-22",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Drillaxis on our view of its demand.",
+  "watch": "Costs and capital spending in the next report."
+ },
+ {
+  "ticker": "FZZQ",
+  "date": "2026-10-14",
+  "conviction": "High",
+  "position": "short",
+  "thesis": "We are short Fizzaro Drinks on our view of its margins.",
+  "watch": "Order book and capital spending in the next report."
+ },
+ {
+  "ticker": "GASQ",
+  "date": "2026-10-21",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Gasoquay on our view of its margins.",
+  "watch": "Pricing and capital spending in the next report."
+ },
+ {
+  "ticker": "GLDQ",
+  "date": "2026-10-21",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Galdoway Partners on our view of its margins.",
+  "watch": "Demand and margins in the next report."
+ },
+ {
+  "ticker": "GRDQ",
+  "date": "2026-10-16",
+  "conviction": "Medium",
+  "position": "short",
+  "thesis": "We are short Gridaquin Power on our view of its costs.",
+  "watch": "Margins and capital spending in the next report."
+ },
+ {
+  "ticker": "GRMX",
+  "date": "2026-10-20",
+  "conviction": "Low",
+  "position": "short",
+  "thesis": "We are short Grimoux Foundry on our view of its margins.",
+  "watch": "Costs and pricing in the next report."
+ },
+ {
+  "ticker": "HEXR",
+  "date": "2026-10-23",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Hexarine Logic on our view of its costs.",
+  "watch": "Order book and costs in the next report."
+ },
+ {
+  "ticker": "HOMX",
+  "date": "2026-10-16",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Homexa Brands on our view of its order book.",
+  "watch": "Demand and costs in the next report."
+ },
+ {
+  "ticker": "KESX",
+  "date": "2026-10-16",
+  "conviction": "High",
+  "position": "short",
+  "thesis": "We are short Kestrix Footwear on our view of its capital spending.",
+  "watch": "Pricing and costs in the next report."
+ },
+ {
+  "ticker": "LOGQ",
+  "date": "2026-10-16",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Logaquin Property on our view of its order book.",
+  "watch": "Order book and demand in the next report."
+ },
+ {
+  "ticker": "LUMQ",
+  "date": "2026-10-23",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Lumaquill Devices on our view of its order book.",
+  "watch": "Costs and order book in the next report."
+ },
+ {
+  "ticker": "MCHQ",
+  "date": "2026-10-09",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Machaquin Works on our view of its demand.",
+  "watch": "Costs and pricing in the next report."
+ },
+ {
+  "ticker": "MEDQ",
+  "date": "2026-10-19",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Medaquin Health on our view of its capital spending.",
+  "watch": "Margins and order book in the next report."
+ },
+ {
+  "ticker": "MERQ",
+  "date": "2026-10-20",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Meriqo Social on our view of its capital spending.",
+  "watch": "Capital spending and order book in the next report."
+ },
+ {
+  "ticker": "NODA",
+  "date": "2026-10-14",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Nodaline on our view of its pricing.",
+  "watch": "Costs and capital spending in the next report."
+ },
+ {
+  "ticker": "ORLQ",
+  "date": "2026-10-13",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Orliqa Marketplaces on our view of its order book.",
+  "watch": "Capital spending and order book in the next report."
+ },
+ {
+  "ticker": "PAXL",
+  "date": "2026-10-16",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Paxilon Computing on our view of its demand.",
+  "watch": "Pricing and order book in the next report."
+ },
+ {
+  "ticker": "PHRX",
+  "date": "2026-10-19",
+  "conviction": "High",
+  "position": "short",
+  "thesis": "We are short Pharaxis Labs on our view of its order book.",
+  "watch": "Demand and order book in the next report."
+ },
+ {
+  "ticker": "PRCQ",
+  "date": "2026-10-23",
+  "conviction": "Medium",
+  "position": "short",
+  "thesis": "We are short Parcelquin on our view of its pricing.",
+  "watch": "Order book and margins in the next report."
+ },
+ {
+  "ticker": "PTRQ",
+  "date": "2026-10-20",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Petraquay Energy on our view of its order book.",
+  "watch": "Order book and pricing in the next report."
+ },
+ {
+  "ticker": "PYXQ",
+  "date": "2026-10-14",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Payxen Networks on our view of its pricing.",
+  "watch": "Margins and margins in the next report."
+ },
+ {
+  "ticker": "QORV",
+  "date": "2026-10-16",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Quorvant Systems on our view of its margins.",
+  "watch": "Pricing and costs in the next report."
+ },
+ {
+  "ticker": "SAVQ",
+  "date": "2026-10-14",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Savoquent on our view of its order book.",
+  "watch": "Demand and costs in the next report."
+ },
+ {
+  "ticker": "STLQ",
+  "date": "2026-10-23",
+  "conviction": "High",
+  "position": "long",
+  "thesis": "We own Stellaquay Media on our view of its capital spending.",
+  "watch": "Pricing and margins in the next report."
+ },
+ {
+  "ticker": "TRVX",
+  "date": "2026-10-16",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Trivex Micro on our view of its demand.",
+  "watch": "Demand and demand in the next report."
+ },
+ {
+  "ticker": "VELQ",
+  "date": "2026-10-21",
+  "conviction": "Medium",
+  "position": "long",
+  "thesis": "We own Velaquin Software on our view of its capital spending.",
+  "watch": "Demand and margins in the next report."
+ },
+ {
+  "ticker": "VOLQ",
+  "date": "2026-10-19",
+  "conviction": "Low",
+  "position": "short",
+  "thesis": "We are short Voltaquin Motors on our view of its demand.",
+  "watch": "Demand and order book in the next report."
+ },
+ {
+  "ticker": "WHLQ",
+  "date": "2026-10-16",
+  "conviction": "Low",
+  "position": "long",
+  "thesis": "We own Wholequay on our view of its demand.",
+  "watch": "Margins and pricing in the next report."
+ }
+]

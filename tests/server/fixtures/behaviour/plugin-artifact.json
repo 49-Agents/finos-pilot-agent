@@ -1,0 +1,36 @@
+{
+ "sent_events": [
+  [
+   "copilotMessageChunk",
+   {
+    "delta": "Adding a table."
+   }
+  ],
+  [
+   "copilotMessageArtifact",
+   {
+    "type": "plugin",
+    "uuid": "zz-plug-rows",
+    "name": "zz-rows",
+    "description": "zz plugin widget",
+    "plugin": {
+     "id": "row-table",
+     "widget": "table"
+    },
+    "data": {
+     "rows": [
+      {
+       "label": "Alder Capital",
+       "value": 1200
+      },
+      {
+       "label": "Birchfield Holdings",
+       "value": 800
+      }
+     ]
+    },
+    "add_to_dashboard": true
+   }
+  ]
+ ]
+}

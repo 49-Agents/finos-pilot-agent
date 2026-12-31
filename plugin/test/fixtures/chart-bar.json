@@ -1,0 +1,19 @@
+{
+  "title": "Exposure by sector",
+  "type": "bar",
+  "x": "sector",
+  "series": [
+    {"column": "long", "name": "Long"},
+    {"column": "short", "name": "Short"}
+  ],
+  "kind": "percent",
+  "decimals": 1,
+  "rows": [
+    {"sector": "Technology", "long": 31.4, "short": -9.2},
+    {"sector": "Consumer", "long": 17.8, "short": -6.1},
+    {"sector": "Industrials", "long": 14.2, "short": -4.4},
+    {"sector": "Financials", "long": 11.9, "short": -7.3},
+    {"sector": "Health care", "long": 9.6, "short": -2.0},
+    {"sector": "Utilities", "long": 6.0, "short": null}
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  { "text": "I read both tables.", "calls": [{ "name": "read_data", "args": { "sources": [
+    { "id": "{{widget:Overview/Fund summary}}" }, { "id": "{{widget:Risk/Limits}}" } ] } }] },
+  { "text": "The limits of the fund stand on the Risk tab.", "calls": [{ "name": "screen_point", "args": {
+    "target": "widget:{{widget:Risk/Limits}}", "note": "Each limit beside what is used of it", "hold_ms": 8000 } }] },
+  { "text": "Every limit of the fund is listed here with what is used of it [S2]." }
+]

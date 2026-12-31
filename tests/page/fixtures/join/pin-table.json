@@ -1,0 +1,5 @@
+[
+  { "calls": [{ "name": "more_tools", "args": { "group": "build" } }] },
+  { "calls": [{ "name": "pin", "args": { "title": "Positions", "shown": "Positions", "tab": "Earnings week" } }] },
+  { "text": "The table is on Earnings week." }
+]

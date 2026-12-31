@@ -1,0 +1,31 @@
+{
+ "role": "tool",
+ "function": "update_widget_in_dashboard",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "9f56aa7e-3d95-4b67-b26e-9db524d1927f",
+    "origin": "Reference backend",
+    "id": "param_dependent_dropdown",
+    "input_args": {
+     "country": "borealis",
+     "city": "eastbrook"
+    }
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Widget with uuid '9f56aa7e-3d95-4b67-b26e-9db524d1927f' updated successfully with arguments {\"country\":\"borealis\",\"city\":\"eastbrook\"}"
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581810222,
+ "isHidden": true,
+ "uuid": "ba0720f8-86bf-47e4-8d60-850d7fec1680"
+}

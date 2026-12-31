@@ -1,0 +1,26 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "agent-tools",
+  "tool_name": "zz_no_such_tool",
+  "parameters": {}
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\n  \"error_type\": \"unexpected_error\",\n  \"content\": \"Error executing MCP tool \\\"zz_no_such_tool\\\": Tool no_such_tool not found\\n\\nTool no_such_tool not found\"\n}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "agent-tools",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798582001873,
+ "isHidden": true,
+ "uuid": "e02fe45e-741b-4c11-b059-5d360d93cff1"
+}

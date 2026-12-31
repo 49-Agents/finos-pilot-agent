@@ -1,0 +1,36 @@
+{
+ "role": "tool",
+ "function": "manage_navigation_bar",
+ "input_arguments": {
+  "operation": "remove_tabs",
+  "tabs": [
+   {
+    "name": "zz native two"
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Removed tabs: zz native two.",
+   "tabs": [
+    {
+     "id": "overview",
+     "name": "Overview"
+    },
+    {
+     "id": "zz-pin",
+     "name": "zz pin"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 5
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581816362,
+ "isHidden": true,
+ "uuid": "0973800e-6d32-4743-a5a6-4161ecb3012f"
+}

@@ -1,0 +1,36 @@
+{
+ "role": "tool",
+ "function": "add_widget_to_dashboard",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "Harbor Lane portfolio",
+    "id": "positions",
+    "input_args": {}
+   },
+   {
+    "origin": "Workspace",
+    "id": "iframe",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "error",
+   "message": "Error creating widget with id 'positions': Widget 'positions' not found in 'Harbor Lane portfolio'. Call list_available_widgets to get valid origin/widget_id pairs."
+  },
+  {
+   "status": "success",
+   "message": "Widget with id 'iframe' created successfully with arguments {}"
+  }
+ ],
+ "extra_state": {
+  "job": "plain-a",
+  "i": 5
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798591753316,
+ "isHidden": true,
+ "uuid": "89676ef4-0916-4cfa-88d3-5f13d8433757"
+}

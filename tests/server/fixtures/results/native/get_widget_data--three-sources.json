@@ -1,0 +1,50 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+    "origin": "Reference backend",
+    "id": "html_table_widget",
+    "input_args": {}
+   },
+   {
+    "origin": "Reference backend",
+    "id": "newsfeed_widget",
+    "input_args": {
+     "category": "business"
+    }
+   },
+   {
+    "origin": "Reference backend",
+    "id": "does_not_exist",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "[{\"company\":\"Alder Capital\",\"sector\":\"Asset management\",\"quantity\":1200,\"price\":\"48.20\",\"weight\":\"31%\"},{\"company\":\"Birchfield Holdings\",\"sector\":\"Insurance\",\"quantity\":800,\"price\":\"61.75\",\"weight\":\"26%\"},{\"company\":\"Cedarline Partners\",\"sector\":\"Advisory\",\"quantity\":1500,\"price\":\"22.10\",\"weight\":\"18%\"},{\"company\":\"Dunmore Securities\",\"sector\":\"Brokerage\",\"quantity\":950,\"price\":\"35.40\",\"weight\":\"17%\"},{\"company\":\"Elmstead Bank\",\"sector\":\"Banking\",\"quantity\":400,\"price\":\"33.05\",\"weight\":\"8%\"}]"
+    }
+   ]
+  },
+  {
+   "items": [
+    {
+     "content": "[{\"title\":\"Alder Capital opens a second office\",\"date\":\"2026-03-02T09:00:00Z\",\"author\":\"Reference desk\",\"excerpt\":\"The investment firm adds forty staff in Northgate.\",\"body\":\"# Alder Capital opens a second office\\n\\nAlder Capital opened an office in Northgate with forty staff. This article is invented sample content.\"},{\"title\":\"Birchfield Holdings reports steady claims\",\"date\":\"2026-01-27T08:15:00Z\",\"author\":\"Reference desk\",\"excerpt\":\"Claims stayed level for the third quarter in a row.\",\"body\":\"# Birchfield Holdings reports steady claims\\n\\nBirchfield Holdings said claims stayed level for the third quarter in a row. This article is invented sample content.\"}]"
+    }
+   ]
+  },
+  {
+   "error_type": "not_found",
+   "content": "Widget with id does_not_exist not found"
+  }
+ ],
+ "extra_state": {
+  "job": "native-read",
+  "i": 0
+ }
+}

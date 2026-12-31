@@ -1,0 +1,45 @@
+[
+ {
+  "id": "single-long",
+  "name": "Largest long position",
+  "measure": "position_long",
+  "max": 0.08
+ },
+ {
+  "id": "single-short",
+  "name": "Largest short position",
+  "measure": "position_short",
+  "max": 0.05
+ },
+ {
+  "id": "sector-net",
+  "name": "Net exposure to one sector",
+  "measure": "sector_net",
+  "max": 0.3
+ },
+ {
+  "id": "gross",
+  "name": "Gross exposure",
+  "measure": "gross",
+  "max": 2.0
+ },
+ {
+  "id": "net",
+  "name": "Net exposure",
+  "measure": "net",
+  "max": 0.6,
+  "min": -0.1
+ },
+ {
+  "id": "var",
+  "name": "One-day 95% value at risk",
+  "measure": "var95",
+  "max": 0.02
+ },
+ {
+  "id": "liquidity",
+  "name": "Days to sell the slowest position",
+  "measure": "days_to_liquidate",
+  "max": 2.0
+ }
+]

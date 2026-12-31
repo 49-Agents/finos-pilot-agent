@@ -1,0 +1,12 @@
+{
+  "title": "Harbor Lane today",
+  "currency": "USD",
+  "rows": [
+    {"label": "Net asset value", "value": 118942600, "kind": "money", "change": 0.34, "note": "since yesterday"},
+    {"label": "Day P&L", "value": 402310, "kind": "money", "change": 61200, "change_kind": "money", "note": "against yesterday"},
+    {"label": "Gross exposure", "value": 163.4, "kind": "percent", "decimals": 1, "change": 2.1, "change_kind": "number", "good": "down", "note": "points this week"},
+    {"label": "Net exposure", "value": 44.8, "kind": "percent", "decimals": 1, "change": -1.3, "change_kind": "number", "note": "points this week"},
+    {"label": "Positions", "value": 35, "change": 0, "change_kind": "number"},
+    {"label": "Limits breached", "value": "1 of 12", "note": "single name, Technology"}
+  ]
+}

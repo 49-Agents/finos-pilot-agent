@@ -1,0 +1,65 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "9f56aa7e-3d95-4b67-b26e-9db524d1927f",
+    "origin": "Reference backend",
+    "id": "param_dependent_dropdown",
+    "input_args": {
+     "country": "avalon",
+     "city": "harborview"
+    }
+   },
+   {
+    "origin": "Reference backend",
+    "id": "pdf_widget",
+    "input_args": {}
+   },
+   {
+    "origin": "Reference backend",
+    "id": "param_multi_select",
+    "input_args": {
+     "regions": [
+      "mars"
+     ],
+     "zz": 1
+    }
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "Country: **avalon**, city: **harborview**.",
+     "data_format": {
+      "data_type": "object",
+      "parse_as": "text"
+     }
+    }
+   ],
+   "extra_citations": []
+  },
+  {
+   "items": [
+    {
+     "content": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvQ291cmllciA+PgplbmRvYmoKNSAwIG9iago8PCAvTGVuZ3RoIDU1MiA+PgpzdHJlYW0KQlQKL0YxIDE4IFRmCjcyIDc2MCBUZAooUmVmZXJlbmNlIGJhY2tlbmQgc2FtcGxlIHJlcG9ydCkgVGoKL0YxIDExIFRmCjAgLTMwIFRkCigpIFRqCjAgLTE2IFRkCihUaGlzIGRvY3VtZW50IGlzIGdlbmVyYXRlZCBmb3IgdGhlIEZJTk9TIFdvcmtzcGFjZSByZWZlcmVuY2UgYmFja2VuZC4pIFRqCjAgLTE2IFRkCihFdmVyeSBmaWd1cmUgaW4gaXQgaXMgaW52ZW50ZWQgYW5kIGRlc2NyaWJlcyBubyByZWFsIGNvbXBhbnkuKSBUagowIC0xNiBUZAooKSBUagowIC0xNiBUZAooQWxkZXIgQ2FwaXRhbCAgICAgICAgICAgUmV2ZW51ZSA0MTIuMCBNICAgIEdyb3d0aCA2LjEgJSkgVGoKMCAtMTYgVGQKKEJpcmNoZmllbGQgSG9sZGluZ3MgICAgIFJldmVudWUgMjg4LjUgTSAgICBHcm93dGggMy40ICUpIFRqCjAgLTE2IFRkCihDZWRhcmxpbmUgUGFydG5lcnMgICAgICBSZXZlbnVlIDE5Ny4yIE0gICAgR3Jvd3RoIDkuOCAlKSBUagowIC0xNiBUZAooRHVubW9yZSBTZWN1cml0aWVzICAgICAgUmV2ZW51ZSAxNTQuOSBNICAgIEdyb3d0aCAtMS4yICUpIFRqCjAgLTE2IFRkCkVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMDkgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo5MTIKJSVFT0YK",
+     "data_format": {
+      "data_type": "pdf",
+      "filename": "request"
+     }
+    }
+   ]
+  },
+  {
+   "error_type": "not_found",
+   "content": "input_args names no param of this widget: zz. Its params are: regions."
+  }
+ ],
+ "extra_state": {
+  "job": "native-read",
+  "i": 1
+ }
+}

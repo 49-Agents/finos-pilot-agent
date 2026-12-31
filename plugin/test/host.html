@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Kit: the widgets without FINOS Workspace</title>
+<link rel="icon" href="data:,">
+<!--
+  Mounts entry.js the way a plugin frame does, with a stand-in model. Serve the plugin/ folder
+  (any static server) and open test/host.html: every fixture, in the dark theme.
+  ?mode=light for the light one, ?w=360&h=240 for another size of card. ?set=demo&w=710 shows every
+  widget of the demo fund instead, in cards like the app's, as high as on its dashboards.
+-->
+<link rel="stylesheet" href="../agent-kit/1.2.0/fonts/montserrat.css">
+<link rel="stylesheet" href="../agent-kit/1.2.0/entry.css">
+<style>
+  body { margin: 0; background: #000; }
+  body[data-mode="light"] { background: #e7f2f8; }
+  main { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; padding: 12px; }
+  .box { overflow: hidden; }
+  .card { box-sizing: border-box; border: 1px solid #355867; border-radius: 6px; overflow: hidden; background: #0b2432; color: #e7f2f8; }
+  .card h2 { box-sizing: border-box; height: 35px; margin: 0; padding: 0 10px; border-bottom: 1px solid #355867; font: 600 13px/34px Montserrat, sans-serif; }
+  [data-mode="light"] .card { background: #fff; border-color: #c8d6df; color: #1a3248; }
+  [data-mode="light"] .card h2 { border-color: #c8d6df; }
+</style>
+</head>
+<body>
+<main></main>
+<script type="module">
+  import widget from "../agent-kit/1.2.0/entry.js";
+
+  // The theme trait as FINOS Workspace 0.1 sends it, and one set of data for each widget.
+  const WIDGETS = [
+    ["kpi", "kpi"],
+    ["table", "table"],
+    ["chart-line", "chart"],
+    ["chart-bar", "chart"],
+    ["chart-area", "chart"],
+  ];
+  const query = new URLSearchParams(location.search);
+  const ofDemo = query.get("set") === "demo";
+  const [THEMES, ...fixtures] = await Promise.all(
+    ["theme", ...(ofDemo ? ["demo"] : WIDGETS.map(([name]) => name))].map(async (name) => (await fetch(`fixtures/${name}.json`)).json()),
+  );
+
+  const mode = query.get("mode") === "light" ? "light" : "dark";
+  document.body.dataset.mode = mode;
+
+  function standIn(traits) {
+    const listeners = new Map();
+    return {
+      get: (name) => structuredClone(traits[name]),
+      set(name, value) {
+        traits[name] = structuredClone(value);
+        for (const listener of listeners.get(`change:${name}`) ?? []) listener();
+      },
+      on(event, listener) {
+        if (!listeners.has(event)) listeners.set(event, new Set());
+        listeners.get(event).add(listener);
+      },
+      off(event, listener) {
+        listeners.get(event)?.delete(listener);
+      },
+      listening: () => [...listeners.values()].reduce((sum, set) => sum + set.size, 0),
+    };
+  }
+
+  async function mount({ kind, data, definition, width = 520, height = 340, into = document.querySelector("main") }) {
+    const box = document.createElement("div");
+    box.className = "box";
+    box.style.width = `${width}px`;
+    box.style.height = `${height}px`;
+    into.append(box);
+    const model = standIn({ data, definition: definition ?? {}, theme: THEMES[mode], meta: { widgetId: kind } });
+    const controller = new AbortController();
+    const exports = await widget.initialize({ model, signal: controller.signal });
+    const release = widget.render({ model, el: box, signal: controller.signal });
+    return { box, model, exports, controller, release };
+  }
+
+  const size = (name, fallback) => (query.has(name) ? Number(query.get(name)) : fallback);
+  const widgets = {};
+  for (const { id, name, kind, height, data, definition } of ofDemo ? fixtures[0] : []) {
+    const card = document.createElement("section");
+    card.className = "card";
+    card.dataset.widget = id;
+    const head = document.createElement("h2");
+    head.textContent = name;
+    card.append(head);
+    document.querySelector("main").append(card);
+    widgets[id] = await mount({ kind, data, definition, width: size("w", 710) - 2, height, into: card });
+  }
+  for (const [index, [name, kind]] of ofDemo ? [] : WIDGETS.entries()) {
+    const data = fixtures[index];
+    widgets[name] = await mount({ kind, data, width: size("w", 520), height: size("h", kind === "kpi" ? 260 : 340) });
+    widgets[name].box.id = name;
+  }
+
+  window.kit = {
+    themes: THEMES,
+    widgets,
+    resize(width, height) {
+      for (const { box } of Object.values(widgets)) {
+        box.style.width = `${width}px`;
+        box.style.height = `${height}px`;
+      }
+    },
+    // One widget alone, in place of whatever is on the page.
+    async show(options) {
+      document.querySelector("main").replaceChildren();
+      window.kit.only = await mount(options);
+      return window.kit.only;
+    },
+  };
+</script>
+</body>
+</html>

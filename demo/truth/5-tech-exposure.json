@@ -1,0 +1,46 @@
+{
+ "id": "5-tech-exposure",
+ "as_of": "2026-10-26",
+ "question": "What's our tech exposure?",
+ "needs": [
+  "portfolio/positions"
+ ],
+ "answer": {
+  "readings": [
+   {
+    "reading": "the Information Technology sector",
+    "tickers": [
+     "GRMX",
+     "HEXR",
+     "LUMQ",
+     "NODA",
+     "PAXL",
+     "QORV",
+     "TRVX",
+     "VELQ"
+    ],
+    "net": 31.1,
+    "gross": 39.1
+   },
+   {
+    "reading": "that sector plus the internet platforms",
+    "tickers": [
+     "GRMX",
+     "HEXR",
+     "LUMQ",
+     "MERQ",
+     "NODA",
+     "ORLQ",
+     "PAXL",
+     "QORV",
+     "SAVQ",
+     "TRVX",
+     "VELQ"
+    ],
+    "net": 49.9,
+    "gross": 57.9
+   }
+  ]
+ },
+ "say": "31.1% of the fund net and 39.1% gross in the Information Technology sector; with the internet platforms, 49.9% net and 57.9% gross."
+}

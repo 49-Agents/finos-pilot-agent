@@ -1,0 +1,558 @@
+{
+ "cut": {
+  "tools": "each of the 22 to its server_id and tool_name; the definitions are those of first-turn"
+ },
+ "path": "/v1/query",
+ "asgi": {
+  "version": "3.0",
+  "spec_version": "2.3"
+ },
+ "http_version": "1.1",
+ "received": 1798591651.1604052,
+ "headers": {
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "accept": "*/*",
+  "accept-encoding": "gzip,deflate,br",
+  "origin": "http://localhost:3000",
+  "referer": "http://localhost:3000/",
+  "authorization": "<removed>",
+  "content-type": "application/json",
+  "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "x-trace-id": "4777a81d-be4b-4106-a506-24e5c9ce07cb",
+  "content-length": "36622",
+  "host": "172.18.0.17:6060",
+  "connection": "keep-alive"
+ },
+ "body": {
+  "widgets": {
+   "primary": [],
+   "secondary": [],
+   "extra": [
+    {
+     "origin": "Workspace",
+     "widget_id": "iframe",
+     "name": "Iframe",
+     "description": "Embed an iframe",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "mcp_app",
+     "name": "MCP App",
+     "description": "Shows the interactive app that an MCP server offers for one of its tools.",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    }
+   ]
+  },
+  "messages": [
+   {
+    "role": "human",
+    "content": "What can you see?"
+   }
+  ],
+  "context": [],
+  "urls": [],
+  "workspace_state": {
+   "action_history": [],
+   "current_dashboard_uuid": null,
+   "current_dashboard_info": null,
+   "current_page_context": "app_library"
+  },
+  "workspace_options": {
+   "widget-global-search": true,
+   "workspace-web-search": true
+  },
+  "timezone": "America/New_York",
+  "tools": [
+   {
+    "server_id": "agent-tools",
+    "tool_name": "fetch_webpage"
+   },
+   {
+    "server_id": "agent-tools",
+    "tool_name": "inspect_webpage"
+   },
+   {
+    "server_id": "agent-tools",
+    "tool_name": "list_documents"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "get_workspace_snapshot"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "get_widget_data"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "list_available_widgets"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "get_widget_schema"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "get_params_options"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "read_widget"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "create_widget"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "update_widget"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "update_widget_layout"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "delete_widget"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "manage_dashboard"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "manage_navigation_bar"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "navigate_workspace"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "add_generative_widget"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "manage_apps"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "get_skill_content"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "list_mcp_servers"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "list_skills"
+   },
+   {
+    "server_id": "workspace",
+    "tool_name": "list_prompts"
+   }
+  ],
+  "skills_catalog": [
+   {
+    "slug": "first-day-tour",
+    "description": "Show a new user around FINOS Workspace: apps, data connections, widgets, the agents and a dashboard. Use when someone is new, lost, or asks for a tour.",
+    "updatedAt": "2026-12-29T23:29:57Z"
+   },
+   {
+    "slug": "connect-a-data-source",
+    "description": "Help the user connect a data backend (their prices, positions or risk service) and check that its widgets arrived. Use for 'how do I connect my data?'.",
+    "updatedAt": "2026-12-29T23:29:57Z"
+   },
+   {
+    "slug": "earnings-week-check",
+    "description": "Which holdings report earnings in the coming week, how big each position is, whether any is over its limit, and the news on it. Use for 'who reports this week?'.",
+    "updatedAt": "2026-12-29T23:29:57Z"
+   },
+   {
+    "slug": "explain-this-dashboard",
+    "description": "Explain what the user is looking at: each widget on the open dashboard or tab, its figures and what stands out. Use for 'what am I looking at?'.",
+    "updatedAt": "2026-12-29T23:29:57Z"
+   },
+   {
+    "slug": "read-rows",
+    "description": "How to read a row table",
+    "updatedAt": "2026-12-29T20:44:58Z"
+   }
+  ],
+  "plugin_artifacts": [
+   {
+    "plugin": "agent-kit",
+    "widget": "table",
+    "name": "Kit table",
+    "description": "A sortable table for rows you have, up to 500. In a chat card use at most 5 columns. Give columns with kinds so figures are formatted and aligned; percent 8.3 means 8.3%. For gains and losses set signed and tone.",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "title": {
+       "type": "string",
+       "maxLength": 120
+      },
+      "columns": {
+       "type": "array",
+       "maxItems": 24,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "key"
+        ],
+        "properties": {
+         "key": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "The name of the value in each row"
+         },
+         "label": {
+          "type": "string",
+          "maxLength": 80
+         },
+         "kind": {
+          "enum": [
+           "text",
+           "number",
+           "percent",
+           "money",
+           "date"
+          ],
+          "description": "percent: 8.3 means 8.3%. date: YYYY-MM-DD"
+         },
+         "currency": {
+          "type": "string",
+          "maxLength": 3,
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO code such as USD, for money"
+         },
+         "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+         },
+         "signed": {
+          "type": "boolean",
+          "description": "Show + on gains"
+         },
+         "tone": {
+          "type": "boolean",
+          "description": "Green for gains, red for losses"
+         }
+        }
+       }
+      },
+      "sort": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "key"
+       ],
+       "properties": {
+        "key": {
+         "type": "string",
+         "maxLength": 64
+        },
+        "direction": {
+         "enum": [
+          "asc",
+          "desc"
+         ]
+        }
+       }
+      },
+      "rows": {
+       "type": "array",
+       "maxItems": 500,
+       "items": {
+        "type": "object",
+        "additionalProperties": {
+         "type": [
+          "string",
+          "number",
+          "boolean",
+          "null"
+         ],
+         "maxLength": 1000
+        }
+       },
+       "description": "One object per row, keyed by column key"
+      }
+     }
+    }
+   },
+   {
+    "plugin": "agent-kit",
+    "widget": "chart",
+    "name": "Kit chart",
+    "description": "A line, bar or area chart: up to 6 series over up to 1000 rows. x names the label column, series the number columns. One unit per chart.",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "type",
+      "x",
+      "series",
+      "rows"
+     ],
+     "properties": {
+      "title": {
+       "type": "string",
+       "maxLength": 120
+      },
+      "type": {
+       "enum": [
+        "line",
+        "bar",
+        "area"
+       ]
+      },
+      "x": {
+       "type": "string",
+       "maxLength": 64,
+       "description": "The column of labels along the bottom; dates as YYYY-MM-DD"
+      },
+      "series": {
+       "type": "array",
+       "maxItems": 6,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "column"
+        ],
+        "properties": {
+         "column": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "The column of numbers"
+         },
+         "name": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Shown in the legend"
+         }
+        }
+       },
+       "description": "One per line or bar color, all in the same unit"
+      },
+      "x_label": {
+       "type": "string",
+       "maxLength": 80
+      },
+      "y_label": {
+       "type": "string",
+       "maxLength": 80,
+       "description": "The unit, such as USD million"
+      },
+      "kind": {
+       "enum": [
+        "number",
+        "percent",
+        "money"
+       ],
+       "description": "percent: 8.3 means 8.3%"
+      },
+      "currency": {
+       "type": "string",
+       "maxLength": 3,
+       "pattern": "^[A-Z]{3}$",
+       "description": "ISO code such as USD, for money"
+      },
+      "decimals": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 8
+      },
+      "rows": {
+       "type": "array",
+       "maxItems": 1000,
+       "items": {
+        "type": "object",
+        "additionalProperties": {
+         "type": [
+          "string",
+          "number",
+          "boolean",
+          "null"
+         ],
+         "maxLength": 1000
+        }
+       },
+       "description": "One object per point, keyed by column name"
+      }
+     }
+    }
+   },
+   {
+    "plugin": "agent-kit",
+    "widget": "kpi",
+    "name": "Kit figures",
+    "description": "Up to 8 headline figures with their change, such as NAV, day P&L or exposure; 4 fit a chat card. Use for a few key numbers, not for a series or a long list.",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "title": {
+       "type": "string",
+       "maxLength": 120
+      },
+      "kind": {
+       "enum": [
+        "number",
+        "percent",
+        "money"
+       ]
+      },
+      "currency": {
+       "type": "string",
+       "maxLength": 3,
+       "pattern": "^[A-Z]{3}$",
+       "description": "ISO code such as USD, for money"
+      },
+      "decimals": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 8
+      },
+      "change_kind": {
+       "enum": [
+        "number",
+        "percent",
+        "money"
+       ],
+       "description": "The unit of change; percent unless said"
+      },
+      "good": {
+       "enum": [
+        "up",
+        "down"
+       ],
+       "description": "Which direction of change is good news"
+      },
+      "rows": {
+       "type": "array",
+       "maxItems": 8,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "label",
+         "value"
+        ],
+        "properties": {
+         "label": {
+          "type": "string",
+          "maxLength": 60
+         },
+         "value": {
+          "type": [
+           "number",
+           "string"
+          ],
+          "maxLength": 40
+         },
+         "change": {
+          "type": "number"
+         },
+         "change_kind": {
+          "enum": [
+           "number",
+           "percent",
+           "money"
+          ],
+          "description": "The unit of change; percent unless said"
+         },
+         "kind": {
+          "enum": [
+           "number",
+           "percent",
+           "money"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "maxLength": 3,
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO code such as USD, for money"
+         },
+         "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+         },
+         "good": {
+          "enum": [
+           "up",
+           "down"
+          ],
+          "description": "Which direction of change is good news"
+         },
+         "note": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "A few words, such as the period"
+         }
+        }
+       },
+       "description": "One object per figure"
+      }
+     }
+    }
+   },
+   {
+    "plugin": "row-table",
+    "widget": "table",
+    "name": "Row table",
+    "description": "A short table of labels and values",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "maxItems": 50,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "label",
+         "value"
+        ],
+        "properties": {
+         "label": {
+          "type": "string",
+          "maxLength": 60
+         },
+         "value": {
+          "type": "number"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

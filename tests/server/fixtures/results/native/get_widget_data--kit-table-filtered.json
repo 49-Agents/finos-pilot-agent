@@ -1,0 +1,33 @@
+{
+ "cut": {
+  "content": "each row to ticker, side, weight"
+ },
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "zz-portfolio",
+    "id": "positions",
+    "input_args": {
+     "side": "short",
+     "sector": "all"
+    },
+    "widget_uuid": "c4f956a2-f103-4367-bfb5-f0308e4ef265"
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "[{\"ticker\":\"BRWQ\",\"side\":\"short\",\"weight\":-4.465},{\"ticker\":\"MERQ\",\"side\":\"short\",\"weight\":-4.37},{\"ticker\":\"STLQ\",\"side\":\"short\",\"weight\":-4.37},{\"ticker\":\"VELQ\",\"side\":\"short\",\"weight\":-4.275},{\"ticker\":\"FZZQ\",\"side\":\"short\",\"weight\":-4.18},{\"ticker\":\"ORLQ\",\"side\":\"short\",\"weight\":-4.085},{\"ticker\":\"HEXR\",\"side\":\"short\",\"weight\":-3.99},{\"ticker\":\"PRCQ\",\"side\":\"short\",\"weight\":-3.895},{\"ticker\":\"GRDQ\",\"side\":\"short\",\"weight\":-3.8},{\"ticker\":\"SAVQ\",\"side\":\"short\",\"weight\":-3.705}]"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "kit-3",
+  "i": 0
+ }
+}

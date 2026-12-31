@@ -1,0 +1,782 @@
+/* The frame shares no styles with the app. The defaults are FINOS Workspace's own dark and light
+   values and font (fonts/montserrat.css); the module overrides them with the theme tokens the
+   host hands over. The series colors are a fixed, color-blind-checked order for each mode and are
+   never taken from a brand color. */
+.kit {
+  --kit-bg: #0b2432;
+  --kit-fg: #e7f2f8;
+  --kit-brand: #00b5e2;
+  --kit-good: #59cf6d;
+  --kit-bad: #ff7b7b;
+  --kit-warn: #f2b155;
+  --kit-s1: #338ced;
+  --kit-s2: #e76624;
+  --kit-s3: #00a888;
+  --kit-s4: #d28e05;
+  --kit-s5: #e24d8b;
+  --kit-s6: #0aac23;
+  --kit-muted: color-mix(in srgb, var(--kit-fg) 68%, var(--kit-bg));
+  --kit-grid: color-mix(in srgb, var(--kit-fg) 12%, var(--kit-bg));
+  --kit-axis: color-mix(in srgb, var(--kit-fg) 32%, var(--kit-bg));
+  --kit-wash: color-mix(in srgb, var(--kit-fg) 7%, var(--kit-bg));
+
+  box-sizing: border-box;
+  /* The card's own size decides the layout, whether it is a frame or a box on a page. */
+  container: kit / size;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-height: 0;
+  padding: 8px;
+  overflow: hidden;
+  /* The chat card around it is rounded. */
+  border-radius: 4px;
+  background: var(--kit-bg);
+  color: var(--kit-fg);
+  font: 12px/1.45 Montserrat, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.kit[data-mode="light"] {
+  --kit-bg: #ffffff;
+  --kit-fg: #1a3248;
+  --kit-brand: #0086bf;
+  --kit-good: #15803d;
+  --kit-bad: #b91c1c;
+  --kit-warn: #8f5a00;
+  --kit-s1: #257de0;
+  --kit-s2: #f47230;
+  --kit-s3: #00b894;
+  --kit-s4: #f2a600;
+  --kit-s5: #ee7fac;
+  --kit-s6: #008a17;
+}
+
+.kit-settled > * {
+  transform: translateY(var(--kit-drop));
+}
+
+.kit *,
+.kit *::before,
+.kit *::after {
+  box-sizing: border-box;
+}
+
+.kit [hidden] {
+  display: none;
+}
+
+/* Inside the edge for what scrolls, so the ring is not clipped; outside it where there is
+   text at the edge, so the ring does not run through the letters. */
+.kit :focus-visible {
+  outline: 2px solid var(--kit-brand);
+  outline-offset: -2px;
+}
+
+.kit .kit-sort:focus-visible {
+  outline-offset: 0;
+}
+
+.kit .kit-toggle:focus-visible,
+.kit .kit-columns:focus-visible,
+.kit .kit-legend li:focus-visible {
+  outline-offset: 1px;
+}
+
+.kit .kit-plot:focus-visible {
+  outline-offset: 3px;
+}
+
+.kit ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kit-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 20px;
+}
+
+.kit-title {
+  overflow: hidden;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kit-toggle {
+  flex: none;
+  min-width: 54px;
+  margin-left: auto;
+  padding: 1px 9px;
+  border: 1px solid var(--kit-grid);
+  border-radius: 6px;
+  background: none;
+  color: var(--kit-muted);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.kit-toggle:hover {
+  background: var(--kit-wash);
+  color: var(--kit-fg);
+}
+
+/* Over the corner of a plot that has nothing else at its top. The quiet one waits for the reader. */
+.kit-corner,
+.kit-corner-quiet {
+  position: absolute;
+  z-index: 3;
+  top: 6px;
+  right: 8px;
+  background: var(--kit-bg);
+}
+
+.kit-corner-quiet {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.kit:hover .kit-corner-quiet,
+.kit:focus-within .kit-corner-quiet {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .kit-corner-quiet {
+    opacity: 1;
+  }
+}
+
+.kit-message {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: var(--kit-muted);
+  text-align: center;
+}
+
+.kit-count {
+  flex: none;
+  color: var(--kit-muted);
+  font-size: 11px;
+}
+
+.kit-spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- table ---------- */
+
+.kit-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.kit-scroll {
+  max-height: 100%;
+  overflow: auto;
+  scrollbar-color: var(--kit-axis) transparent;
+  scrollbar-width: thin;
+}
+
+/* The module gives every column its width: whole columns, and texts that share what is left. */
+.kit-table {
+  border-spacing: 0;
+  border-collapse: separate;
+  table-layout: fixed;
+}
+
+.kit-frame .kit-count {
+  padding-top: 4px;
+}
+
+.kit-table th,
+.kit-table td {
+  padding: 5px 10px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--kit-grid);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kit-table td {
+  height: var(--kit-row, auto);
+}
+
+.kit-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  border-bottom-color: var(--kit-axis);
+  background: var(--kit-bg);
+  color: var(--kit-muted);
+  font-weight: 600;
+}
+
+/* The first column stays while a wide table scrolls sideways. */
+.kit-table th:first-child,
+.kit-table td:first-child {
+  position: sticky;
+  left: 0;
+  padding-left: 2px;
+  background: var(--kit-bg);
+}
+
+.kit-table td:first-child {
+  z-index: 1;
+}
+
+.kit-table th:first-child {
+  z-index: 3;
+}
+
+.kit-scrolled .kit-table th:first-child,
+.kit-scrolled .kit-table td:first-child {
+  box-shadow:
+    1px 0 0 var(--kit-grid),
+    6px 0 8px -4px rgb(0 0 0 / 0.3);
+}
+
+.kit-table tbody tr:hover td {
+  background: var(--kit-wash);
+}
+
+/* The row the page is about, such as the chosen company. */
+.kit-table tbody .kit-marked td {
+  background: color-mix(in srgb, var(--kit-brand) 18%, var(--kit-bg));
+  font-weight: 600;
+}
+
+.kit-table tbody .kit-marked td:first-child {
+  box-shadow: inset 2px 0 0 var(--kit-brand);
+}
+
+/* The bar's place is there in every row, so that marking one moves nothing. */
+.kit-table.kit-marking :is(th, td):first-child {
+  padding-left: 8px;
+}
+
+/* The button for the columns left out, at the right end of the head. It stays there while all
+   columns scroll past, and they fade into it for as long as there are more to come. */
+.kit-table .kit-rest {
+  position: sticky;
+  z-index: 1;
+  right: 0;
+  padding: 0;
+  overflow: visible;
+  background: var(--kit-bg);
+  text-align: right;
+}
+
+.kit-table th.kit-rest {
+  z-index: 3;
+}
+
+.kit-more .kit-rest::before {
+  position: absolute;
+  top: 0;
+  right: 100%;
+  bottom: 0;
+  width: 20px;
+  background: linear-gradient(to right, transparent, var(--kit-bg));
+  content: "";
+  pointer-events: none;
+}
+
+.kit-columns {
+  min-width: 28px;
+  padding: 0 5px;
+  border: 1px solid var(--kit-grid);
+  border-radius: 6px;
+  background: none;
+  color: var(--kit-muted);
+  font: inherit;
+  font-size: 10.5px;
+  line-height: 15px;
+  cursor: pointer;
+}
+
+.kit-columns:hover {
+  background: var(--kit-wash);
+  color: var(--kit-fg);
+}
+
+/* A word that was given a tone, such as a broken limit. */
+.kit-word {
+  font-weight: 600;
+}
+
+.kit-word::before {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: currentcolor;
+  content: "";
+  vertical-align: 1px;
+}
+
+/* For a moment, unseen: every column at the width at which nothing in it is cut. */
+.kit-table.kit-measure {
+  width: max-content !important;
+  table-layout: auto;
+}
+
+.kit-measure col {
+  width: auto !important;
+}
+
+.kit .kit-measure th[hidden],
+.kit .kit-measure td[hidden] {
+  display: table-cell;
+}
+
+.kit .kit-measure col[hidden] {
+  display: table-column;
+}
+
+.kit-table .kit-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-table .kit-blank {
+  color: var(--kit-muted);
+}
+
+.kit-sort {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  /* Room for the focus ring, taken back by the margin so that nothing moves. */
+  max-width: calc(100% + 4px);
+  margin: -1px -2px;
+  padding: 1px 2px;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  vertical-align: top;
+}
+
+.kit-sort > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* The first column has no padding to spare on its left. */
+th:first-child .kit-sort {
+  max-width: calc(100% + 2px);
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.kit-sort:hover,
+th[aria-sort="ascending"] .kit-sort,
+th[aria-sort="descending"] .kit-sort {
+  color: var(--kit-fg);
+}
+
+.kit-num .kit-sort {
+  flex-direction: row-reverse;
+}
+
+.kit-arrow {
+  width: 8px;
+  color: var(--kit-fg);
+  font-size: 8px;
+}
+
+/* A chat card: tighter cells, and headers that may take two lines. Keep the width in step with
+   NARROW in entry.js. */
+@container kit (max-width: 440px) {
+  .kit-table {
+    font-size: 11.5px;
+  }
+
+  .kit-table th,
+  .kit-table td {
+    padding: 4px;
+  }
+
+  .kit-table th {
+    line-height: 1.25;
+    vertical-align: bottom;
+    white-space: normal;
+  }
+
+  /* The button's figures stand on the line of the names. */
+  .kit-table th.kit-rest {
+    padding-bottom: 2px;
+  }
+
+  .kit-table th:first-child,
+  .kit-table td:first-child {
+    padding-left: 2px;
+  }
+
+  .kit-sort {
+    gap: 2px;
+    text-align: inherit;
+  }
+
+  .kit-arrow {
+    width: 7px;
+    font-size: 7px;
+  }
+
+  /* Only the sorted column gives the arrow room. */
+  .kit-arrow:empty {
+    display: none;
+  }
+}
+
+/* ---------- chart ---------- */
+
+.kit-s1 {
+  --kit-c: var(--kit-s1);
+}
+
+.kit-s2 {
+  --kit-c: var(--kit-s2);
+}
+
+.kit-s3 {
+  --kit-c: var(--kit-s3);
+}
+
+.kit-s4 {
+  --kit-c: var(--kit-s4);
+}
+
+.kit-s5 {
+  --kit-c: var(--kit-s5);
+}
+
+.kit-s6 {
+  --kit-c: var(--kit-s6);
+}
+
+.kit-legend {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  color: var(--kit-muted);
+  font-size: 11.5px;
+}
+
+.kit-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 4px;
+  cursor: default;
+}
+
+.kit-key {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--kit-c);
+}
+
+.kit-key-block {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.kit-plot {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+/* More bars than there is room for. */
+.kit-plot.kit-tall {
+  overflow-y: auto;
+  scrollbar-color: var(--kit-axis) transparent;
+  scrollbar-width: thin;
+}
+
+.kit-plot svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  touch-action: pan-y;
+}
+
+.kit-plot text {
+  fill: var(--kit-muted);
+  font-size: 11px;
+}
+
+.kit-plot .kit-value {
+  fill: var(--kit-fg);
+}
+
+.kit-grid {
+  stroke: var(--kit-grid);
+  stroke-width: 1;
+}
+
+.kit-base {
+  stroke: var(--kit-axis);
+  stroke-width: 1;
+}
+
+.kit-cross {
+  stroke: var(--kit-axis);
+  stroke-width: 1;
+}
+
+.kit-band {
+  fill: var(--kit-wash);
+}
+
+.kit-bar {
+  fill: var(--kit-c);
+}
+
+.kit-line {
+  fill: none;
+  stroke: var(--kit-c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.kit-area {
+  fill: var(--kit-c);
+  opacity: 0.1;
+}
+
+/* The ring in the surface color keeps a dot legible where it crosses a line. */
+.kit-dot {
+  fill: var(--kit-c);
+  stroke: var(--kit-bg);
+  stroke-width: 2;
+}
+
+.kit-series,
+.kit-bar {
+  transition: opacity 120ms ease;
+}
+
+.kit-series.kit-faded {
+  opacity: 0.22;
+}
+
+.kit-bar.kit-faded {
+  opacity: 0.45;
+}
+
+.kit-tip {
+  position: absolute;
+  z-index: 4;
+  max-width: 80%;
+  padding: 6px 9px;
+  overflow: hidden;
+  border: 1px solid var(--kit-axis);
+  border-radius: 8px;
+  background: var(--kit-bg);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.25);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.kit-tip[hidden] {
+  display: none;
+}
+
+.kit-tip-title {
+  margin-bottom: 2px;
+  color: var(--kit-muted);
+  font-size: 11px;
+}
+
+.kit-tip-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kit-tip-row strong {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-tip-name {
+  overflow: hidden;
+  color: var(--kit-muted);
+  text-overflow: ellipsis;
+}
+
+/* ---------- figures ---------- */
+
+/* The module sets the number of columns and `data-level`, how tight the figures stand: from 0,
+   everything on lines of its own, to 3 for the shortest card. */
+.kit-figures {
+  display: grid;
+  flex: 1;
+  /* Rows of one height share the card's, but do not grow into tall empty boxes: `--rows` is
+     how many there are. */
+  grid-auto-rows: 1fr;
+  gap: 8px;
+  min-height: 0;
+  max-height: calc(var(--rows, 1) * 124px - 8px);
+  overflow: auto;
+  scrollbar-color: var(--kit-axis) transparent;
+  scrollbar-width: thin;
+}
+
+.kit-figure {
+  display: flex;
+  flex-direction: column;
+  /* From the top, so that the labels of a row stay level when one tile has less to say. */
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--kit-grid);
+  border-radius: 10px;
+}
+
+.kit-label,
+.kit-note {
+  overflow: hidden;
+  color: var(--kit-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kit-note {
+  min-width: 0;
+  font-size: 11px;
+}
+
+.kit-number {
+  overflow: hidden;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kit-change {
+  flex: none;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.kit-good {
+  color: var(--kit-good);
+}
+
+.kit-bad {
+  color: var(--kit-bad);
+}
+
+.kit-warn {
+  color: var(--kit-warn);
+}
+
+.kit-flat {
+  color: var(--kit-muted);
+}
+
+[data-level="1"] .kit-figure {
+  padding: 5px 12px;
+}
+
+[data-level="1"] .kit-number {
+  font-size: 20px;
+}
+
+[data-level="1"] .kit-facts {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+[data-level="2"],
+[data-level="3"] {
+  gap: 6px;
+}
+
+[data-level="2"] .kit-figure {
+  padding: 3px 10px;
+}
+
+[data-level="3"] .kit-figure {
+  padding: 1px 10px;
+  border-radius: 8px;
+}
+
+/* Here every tile holds the same two lines, so its middle is level with its neighbour's. */
+:is([data-level="2"], [data-level="3"]) .kit-figure {
+  justify-content: center;
+}
+
+:is([data-level="2"], [data-level="3"]) .kit-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+[data-level="2"] .kit-number {
+  font-size: 17px;
+}
+
+[data-level="3"] .kit-number {
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+[data-level="3"] :is(.kit-label, .kit-change) {
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+:is([data-level="2"], [data-level="3"]) .kit-note {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kit * {
+    transition: none !important;
+  }
+}

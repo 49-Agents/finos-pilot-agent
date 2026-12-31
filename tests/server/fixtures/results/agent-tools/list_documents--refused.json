@@ -1,0 +1,27 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "agent-tools",
+  "tool_name": "list_documents",
+  "parameters": {}
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "[\n  \"{\\\"$agent_kind\\\":\\\"error\\\",\\\"error\\\":{\\\"code\\\":\\\"SCOPE_REJECTED\\\",\\\"message\\\":\\\"The call carries no signed chat scope. Tools that keep state for a chat only act on calls made through the agent.\\\",\\\"retryable\\\":false}}\"\n]"
+    }
+   ],
+   "extra_citations": []
+  }
+ ],
+ "extra_state": {
+  "job": "agent-tools",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581998931,
+ "isHidden": true,
+ "uuid": "ca4af7ef-012d-4550-b725-178f4fab22f3"
+}

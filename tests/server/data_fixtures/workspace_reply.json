@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "command": "get_widget_data",
+ "request_id": null,
+ "message": "Widget data fetched.",
+ "data": [
+  {
+   "items": [
+    {
+     "content": [
+      {
+       "metric": "Total value",
+       "value": "$124,563",
+       "change": "+5.4%"
+      },
+      {
+       "metric": "Daily P&L",
+       "value": "$8,421",
+       "change": "+12.3%"
+      },
+      {
+       "metric": "Active positions",
+       "value": "42",
+       "change": "+3"
+      },
+      {
+       "metric": "Sharpe ratio",
+       "value": "0.87",
+       "change": "-0.05"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

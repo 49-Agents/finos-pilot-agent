@@ -1,0 +1,29 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "manage_dashboard",
+  "parameters": {
+   "operation": "create",
+   "name": "zz-fixtures"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"manage_dashboard\",\"request_id\":null,\"message\":\"Dashboard created.\",\"data\":{\"dashboard_id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"name\":\"zz-fixtures\",\"active\":true}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "dash-create",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581468995,
+ "isHidden": true,
+ "uuid": "f949eb75-9727-4617-b061-7a7872ba4e8c"
+}

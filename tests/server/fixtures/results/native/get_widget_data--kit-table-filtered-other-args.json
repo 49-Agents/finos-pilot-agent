@@ -1,0 +1,33 @@
+{
+ "cut": {
+  "content": "each row to ticker, side, weight"
+ },
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "origin": "zz-portfolio",
+    "id": "positions",
+    "input_args": {
+     "side": "all",
+     "sector": "all"
+    },
+    "widget_uuid": "c4f956a2-f103-4367-bfb5-f0308e4ef265"
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "[{\"ticker\":\"MEDQ\",\"side\":\"long\",\"weight\":8.17},{\"ticker\":\"PAXL\",\"side\":\"long\",\"weight\":7.03},{\"ticker\":\"GASQ\",\"side\":\"long\",\"weight\":6.46},{\"ticker\":\"BNKQ\",\"side\":\"long\",\"weight\":6.08},{\"ticker\":\"AERQ\",\"side\":\"long\",\"weight\":5.89},{\"ticker\":\"LUMQ\",\"side\":\"long\",\"weight\":5.32},{\"ticker\":\"GRMX\",\"side\":\"long\",\"weight\":4.94},{\"ticker\":\"BRDX\",\"side\":\"long\",\"weight\":4.759},{\"ticker\":\"KESX\",\"side\":\"long\",\"weight\":4.55},{\"ticker\":\"BRWQ\",\"side\":\"short\",\"weight\":-4.465},{\"ticker\":\"MERQ\",\"side\":\"short\",\"weight\":-4.37},{\"ticker\":\"STLQ\",\"side\":\"short\",\"weight\":-4.37},{\"ticker\":\"VELQ\",\"side\":\"short\",\"weight\":-4.275},{\"ticker\":\"FZZQ\",\"side\":\"short\",\"weight\":-4.18},{\"ticker\":\"ORLQ\",\"side\":\"short\",\"weight\":-4.085},{\"ticker\":\"HEXR\",\"side\":\"short\",\"weight\":-3.99},{\"ticker\":\"PRCQ\",\"side\":\"short\",\"weight\":-3.895},{\"ticker\":\"GRDQ\",\"side\":\"short\",\"weight\":-3.8},{\"ticker\":\"VOLQ\",\"side\":\"long\",\"weight\":3.705},{\"ticker\":\"SAVQ\",\"side\":\"short\",\"weight\":-3.705},{\"ticker\":\"BIOQ\",\"side\":\"long\",\"weight\":3.22},{\"ticker\":\"CURX\",\"side\":\"long\",\"weight\":2.935},{\"ticker\":\"WHLQ\",\"side\":\"long\",\"weight\":2.85},{\"ticker\":\"CRDX\",\"side\":\"long\",\"weight\":2.85},{\"ticker\":\"LOGQ\",\"side\":\"long\",\"weight\":2.841},{\"ticker\":\"TRVX\",\"side\":\"long\",\"weight\":2.651},{\"ticker\":\"NODA\",\"side\":\"long\",\"weight\":2.47},{\"ticker\":\"GLDQ\",\"side\":\"long\",\"weight\":2.365},{\"ticker\":\"PTRQ\",\"side\":\"long\",\"weight\":2.28},{\"ticker\":\"HOMX\",\"side\":\"long\",\"weight\":2.28},{\"ticker\":\"QORV\",\"side\":\"long\",\"weight\":2.28},{\"ticker\":\"MCHQ\",\"side\":\"long\",\"weight\":2.09},{\"ticker\":\"DRLX\",\"side\":\"long\",\"weight\":2.09},{\"ticker\":\"PHRX\",\"side\":\"long\",\"weight\":1.995},{\"ticker\":\"PYXQ\",\"side\":\"long\",\"weight\":1.995}]"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "kit-3",
+  "i": 1
+ }
+}

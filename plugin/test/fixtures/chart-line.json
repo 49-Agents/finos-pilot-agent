@@ -1,0 +1,43 @@
+{
+  "title": "Fund against its benchmark",
+  "type": "line",
+  "x": "date",
+  "series": [
+    {"column": "fund", "name": "Harbor Lane"},
+    {"column": "benchmark", "name": "Benchmark"}
+  ],
+  "y_label": "Index, 16 Nov = 100",
+  "decimals": 1,
+  "rows": [
+    {"date": "2026-11-16", "fund": 100.0, "benchmark": 100.0},
+    {"date": "2026-11-17", "fund": 100.73, "benchmark": 100.33},
+    {"date": "2026-11-18", "fund": 101.66, "benchmark": 101.13},
+    {"date": "2026-11-19", "fund": 101.63, "benchmark": 101.15},
+    {"date": "2026-11-20", "fund": 102.75, "benchmark": 101.51},
+    {"date": "2026-11-23", "fund": 103.48, "benchmark": 102.51},
+    {"date": "2026-11-24", "fund": 103.14, "benchmark": 101.93},
+    {"date": "2026-11-25", "fund": 103.83, "benchmark": 101.2},
+    {"date": "2026-11-27", "fund": 103.43, "benchmark": 100.93},
+    {"date": "2026-11-30", "fund": 103.6, "benchmark": 101.35},
+    {"date": "2026-12-01", "fund": 103.23, "benchmark": 101.71},
+    {"date": "2026-12-02", "fund": 103.46, "benchmark": 101.19},
+    {"date": "2026-12-03", "fund": 102.42, "benchmark": 102.25},
+    {"date": "2026-12-04", "fund": 101.93, "benchmark": 101.57},
+    {"date": "2026-12-07", "fund": 101.58, "benchmark": 100.17},
+    {"date": "2026-12-08", "fund": 102.03, "benchmark": 101.37},
+    {"date": "2026-12-09", "fund": 102.62, "benchmark": 101.63},
+    {"date": "2026-12-10", "fund": 102.34, "benchmark": 101.31},
+    {"date": "2026-12-11", "fund": 102.07, "benchmark": 101.39},
+    {"date": "2026-12-14", "fund": 102.21, "benchmark": 102.19},
+    {"date": "2026-12-15", "fund": 101.66, "benchmark": 101.52},
+    {"date": "2026-12-16", "fund": 101.22, "benchmark": 101.56},
+    {"date": "2026-12-17", "fund": 102.41, "benchmark": 101.35},
+    {"date": "2026-12-18", "fund": 101.85, "benchmark": 101.12},
+    {"date": "2026-12-21", "fund": 102.25, "benchmark": 101.54},
+    {"date": "2026-12-22", "fund": 103.67, "benchmark": 102.44},
+    {"date": "2026-12-23", "fund": 103.95, "benchmark": 102.26},
+    {"date": "2026-12-24", "fund": 103.9, "benchmark": 101.65},
+    {"date": "2026-12-28", "fund": 103.72, "benchmark": 101.04},
+    {"date": "2026-12-29", "fund": 103.78, "benchmark": 101.32}
+  ]
+}

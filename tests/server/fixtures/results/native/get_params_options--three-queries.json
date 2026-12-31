@@ -1,0 +1,56 @@
+{
+ "role": "tool",
+ "function": "get_params_options",
+ "input_arguments": {
+  "param_options_queries": [
+   {
+    "origin": "Reference backend",
+    "id": "param_endpoint_dropdown",
+    "options_endpoint_input_args": {},
+    "param": "company"
+   },
+   {
+    "origin": "Reference backend",
+    "id": "param_dependent_dropdown",
+    "options_endpoint_input_args": {
+     "country": "borealis"
+    },
+    "param": "city"
+   },
+   {
+    "origin": "Reference backend",
+    "id": "param_dependent_dropdown",
+    "options_endpoint_input_args": {},
+    "param": "nope"
+   }
+  ]
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"param_options\":[{\"param\":\"company\",\"options\":[{\"label\":\"Alder Capital\",\"value\":\"alder\"},{\"label\":\"Birchfield Holdings\",\"value\":\"birchfield\"},{\"label\":\"Cedarline Partners\",\"value\":\"cedarline\"},{\"label\":\"Dunmore Securities\",\"value\":\"dunmore\"}]}]}"
+    }
+   ]
+  },
+  {
+   "items": [
+    {
+     "content": "{\"param_options\":[{\"param\":\"city\",\"options\":[{\"label\":\"Riverside\",\"value\":\"riverside\"},{\"label\":\"Eastbrook\",\"value\":\"eastbrook\"}]}]}"
+    }
+   ]
+  },
+  {
+   "error_type": "unexpected_error",
+   "content": "Param nope not found"
+  }
+ ],
+ "extra_state": {
+  "job": "native-read",
+  "i": 2
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581771548,
+ "isHidden": true,
+ "uuid": "92c5f80b-e029-4021-b526-fea9b44e90bb"
+}

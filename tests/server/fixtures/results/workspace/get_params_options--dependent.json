@@ -1,0 +1,33 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_params_options",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "param_dependent_dropdown",
+   "param_name": "city",
+   "data_args": {
+    "country": "borealis"
+   }
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_params_options\",\"request_id\":null,\"message\":\"Parameter options fetched.\",\"data\":[{\"items\":[{\"content\":\"{\\\"param_options\\\":[{\\\"param\\\":\\\"city\\\",\\\"options\\\":[{\\\"label\\\":\\\"Riverside\\\",\\\"value\\\":\\\"riverside\\\"},{\\\"label\\\":\\\"Eastbrook\\\",\\\"value\\\":\\\"eastbrook\\\"}]}]}\"}]}]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "opts",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581506090,
+ "isHidden": true,
+ "uuid": "e0842e8b-8cb0-4866-b197-40fa750c3d7d"
+}

@@ -1,0 +1,32 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "add_generative_widget",
+  "parameters": {
+   "widget_type": "html",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "data": "<div style=\"font:14px sans-serif\"><svg width=\"120\" height=\"40\"><rect width=\"60\" height=\"40\" fill=\"#08c\"/></svg> zz html</div>",
+   "name": "zz-html",
+   "inner_tab": "overview"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"add_generative_widget\",\"request_id\":null,\"message\":\"Generative widget created.\",\"data\":{\"dashboard_id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"widget_uuid\":\"a16ee280-e38a-442c-97bf-dfe8d9ffcfb8\",\"results\":[{\"status\":\"success\",\"message\":\"Widget 'zz-html' created successfully\",\"widget_uuid\":\"a16ee280-e38a-442c-97bf-dfe8d9ffcfb8\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "nav2",
+  "i": 4
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581598382,
+ "isHidden": true,
+ "uuid": "d92d6168-238d-448c-8c24-268f117077cd"
+}

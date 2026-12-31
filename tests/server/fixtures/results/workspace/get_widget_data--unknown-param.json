@@ -1,0 +1,33 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_widget_data",
+  "parameters": {
+   "origin": "Reference backend",
+   "widget_id": "param_dependent_dropdown",
+   "data_args": {
+    "country": "avalon",
+    "nope": 1
+   }
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_widget_data\",\"request_id\":null,\"message\":\"Widget data fetched.\",\"data\":[{\"error_type\":\"not_found\",\"content\":\"input_args names no param of this widget: nope. Its params are: country, city.\"}]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "gwd",
+  "i": 6
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581739792,
+ "isHidden": true,
+ "uuid": "a2bc902a-3577-443e-b7ae-a7cd2b57c5c0"
+}

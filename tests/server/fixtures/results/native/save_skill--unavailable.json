@@ -1,0 +1,22 @@
+{
+ "role": "tool",
+ "function": "save_skill",
+ "input_arguments": {
+  "name": "zz-native-skill",
+  "instructions": "zz"
+ },
+ "data": [
+  {
+   "status": "error",
+   "message": "Saving skills is not available in this deployment. Do not retry."
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 7
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581817334,
+ "isHidden": true,
+ "uuid": "6a2b6a22-49f0-4a52-aa52-945e618f34f0"
+}

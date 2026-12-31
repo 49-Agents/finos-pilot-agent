@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "manage_backends",
+  "parameters": {
+   "operation": "list"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":false,\"command\":\"manage_backends\",\"request_id\":null,\"message\":\"manage_backends needs an Admin or Developer account. Your account type is User; add it in the FINOS Workspace UI instead.\",\"error\":{\"code\":\"command_failed\",\"message\":\"manage_backends needs an Admin or Developer account. Your account type is User; add it in the FINOS Workspace UI instead.\",\"retryable\":false}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "plain-a",
+  "i": 1
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798591752800,
+ "isHidden": true,
+ "uuid": "b7ffc147-55f3-423f-8d64-db2ba92f1a26"
+}

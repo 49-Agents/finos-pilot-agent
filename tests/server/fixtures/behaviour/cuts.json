@@ -1,0 +1,35 @@
+{
+ "reload_while_streaming": {
+  "browser_acted_at": 1798582290.946,
+  "server_stream": {
+   "started": 1798582284.191451,
+   "ended": 1798582292.9023774,
+   "how": "cancelled",
+   "words_sent": 9,
+   "silent": false
+  },
+  "server_noticed_after_seconds": 1.96
+ },
+ "stop_while_streaming": {
+  "browser_acted_at": 1798582373.102,
+  "server_stream": {
+   "started": 1798582365.623229,
+   "ended": 1798582373.365564,
+   "how": "cancelled",
+   "words_sent": 8,
+   "silent": false
+  },
+  "server_noticed_after_seconds": 0.26
+ },
+ "stop_while_silent": {
+  "browser_acted_at": 1798582411.423,
+  "server_stream": {
+   "started": 1798582403.357854,
+   "ended": 1798582412.1030698,
+   "how": "cancelled",
+   "words_sent": 0,
+   "silent": true
+  },
+  "server_noticed_after_seconds": 0.68
+ }
+}

@@ -1,0 +1,113 @@
+/* The shared look, inside our two layers. Colours, type and corner come from the custom properties
+   of their theme, which reach into a shadow root; the second value is for a theme that lacks one.
+   --oa-brand, --oa-brand-fill, --oa-brand-label and --oa-brand-text are set by theme.js, and so is
+   --oa-danger-text; what stands here for that one counts until theme.js has run. */
+
+:host {
+  --oa-card: var(--surface-card, #e7f2f8);
+  --oa-raised: var(--general-bg-primary, #fff);
+  --oa-line: var(--general-border-primary, #b7cdd8);
+  --oa-heading: var(--text-heading, #1a3248);
+  --oa-text: var(--text-body, #3e5c74);
+  --oa-hover: var(--general-bg-secondary-hover, #d6e6f0);
+  --oa-dim: var(--surface-layer, rgb(0 0 0 / .3));
+  --oa-focus: var(--alert-informative, #065592);
+  --oa-danger: var(--alert-error, #b91c1c);
+  --oa-danger-text: var(--oa-danger);
+  --oa-danger-fill: #c42b2b;
+  --oa-shadow: 0 1px 2px rgb(7 24 32 / .10), 0 10px 32px rgb(7 24 32 / .22);
+  /* The firm's radius, larger on what is larger: 14, 10 and 6 px with their own .5rem. */
+  --oa-radius-box: min(28px, 1.75 * var(--radius, .5rem));
+  --oa-radius-card: calc(1.25 * var(--radius, .5rem));
+  --oa-radius-button: calc(.75 * var(--radius, .5rem));
+  --oa-scale: var(--text-scale, 1);
+  color-scheme: light;
+  font: 400 calc(13px * var(--oa-scale)) / 1.45 var(--font-family, "Montserrat"), system-ui, sans-serif;
+  color: var(--oa-text);
+  text-align: start;
+  -webkit-font-smoothing: antialiased;
+}
+:host([data-theme="dark"]) {
+  --oa-card: var(--surface-card, #123244);
+  --oa-raised: var(--general-bg-primary, #0b2432);
+  --oa-line: var(--general-border-primary, #355867);
+  --oa-heading: var(--text-heading, #fff);
+  --oa-text: var(--text-body, #e7f2f8);
+  --oa-hover: var(--general-bg-secondary-hover, #16394a);
+  --oa-dim: var(--surface-layer, rgb(0 0 0 / .5));
+  --oa-focus: var(--alert-informative, #3892d9);
+  --oa-danger: var(--alert-error, #ef5555);
+  --oa-danger-text: color-mix(in srgb, var(--oa-danger) 80%, #fff);
+  --oa-shadow: 0 1px 2px rgb(0 0 0 / .4), 0 12px 36px rgb(0 0 0 / .5);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+.card {
+  position: fixed;
+  width: max-content;
+  max-width: min(340px, calc(100vw - 24px));
+  padding: 14px 16px;
+  border: 1px solid var(--oa-line);
+  border-radius: var(--oa-radius-card);
+  background: var(--oa-card);
+  box-shadow: var(--oa-shadow);
+  pointer-events: auto;
+  overflow-wrap: anywhere;
+}
+.card:focus { outline: none; }
+.card[data-tone="danger"] { border-color: var(--oa-danger); }
+.card-title {
+  margin: 0;
+  font-size: calc(14px * var(--oa-scale));
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--oa-heading);
+}
+.card-body { margin: 0; }
+.card-title + .card-body { margin-top: 4px; }
+.card-body p { margin: 0; }
+.card-body p + p, .card-body p + ul, .card-body ul + p { margin-top: 8px; }
+.card-body strong { font-weight: 600; color: var(--oa-heading); }
+.card-title strong { font-weight: 700; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: var(--oa-radius-button);
+  background: transparent;
+  color: var(--oa-heading);
+  font: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 120ms, border-color 120ms, opacity 120ms cubic-bezier(.2,.8,.2,1);
+}
+.button[data-kind="primary"] { background: var(--oa-brand-fill); color: var(--oa-brand-label); }
+.button[data-kind="primary"]:hover { background: color-mix(in srgb, var(--oa-brand-fill) 88%, var(--oa-brand-label)); }
+.button[data-kind="danger"] { background: var(--oa-danger-fill); color: #fff; }
+.button[data-kind="danger"]:hover { background: color-mix(in srgb, var(--oa-danger-fill) 88%, #000); }
+.button[data-kind="plain"] { border-color: var(--oa-line); background: var(--oa-raised); }
+.button[data-kind="plain"]:hover, .button[data-kind="quiet"]:hover { background: var(--oa-hover); }
+.button:active { opacity: .85; }
+.button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 2px solid var(--oa-focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none; }
+}
+@media (forced-colors: active) {
+  .card, .button { border-color: CanvasText; }
+}

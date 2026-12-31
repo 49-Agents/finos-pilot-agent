@@ -1,0 +1,432 @@
+{
+  "protocol": "1.0",
+  "doc": "docs/contracts/screen-protocol.md",
+  "events": {
+    "command": "screenCommand",
+    "state": "screenState"
+  },
+  "reply_path": "/v1/screen",
+  "preamble": "Screen tools act in the user's own browser tab, live, while you answer. A target is one of: 'widget:<uuid>'; a ref from screen_read such as 'e12'; a named place such as '@sidebar.connections'; or the visible label of a control, optionally with a role ('button:Add data'). Every result carries `page` (where the user is now). Reading, opening pages and pointing need no permission. screen_click and screen_fill ask the user themselves when the deed would change or delete something; if the result says `declined`, do not try that deed again. Passwords, tokens and keys can never be read or typed: tell the user to enter those. Prefer pointing and tours when the user wants to learn; act for them only when they asked you to do it.",
+  "places": [
+    "@sidebar.apps",
+    "@sidebar.connections",
+    "@sidebar.widgets",
+    "@sidebar.ai",
+    "@sidebar.search",
+    "@sidebar.new_dashboard",
+    "@sidebar.dashboards",
+    "@dashboard.tabs",
+    "@dashboard.add_widget",
+    "@dashboard.toolbar",
+    "@chat.box",
+    "@chat.agent_picker",
+    "@chat.widget_picker"
+  ],
+  "tools": [
+    {
+      "name": "screen_read",
+      "command": "read",
+      "level": "look",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.workarea"
+      ],
+      "timeout_ms": 8000,
+      "description": "See what the user sees now: page, headings, widgets with their state, an open dialog, named places. detail 'full' adds the visible text and the controls with refs to use as targets.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "detail": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "full"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "description": "Read only inside this target."
+          },
+          "query": {
+            "type": "string",
+            "description": "Keep only controls whose label contains this."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_open",
+      "command": "open",
+      "level": "guide",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.router"
+      ],
+      "timeout_ms": 10000,
+      "description": "Take the user to a page without a reload: a named page, a dashboard (optionally one of its tabs), or a path under /app or /admin. Admin pages show no chat (page.chat 'left'): speak there with notes or a tour, and come back before you answer.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": [
+              "apps",
+              "connections",
+              "widgets",
+              "ai",
+              "settings",
+              "help",
+              "dashboard",
+              "admin.users",
+              "admin.entities",
+              "admin.roles",
+              "admin.widgets",
+              "admin.apps",
+              "admin.theme",
+              "admin.account"
+            ]
+          },
+          "dashboard_id": {
+            "type": "string",
+            "description": "With page 'dashboard'."
+          },
+          "tab_id": {
+            "type": "string",
+            "description": "A tab of that dashboard; alone: of the open one."
+          },
+          "path": {
+            "type": "string",
+            "description": "Instead of page: a same-site path."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_point",
+      "command": "point",
+      "level": "guide",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.workarea"
+      ],
+      "timeout_ms": 10000,
+      "description": "Glide the pointer to a widget or control, ring it and show a short note. Goes to the widget's tab first if needed. dim true darkens the rest of the page (spotlight).",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 140
+          },
+          "dim": {
+            "type": "boolean"
+          },
+          "hold_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 60000
+          }
+        },
+        "required": [
+          "target"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_tour",
+      "command": "tour",
+      "level": "guide",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.router",
+        "page.workarea"
+      ],
+      "timeout_ms": 12000,
+      "description": "Start a guided tour the user steps through with Next, Back and Stop; steps may open any page. Returns once step 1 shows; the tour goes on by itself, so end your answer with one line about it. advance 'click' waits for the user to press the target themselves.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                "note": {
+                  "type": "string",
+                  "maxLength": 220
+                },
+                "open": {
+                  "type": "object",
+                  "properties": {
+                    "page": {
+                      "type": "string"
+                    },
+                    "dashboard_id": {
+                      "type": "string"
+                    },
+                    "tab_id": {
+                      "type": "string"
+                    },
+                    "path": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "target": {
+                  "type": "string"
+                },
+                "advance": {
+                  "type": "string",
+                  "enum": [
+                    "next",
+                    "click"
+                  ]
+                }
+              },
+              "required": [
+                "note"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "title",
+          "steps"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_clear",
+      "command": "clear",
+      "level": "guide",
+      "offer": true,
+      "since": "1.0",
+      "needs": [],
+      "timeout_ms": 3000,
+      "description": "Remove the pointer, spotlight and any running tour.",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_dismiss",
+      "command": "dismiss",
+      "level": "guide",
+      "offer": true,
+      "since": "1.0",
+      "needs": [],
+      "timeout_ms": 6000,
+      "description": "Close the dialog or menu that is open on the page (Escape).",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_click",
+      "command": "click",
+      "level": "act",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.workarea"
+      ],
+      "timeout_ms": 90000,
+      "description": "Press one control for the user. The page asks the user first when the press would change or delete something; `why` is shown in that question.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "target"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_fill",
+      "command": "fill",
+      "level": "act",
+      "offer": true,
+      "since": "1.0",
+      "needs": [
+        "page.workarea"
+      ],
+      "timeout_ms": 90000,
+      "description": "Type into one or more fields and optionally press a submit control, as one deed with one question to the user. Never for passwords, tokens or keys.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "fields": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string",
+                  "maxLength": 2000
+                }
+              },
+              "required": [
+                "target",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "submit": {
+            "type": "string",
+            "description": "Target pressed after the fields."
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "fields"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_where",
+      "command": "where",
+      "level": "look",
+      "offer": false,
+      "since": "1.0",
+      "needs": [],
+      "timeout_ms": 3000,
+      "description": "Server use, before an answer when no page of the user is known: where the page is and what it can do. Result data holds what hello says (protocol, build, layout, live_text, selfcheck, viewport, theme, box, reduced_motion, tour, dropped). Answered in the phone layout too.",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "screen_box",
+      "command": "box",
+      "level": "guide",
+      "offer": false,
+      "since": "1.0",
+      "needs": [
+        "chat.panel"
+      ],
+      "timeout_ms": 3000,
+      "description": "Tests: set the chat box to open or pill.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "enum": [
+              "open",
+              "pill"
+            ]
+          }
+        },
+        "required": [
+          "state"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "confirm",
+      "command": "confirm",
+      "level": "act",
+      "offer": false,
+      "since": "1.0",
+      "needs": [
+        "chat.panel"
+      ],
+      "timeout_ms": 75000,
+      "description": "Server use: the question card before one of the server's own tools changes the workspace. Result data {granted:true}, or error declined / consent_timeout.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "lines": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "type": "string",
+              "maxLength": 160
+            }
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "class": {
+            "type": "string",
+            "enum": [
+              "change",
+              "delete"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "class"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "selfcheck_names": [
+    "page.workarea",
+    "page.router",
+    "chat.panel",
+    "chat.header",
+    "chat.input",
+    "chat.send",
+    "chat.citation",
+    "chat.group",
+    "dashboard.widget",
+    "dashboard.tabs",
+    "sidebar.nav"
+  ]
+}

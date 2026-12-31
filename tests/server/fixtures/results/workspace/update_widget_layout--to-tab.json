@@ -1,0 +1,34 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "update_widget_layout",
+  "parameters": {
+   "widget_uuid": "910ebe18-e650-4dcc-9bf3-bd593d936eba",
+   "dashboard_id": "2a24d4e1-440d-4093-8a25-fa07805fb6e7",
+   "x": 0,
+   "y": 20,
+   "w": 40,
+   "h": 12,
+   "tab_id": "zz-pin"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"update_dashboard_layout\",\"request_id\":null,\"message\":\"Dashboard layout updated.\",\"data\":{\"dashboard_id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"widget_uuid\":\"910ebe18-e650-4dcc-9bf3-bd593d936eba\",\"tab_id\":\"zz-pin\",\"x\":0,\"y\":20,\"w\":40,\"h\":12,\"settled_layout\":{\"tab_id\":\"zz-pin\",\"layout\":[{\"widget_uuid\":\"815e0116-0414-457d-b9b3-55af2a8814a2\",\"x\":0,\"y\":2,\"w\":40,\"h\":12,\"min_w\":8,\"min_h\":4},{\"widget_uuid\":\"375afa5f-35e7-4ca9-a89a-9a1a44abb25b\",\"x\":0,\"y\":14,\"w\":40,\"h\":12,\"min_w\":8,\"min_h\":4},{\"widget_uuid\":\"910ebe18-e650-4dcc-9bf3-bd593d936eba\",\"x\":0,\"y\":20,\"w\":40,\"h\":12,\"min_w\":8,\"min_h\":4}]}},\"warnings\":[\"x/y/w/h echo the requested placement; vertical grid compaction may settle the widget at a lower y and collisions can shift neighboring widgets. settled_layout is the tab's layout after the mutation.\"]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "nav3",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581625871,
+ "isHidden": true,
+ "uuid": "d000de09-6318-4241-9411-e55396d88ba7"
+}

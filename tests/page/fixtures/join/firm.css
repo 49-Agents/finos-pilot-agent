@@ -1,0 +1,10 @@
+/* A made-up firm's theme for check 14: another brand colour, another font, another radius. It is linked into
+   the page as their app links the sheet that WL_STYLESHEET names. :root counts in the dark too; .dark after it. */
+:root {
+  --color-main-100: #b4236a;
+  --font-family: "Liberation Serif";
+  --radius: 2px;
+}
+.dark {
+  --color-main-100: #ff7ab0;
+}

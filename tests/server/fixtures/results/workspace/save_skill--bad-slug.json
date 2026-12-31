@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "save_skill",
+  "parameters": {
+   "slug": "Bad Slug!",
+   "description": "zz",
+   "content": "x"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":false,\"command\":\"save_skill\",\"request_id\":null,\"message\":\"'Bad Slug!' is not a valid slug: 2 to 50 lowercase letters, numbers and single hyphens.\",\"error\":{\"code\":\"invalid_request\",\"message\":\"'Bad Slug!' is not a valid slug: 2 to 50 lowercase letters, numbers and single hyphens.\"}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "lib1",
+  "i": 8
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581670856,
+ "isHidden": true,
+ "uuid": "c3694a61-db96-4d19-bad4-9cf2ef93d04b"
+}

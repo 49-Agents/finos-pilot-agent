@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "get_params_options",
+ "input_arguments": {
+  "param_options_queries": [
+   {
+    "origin": "Harbor Lane market",
+    "id": "price_history",
+    "param": "ticker",
+    "options_endpoint_input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "error_type": "not_found",
+   "content": "Widget with id price_history not found"
+  }
+ ],
+ "extra_state": {
+  "job": "plain-a",
+  "i": 4
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798591753101,
+ "isHidden": true,
+ "uuid": "b97c1351-7c35-4d1a-8b07-c30c6fde1767"
+}

@@ -1,0 +1,25 @@
+{
+ "role": "tool",
+ "function": "add_generative_widget",
+ "input_arguments": {
+  "widget_type": "note",
+  "data": "zz a note a plain user's agent made: 1 + 1 = 2",
+  "name": "zz plain note",
+  "description": "Written by the recorder"
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Widget 'zz plain note' created successfully",
+   "widget_uuid": "ed1e88c7-c7ee-467d-be19-f0491f673d03"
+  }
+ ],
+ "extra_state": {
+  "job": "plain-a",
+  "i": 6
+ },
+ "copilotId": "default-copilot",
+ "timestamp": 1798591753582,
+ "isHidden": true,
+ "uuid": "9dcd0ea5-decb-44d2-8067-44797833dff2"
+}

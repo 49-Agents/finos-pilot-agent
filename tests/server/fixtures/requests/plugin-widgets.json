@@ -1,0 +1,322 @@
+{
+ "cut": {
+  "messages": "the last 3 of 5",
+  "tools": "2 of 29",
+  "widgets.extra": "the first 3 of 34"
+ },
+ "path": "/v1/query",
+ "asgi": {
+  "version": "3.0",
+  "spec_version": "2.3"
+ },
+ "http_version": "1.1",
+ "received": 1798584840.3410501,
+ "headers": {
+  "host": "fa-w1:6060",
+  "x-workspace-user": "<email>",
+  "x-workspace-identity": "<token>",
+  "accept-encoding": "identity",
+  "accept": "*/*",
+  "accept-language": "en-US,en;q=0.9",
+  "content-type": "application/json",
+  "x-trace-id": "8c5a25e0-681c-40e8-b159-ccf8fcec3694",
+  "content-length": "54778"
+ },
+ "body": {
+  "widgets": {
+   "primary": [],
+   "secondary": [
+    {
+     "origin": "Workspace",
+     "widget_id": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+     "uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+     "name": "zz-rows",
+     "description": "zz plugin widget",
+     "widget_type": "plugin",
+     "params": [],
+     "metadata": {
+      "createdAt": "2026-12-29T22:42:03.093Z",
+      "fromArtifact": {
+       "artifactUuid": "zz-plug-rows",
+       "name": "zz-rows"
+      }
+     }
+    },
+    {
+     "origin": "zz-w1-data",
+     "widget_id": "zz_rows",
+     "uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+     "name": "zz rows",
+     "description": "Invented rows, drawn by the row-table plugin",
+     "widget_type": "rowtable",
+     "source": "Invented sample data",
+     "category": "zz fixtures",
+     "columns": [
+      "label",
+      "value"
+     ],
+     "params": [],
+     "metadata": {
+      "lastUpdated": 1798584816693
+     }
+    }
+   ],
+   "extra": [
+    {
+     "origin": "Workspace",
+     "widget_id": "iframe",
+     "name": "Iframe",
+     "description": "Embed an iframe",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "Workspace",
+     "widget_id": "mcp_app",
+     "name": "MCP App",
+     "description": "Shows the interactive app that an MCP server offers for one of its tools.",
+     "category": "Others",
+     "sub_category": "Utils",
+     "params": [],
+     "metadata": {}
+    },
+    {
+     "origin": "zz-w1-data",
+     "widget_id": "zz_rows",
+     "name": "zz rows",
+     "description": "Invented rows, drawn by the row-table plugin",
+     "widget_type": "rowtable",
+     "source": "Invented sample data",
+     "category": "zz fixtures",
+     "params": [],
+     "metadata": {}
+    }
+   ]
+  },
+  "messages": [
+   {
+    "role": "tool",
+    "function": "execute_agent_tool",
+    "input_arguments": {
+     "server_id": "workspace",
+     "tool_name": "read_widget",
+     "parameters": {
+      "widget_uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+      "dashboard_id": "128e18a2-27c0-4070-a1c9-08d4ca2d5b0d"
+     }
+    },
+    "data": [
+     {
+      "items": [
+       {
+        "content": "{\"ok\":true,\"command\":\"read_widget\",\"request_id\":null,\"message\":\"Widget loaded.\",\"data\":{\"dashboard_id\":\"128e18a2-27c0-4070-a1c9-08d4ca2d5b0d\",\"widget_uuid\":\"b6a066d6-e4f8-4365-9fca-8462c82f1b6b\",\"widget\":{\"origin\":\"zz-w1-data\",\"widget_id\":\"zz_rows\",\"name\":\"zz rows\",\"description\":\"Invented rows, drawn by the row-table plugin\",\"inner_tab\":\"zz-two\",\"data_args\":{},\"params\":[],\"data\":[{\"label\":\"Alder Capital\",\"value\":1200},{\"label\":\"Birchfield Holdings\",\"value\":800}]}}}"
+       }
+      ]
+     }
+    ],
+    "extra_state": {
+     "job": "data-on",
+     "i": 0
+    },
+    "copilotId": "zz_w1_recorder",
+    "timestamp": 1798584837413,
+    "isHidden": true,
+    "uuid": "7d951669-fd0d-4cdb-90f2-9af107a4964d",
+    "isFC": true
+   },
+   {
+    "role": "ai",
+    "content": "{\"function\":\"get_widget_data\",\"input_arguments\":{\"data_sources\":[{\"widget_uuid\":\"b6a066d6-e4f8-4365-9fca-8462c82f1b6b\",\"origin\":\"zz-w1-data\",\"id\":\"zz_rows\",\"input_args\":{}}]}}"
+   },
+   {
+    "role": "tool",
+    "function": "get_widget_data",
+    "input_arguments": {
+     "data_sources": [
+      {
+       "widget_uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+       "origin": "zz-w1-data",
+       "id": "zz_rows",
+       "input_args": {}
+      }
+     ]
+    },
+    "data": [
+     {
+      "items": [
+       {
+        "content": "[{\"label\":\"Alder Capital\",\"value\":1200},{\"label\":\"Birchfield Holdings\",\"value\":800}]"
+       }
+      ]
+     }
+    ],
+    "extra_state": {
+     "job": "data-on",
+     "i": 1
+    }
+   }
+  ],
+  "context": [],
+  "workspace_state": {
+   "action_history": [],
+   "current_dashboard_uuid": "128e18a2-27c0-4070-a1c9-08d4ca2d5b0d",
+   "current_dashboard_info": {
+    "id": "128e18a2-27c0-4070-a1c9-08d4ca2d5b0d",
+    "name": "zz-plugin",
+    "current_tab_id": "zz-two",
+    "current_tab_name": "zz two",
+    "tabs": [
+     {
+      "tab_id": "overview",
+      "tab_name": "Overview",
+      "widgets": [
+       {
+        "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+        "name": "zz-rows",
+        "from_artifact": {
+         "artifact_uuid": "zz-plug-rows",
+         "name": "zz-rows",
+         "created_at": "2026-12-29T22:42:03.093Z",
+         "in_current_chat": false
+        }
+       }
+      ],
+      "layout": [
+       {
+        "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+        "x": 0,
+        "y": 2,
+        "w": 40,
+        "h": 12,
+        "min_w": 8,
+        "min_h": 4
+       }
+      ]
+     },
+     {
+      "tab_id": "zz-two",
+      "tab_name": "zz two",
+      "widgets": [
+       {
+        "widget_uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+        "name": "zz rows"
+       }
+      ],
+      "layout": [
+       {
+        "widget_uuid": "b6a066d6-e4f8-4365-9fca-8462c82f1b6b",
+        "x": 0,
+        "y": 2,
+        "w": 40,
+        "h": 10,
+        "min_w": 8,
+        "min_h": 4
+       }
+      ]
+     }
+    ],
+    "groups": []
+   },
+   "current_page_context": "dashboard"
+  },
+  "workspace_options": {
+   "widget-global-search": true,
+   "lead-on-screen": true,
+   "show-steps": true
+  },
+  "tools": [
+   {
+    "server_id": "agent-tools",
+    "name": "Agent Tools_fetch_webpage",
+    "tool_name": "fetch_webpage",
+    "description": "Fetch a web page or a supported image URL. Returns an overview with the title, outline, contents and opening text, plus a page_id when the page is kept for this chat.",
+    "url": "http://agent-mcp:8787/mcp",
+    "input_schema": {
+     "type": "object",
+     "properties": {
+      "url": {
+       "type": "string",
+       "format": "uri",
+       "description": "The URL to fetch"
+      },
+      "x-agent-url-sig": {
+       "description": "A signature of the address, which the agent gives only to an address that was in what the model was shown. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-conversation-id": {
+       "description": "The chat, filed under the user and the chat id. The agent sets it.",
+       "type": "string"
+      },
+      "x-agent-scope-sig": {
+       "description": "An HMAC of the chat key, made with the agent's AGENT_SCOPE_SECRET. A tool checks it, so that a call cannot use another user's chat. The agent sets it.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "url"
+     ],
+     "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+   },
+   {
+    "server_id": "workspace",
+    "name": "Workspace_get_workspace_snapshot",
+    "tool_name": "get_workspace_snapshot",
+    "description": "Request a fresh FINOS Workspace snapshot from the connected browser. Call this first when you need current dashboard state, dashboard identifiers across the workspace, or skill identifiers. The snapshot is intentionally compact: use list_available_widgets, get_widget_schema, and manage_dashboard for deeper follow-up inspection. dashboard_composition exposes deterministic tabs, layout coordinates, and groups for the current dashboard. If snapshot.skills lists a skill relevant to the request, call get_skill_content with its slug before composing.",
+    "url": "workspace://tools",
+    "input_schema": {
+     "additionalProperties": false,
+     "properties": {},
+     "type": "object"
+    }
+   }
+  ],
+  "skills_catalog": [
+   {
+    "slug": "read-rows",
+    "description": "How to read a row table",
+    "updatedAt": "2026-12-29T20:44:58Z"
+   }
+  ],
+  "plugin_artifacts": [
+   {
+    "plugin": "row-table",
+    "widget": "table",
+    "name": "Row table",
+    "description": "A short table of labels and values",
+    "data_schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "maxItems": 50,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "label",
+         "value"
+        ],
+        "properties": {
+         "label": {
+          "type": "string",
+          "maxLength": 60
+         },
+         "value": {
+          "type": "number"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

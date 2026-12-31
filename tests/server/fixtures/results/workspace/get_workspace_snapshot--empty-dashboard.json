@@ -1,0 +1,26 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_workspace_snapshot",
+  "parameters": {}
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_workspace_snapshot\",\"request_id\":null,\"message\":\"FINOS Workspace snapshot generated.\",\"data\":{\"generated_at\":1798581477078,\"access\":{\"user_type\":\"Admin\",\"may_add_connections\":true,\"can_share\":true},\"workspace_state\":{\"current_dashboard_uuid\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"current_dashboard_info\":{\"id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"name\":\"zz-fixtures\",\"current_tab_id\":\"__no_tab__\",\"current_tab_name\":\"__no_tab__\",\"tabs\":[{\"tab_id\":\"__no_tab__\",\"tab_name\":\"__no_tab__\",\"widgets\":[],\"layout\":[]}],\"groups\":[]},\"current_page_context\":\"dashboard\"},\"workspace_options\":[\"widget-global-search\",\"mcp-tools\",\"lead-on-screen\"],\"dashboards\":[{\"dashboard_id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"name\":\"zz-fixtures\",\"is_active\":true,\"widget_count\":0,\"tab_count\":1,\"locked\":false},{\"dashboard_id\":\"40451e27-9560-4a36-af7d-4af286211baf\",\"name\":\"Reference backend tour\",\"is_active\":false,\"widget_count\":15,\"tab_count\":3,\"locked\":false}],\"dashboard_composition\":{\"id\":\"2a24d4e1-440d-4093-8a25-fa07805fb6e7\",\"name\":\"zz-fixtures\",\"current_tab_id\":\"__no_tab__\",\"current_tab_name\":\"__no_tab__\",\"tabs\":[{\"tab_id\":\"__no_tab__\",\"tab_name\":\"__no_tab__\",\"widgets\":[],\"layout\":[]}],\"groups\":[]},\"skills\":[{\"slug\":\"read-rows\",\"description\":\"How to read a row table\",\"updatedAt\":\"2026-12-29T20:44:58Z\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "reads1",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581477082,
+ "isHidden": true,
+ "uuid": "ee88626c-3bfe-495e-aa61-0c3761332878"
+}

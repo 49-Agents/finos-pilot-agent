@@ -1,0 +1,39 @@
+[
+ {
+  "text": "Reading two widgets.",
+  "calls": [
+   {
+    "name": "read_data",
+    "args": {
+     "widget": "holdings"
+    }
+   },
+   {
+    "name": "read_data",
+    "args": {
+     "widget": "prices"
+    }
+   }
+  ]
+ },
+ {
+  "calls": [
+   {
+    "name": "query",
+    "args": {
+     "sql": "SELECT sum(value) FROM t1"
+    }
+   }
+  ]
+ },
+ {
+  "text": [
+   "Total exposure is ",
+   "$1.23M [S1]."
+  ],
+  "usage": {
+   "input_tokens": 12,
+   "output_tokens": 9
+  }
+ }
+]

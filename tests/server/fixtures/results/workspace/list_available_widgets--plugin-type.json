@@ -1,0 +1,28 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "list_available_widgets",
+  "parameters": {
+   "origin": "zz-w1-data"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"list_available_widgets\",\"request_id\":null,\"message\":\"Available widgets listed.\",\"data\":{\"widgets\":[{\"origin\":\"zz-w1-data\",\"backend_name\":\"zz-w1-data\",\"backend_id\":\"f32134b5-9cc5-4285-93e0-25157f9cdb35\",\"widget_id\":\"zz_rows\",\"name\":\"zz rows\",\"description\":\"Invented rows, drawn by the row-table plugin\",\"category\":\"zz fixtures\",\"widget_type\":\"rowtable\"}]}}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "data-read",
+  "i": 0
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798584604791,
+ "isHidden": true,
+ "uuid": "e8bf9f32-050f-42bc-a220-2c157522555e"
+}

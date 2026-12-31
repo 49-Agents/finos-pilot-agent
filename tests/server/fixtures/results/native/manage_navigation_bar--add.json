@@ -1,0 +1,40 @@
+{
+ "role": "tool",
+ "function": "manage_navigation_bar",
+ "input_arguments": {
+  "operation": "add_tabs",
+  "tabs": [
+   {
+    "name": "zz native"
+   }
+  ]
+ },
+ "data": [
+  {
+   "status": "success",
+   "message": "Added tabs: zz native",
+   "tabs": [
+    {
+     "id": "overview",
+     "name": "Overview"
+    },
+    {
+     "id": "zz-pin",
+     "name": "zz pin"
+    },
+    {
+     "id": "zz-native",
+     "name": "zz native"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "native-change",
+  "i": 3
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798581812017,
+ "isHidden": true,
+ "uuid": "a2921a2d-4de6-4eb0-9787-88831ca89691"
+}

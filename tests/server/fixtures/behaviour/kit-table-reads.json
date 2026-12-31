@@ -1,0 +1,190 @@
+{
+ "reads": [
+  {
+   "state": "untouched",
+   "widget": "positions",
+   "rows_on_screen": 35,
+   "widget_uuid": true,
+   "input_args": {
+    "side": "all",
+    "sector": "all"
+   },
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "untouched",
+   "widget": "positions",
+   "rows_on_screen": 35,
+   "widget_uuid": false,
+   "input_args": {
+    "side": "all",
+    "sector": "all"
+   },
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": true
+  },
+  {
+   "state": "untouched",
+   "widget": "positions",
+   "rows_on_screen": 35,
+   "widget_uuid": true,
+   "input_args": {},
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "sorted by company in the table",
+   "widget": "positions",
+   "rows_on_screen": 35,
+   "widget_uuid": true,
+   "input_args": {
+    "side": "all",
+    "sector": "all"
+   },
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "sorted by company in the table",
+   "widget": "positions",
+   "rows_on_screen": 35,
+   "widget_uuid": false,
+   "input_args": {
+    "side": "all",
+    "sector": "all"
+   },
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": true
+  },
+  {
+   "state": "the widget set to side=short",
+   "widget": "positions",
+   "rows_on_screen": 10,
+   "widget_uuid": true,
+   "input_args": {
+    "side": "short",
+    "sector": "all"
+   },
+   "rows_read": 10,
+   "first_read": [
+    "BRWQ",
+    "MERQ",
+    "STLQ"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "the widget set to side=short",
+   "widget": "positions",
+   "rows_on_screen": 10,
+   "widget_uuid": true,
+   "input_args": {
+    "side": "all",
+    "sector": "all"
+   },
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": true
+  },
+  {
+   "state": "the widget set to side=short",
+   "widget": "positions",
+   "rows_on_screen": 10,
+   "widget_uuid": true,
+   "input_args": {},
+   "rows_read": 10,
+   "first_read": [
+    "BRWQ",
+    "MERQ",
+    "STLQ"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "the widget set to side=short",
+   "widget": "positions",
+   "rows_on_screen": 10,
+   "widget_uuid": false,
+   "input_args": {},
+   "rows_read": 35,
+   "first_read": [
+    "MEDQ",
+    "PAXL",
+    "GASQ"
+   ],
+   "endpoint_asked": true
+  },
+  {
+   "state": "200 of 450 rows drawn",
+   "widget": "zz_long",
+   "rows_on_screen": 200,
+   "widget_uuid": true,
+   "input_args": {},
+   "rows_read": 450,
+   "first_read": [
+    "Row 001",
+    "Row 002",
+    "Row 003"
+   ],
+   "endpoint_asked": false
+  },
+  {
+   "state": "200 of 450 rows drawn",
+   "widget": "zz_long",
+   "rows_on_screen": 200,
+   "widget_uuid": false,
+   "input_args": {},
+   "rows_read": 450,
+   "first_read": [
+    "Row 001",
+    "Row 002",
+    "Row 003"
+   ],
+   "endpoint_asked": true
+  },
+  {
+   "state": "400 of 450 rows drawn, after scrolling",
+   "widget": "zz_long",
+   "rows_on_screen": 400,
+   "widget_uuid": true,
+   "input_args": {},
+   "rows_read": 450,
+   "first_read": [
+    "Row 001",
+    "Row 002",
+    "Row 003"
+   ],
+   "endpoint_asked": false
+  }
+ ]
+}

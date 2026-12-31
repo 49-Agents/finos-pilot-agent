@@ -1,0 +1,11 @@
+[
+  { "text": "I look at the page.", "calls": [{ "name": "screen_read", "args": { "detail": "summary" } }] },
+  { "chunk_ms": 450, "text": [
+    "Without its page part ", "the agent still answers ", "in the chat of the app, ", "and it says what it knows. ",
+    "This first part is long ", "enough to be read ", "while the rest is written.\n\n",
+    "The second part tells ", "of the same thing in ", "other words, and it goes ", "on for a while, so that ", "more than five seconds ",
+    "have passed before it ", "comes to its end.\n\n",
+    "The third part begins ", "after those five seconds. ", "Whoever waits has long ", "had something to read, ", "because the first parts ",
+    "were handed over.\n\n",
+    "The fourth part is the ", "last one. It ends here ", "with the word lighthouse." ] }
+]

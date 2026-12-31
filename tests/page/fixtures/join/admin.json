@@ -1,0 +1,5 @@
+[
+  { "text": "I take you to the people of this workspace.", "calls": [{ "name": "screen_open", "args": { "page": "admin.users" } }] },
+  { "calls": [{ "name": "screen_point", "args": { "target": "{{target}}", "note": "New people are added here", "hold_ms": 20000 } }] },
+  { "text": "An administrator adds people on the page Users." }
+]

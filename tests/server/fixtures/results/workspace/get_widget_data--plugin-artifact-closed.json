@@ -1,0 +1,30 @@
+{
+ "role": "tool",
+ "function": "execute_agent_tool",
+ "input_arguments": {
+  "server_id": "workspace",
+  "tool_name": "get_widget_data",
+  "parameters": {
+   "origin": "Workspace",
+   "widget_id": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+   "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d"
+  }
+ },
+ "data": [
+  {
+   "items": [
+    {
+     "content": "{\"ok\":true,\"command\":\"get_widget_data\",\"request_id\":null,\"message\":\"Widget data fetched.\",\"data\":[{\"error_type\":\"not_found\",\"content\":\"Widget with id 5a123715-636b-42cb-b3b6-34cc2c86984d not found\"}]}"
+    }
+   ]
+  }
+ ],
+ "extra_state": {
+  "job": "plug-off",
+  "i": 1
+ },
+ "copilotId": "zz_w1_recorder",
+ "timestamp": 1798584238104,
+ "isHidden": true,
+ "uuid": "a2bddb81-048d-4f73-afe6-7fdc9dfccb4d"
+}

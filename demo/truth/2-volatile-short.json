@@ -1,0 +1,20 @@
+{
+ "id": "2-volatile-short",
+ "as_of": "2026-10-26",
+ "question": "Which of our short positions is the most volatile, how big is it, and when does it report next?",
+ "needs": [
+  "research/risk_figures",
+  "portfolio/positions",
+  "market/earnings_calendar (window all)"
+ ],
+ "answer": {
+  "ticker": "VOLQ",
+  "volatility": 48.4,
+  "weight": -4.6,
+  "next_report": {
+   "date": "2026-10-27",
+   "when": "before open"
+  }
+ },
+ "say": "VOLQ: volatility 48.4%, -4.6% of the fund, reports 2026-10-27, before open."
+}

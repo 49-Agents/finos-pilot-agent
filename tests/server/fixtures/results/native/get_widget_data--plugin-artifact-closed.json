@@ -1,0 +1,24 @@
+{
+ "role": "tool",
+ "function": "get_widget_data",
+ "input_arguments": {
+  "data_sources": [
+   {
+    "widget_uuid": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+    "origin": "Workspace",
+    "id": "5a123715-636b-42cb-b3b6-34cc2c86984d",
+    "input_args": {}
+   }
+  ]
+ },
+ "data": [
+  {
+   "error_type": "not_found",
+   "content": "Widget with id 5a123715-636b-42cb-b3b6-34cc2c86984d not found"
+  }
+ ],
+ "extra_state": {
+  "job": "plug-off",
+  "i": 0
+ }
+}
