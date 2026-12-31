@@ -7,7 +7,8 @@ it is talking about and, once you agree, change a dashboard for you.
 It runs beside Workspace. None of Workspace's files is changed, and removing it puts everything back.
 
 ![49 Pilot has opened the Risk tab, lit up the limits and points at the worst breach](docs/media/pointing-at-a-limit.png)
-<!-- film: docs/media/ -->
+
+https://github.com/user-attachments/assets/346494cf-03da-4556-ae3a-489f3b3b1f0d
 
 ## What it does
 
